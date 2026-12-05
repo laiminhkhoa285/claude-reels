@@ -518,8 +518,11 @@ def cmd_build(args) -> None:
     clips_dir = Path(args.clips)
     clips = list_clips(clips_dir)
     infos = {c.name: media_info(c) for c in clips}
+    titles = []
     if args.plan:
-        plan = json.loads(Path(args.plan).read_text(encoding="utf-8"))["shots"]
+        cfg = json.loads(Path(args.plan).read_text(encoding="utf-8"))
+        plan = cfg["shots"]
+        titles = cfg.get("titles", [])
         shots = split_shots(words, args.max_shot, args.min_shot, end)
         if len(plan) != len(shots):
             log(f"cảnh báo: plan có {len(plan)} shot, lời đọc chia ra {len(shots)} shot -> dùng thời lượng trong plan")
@@ -582,14 +585,21 @@ def cmd_build(args) -> None:
             f"{''.join(mix)}amix=inputs={len(mix)}:normalize=0:duration=first,"
             f"loudnorm=I={args.lufs}:TP=-1.5:LRA=11,aresample=48000[aout]"
         )
-        vchain = "[0:v]"
         if not args.no_captions:
             fontsdir = f":fontsdir='{args.fontsdir}'" if args.fontsdir else ""
-            fc.append(f"[0:v]ass='{ass.as_posix()}'{fontsdir}[vout]")
-            vchain = "[vout]"
+            fc.append(f"[0:v]ass='{ass.as_posix()}'{fontsdir}[vcap]")
         else:
-            fc.append("[0:v]null[vout]")
-            vchain = "[vout]"
+            fc.append("[0:v]null[vcap]")
+        if titles:
+            # chữ lớn (tiêu đề, mốc thời gian…) từ "titles" trong plan.json, vẽ đè lên phụ đề
+            tass = work / "titles.ass"
+            write_title_ass(tass, titles, args)
+            tfd = args.fontsdir or (str(SKILL_FONTS) if SKILL_FONTS.is_dir() else "")
+            tfd = f":fontsdir='{tfd}'" if tfd else ""
+            fc.append(f"[vcap]ass='{tass.as_posix()}'{tfd}[vout]")
+        else:
+            fc.append("[vcap]null[vout]")
+        vchain = "[vout]"
         cmd = ["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", ";".join(fc),
                "-map", vchain, "-map", "[aout]", "-t", f"{end:.3f}",
                "-c:v", "libx264", "-preset", args.preset, "-crf", str(args.crf), "-profile:v", "high",
@@ -804,6 +814,11 @@ def main() -> None:
     p.add_argument("--caption-y", type=int, default=620, help="khoảng cách phụ đề tới đáy khung (px)")
     p.add_argument("--no-captions", action="store_true")
     p.add_argument("--keep-ass", action="store_true", help="lưu file phụ đề .ass cạnh video")
+    p.add_argument("--title-font", default="Baloo 2", help='font cho "titles" trong plan.json')
+    p.add_argument("--title-size", type=int, default=132)
+    p.add_argument("--title-outline", type=int, default=8)
+    p.add_argument("--title-color", default="#FFFFFF")
+    p.add_argument("--title-accent", default="#FFD166")
     p.add_argument("--lufs", type=float, default=-14.0, help="độ lớn âm thanh chuẩn mạng xã hội")
     p.add_argument("--crf", type=int, default=19)
     p.add_argument("--preset", default="medium")

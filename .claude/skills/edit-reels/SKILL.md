@@ -96,6 +96,7 @@ Tuỳ chọn hay dùng:
 | `--max-words 4` | số chữ tối đa mỗi dòng phụ đề |
 | `--no-captions` | không phụ đề |
 | `--preset veryfast` | xuất nhanh để xem thử; bản cuối dùng mặc định `medium` |
+| `"titles"` trong `plan.json` | chữ lớn đè lên video (hook, mốc thời gian…), cùng định dạng với `montage`; chỉnh bằng `--title-size 180 --title-font …` |
 
 ### Bước E. Kiểm tra trước khi giao
 1. Mở `output/reel.preview.jpg` (8 khung) để xem cảnh có hợp lời không, phụ đề có bị che không.

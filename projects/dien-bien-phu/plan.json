@@ -1,0 +1,101 @@
+{
+ "shots": [
+  {
+   "clip": "01_nui.mp4",
+   "start": 0.5,
+   "duration": 3.2
+  },
+  {
+   "clip": "02_datdo.mp4",
+   "start": 0.3,
+   "duration": 3.24
+  },
+  {
+   "clip": "03_dem.mp4",
+   "start": 0.4,
+   "duration": 2.51
+  },
+  {
+   "clip": "03_dem.mp4",
+   "start": 3.2,
+   "duration": 1.39
+  },
+  {
+   "clip": "04_bando.mp4",
+   "start": 0.3,
+   "duration": 3.15
+  },
+  {
+   "clip": "04_bando.mp4",
+   "start": 3.6,
+   "duration": 2.74
+  },
+  {
+   "clip": "02_datdo.mp4",
+   "start": 4.0,
+   "duration": 3.31
+  },
+  {
+   "clip": "03_dem.mp4",
+   "start": 4.6,
+   "duration": 3.83
+  },
+  {
+   "clip": "04_bando.mp4",
+   "start": 0.8,
+   "duration": 2.47
+  },
+  {
+   "clip": "01_nui.mp4",
+   "start": 3.8,
+   "duration": 3.78
+  },
+  {
+   "clip": "03_dem.mp4",
+   "start": 1.0,
+   "duration": 3.25
+  },
+  {
+   "clip": "05_co.mp4",
+   "start": 0.4,
+   "duration": 2.99
+  },
+  {
+   "clip": "05_co.mp4",
+   "start": 3.5,
+   "duration": 3.44
+  }
+ ],
+ "titles": [
+  {
+   "text": "KÉO PHÁO RA?",
+   "start": 0.05,
+   "end": 3.1,
+   "pos": "top"
+  },
+  {
+   "text": "Đánh nhanh|giải quyết nhanh",
+   "start": 10.3,
+   "end": 13.4,
+   "pos": "top"
+  },
+  {
+   "text": "HOÃN",
+   "start": 21.2,
+   "end": 23.3,
+   "pos": "top"
+  },
+  {
+   "text": "Đánh chắc|tiến chắc",
+   "start": 23.3,
+   "end": 25.8,
+   "pos": "top"
+  },
+  {
+   "text": "7/5/1954",
+   "start": 32.8,
+   "end": 35.8,
+   "pos": "top"
+  }
+ ]
+}
