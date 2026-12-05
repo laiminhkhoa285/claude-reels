@@ -15,7 +15,8 @@ Một người cụ thể, không phải "mọi người". Ví dụ: "dân văn 
 
 ## Định dạng
 - Loại: YouTube Shorts dọc 9:16, 20–45 giây, không lộ mặt, cảnh quay POV
-- Giọng: AI tiếng Việt, đang chọn (nghe mẫu trong `projects/giong-mau/`), tốc độ +8%
+- Giọng: AI nam NamMinh, cao độ nâng nhẹ cho trẻ hơn (mẫu số 4 trong `projects/giong-mau/`)
+  Lệnh: `reel.py voice ... --voice nam --rate +8% --pitch +8Hz`
 - Phụ đề: có, tô màu chữ đang đọc
 - Cách mở đầu: hook ngay câu đầu, không chào hỏi, không giới thiệu kênh
 - Cách kết: một lời kêu gọi duy nhất (chưa chọn: follow / lưu lại / bình luận)

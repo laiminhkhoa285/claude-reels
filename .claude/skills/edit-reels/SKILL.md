@@ -48,6 +48,7 @@ Cho người dùng duyệt kịch bản trước khi tạo giọng.
 
 ### Bước B. Giọng đọc
 **Giọng AI (mặc định):**
+Nếu `.claude/youtube/voice.md` có ghi giọng, tốc độ, cao độ của kênh thì dùng đúng các thông số đó.
 ```bash
 python3 $R voice projects/X/script.txt -o projects/X/voice.mp3 --voice nu    # hoặc --voice nam
 ```
