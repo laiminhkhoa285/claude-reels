@@ -1,0 +1,49 @@
+{
+  "name": "vi-du-carousel",
+  "status": "draft",
+  "size": "portrait",
+  "theme": "warm",
+  "brand": { "name": "Cà Phê Sáng", "handle": "@caphesang" },
+  "source": "Số liệu minh hoạ, không phải dữ liệu thật",
+  "pages": [
+    {
+      "align": "center",
+      "blocks": [
+        { "type": "title", "kicker": "Nghiên cứu nhanh", "text": "Người trẻ uống cà phê **khi nào** và **vì sao**?", "sub": "5 điều rút ra từ 120 bình luận và 30 bài review" },
+        { "type": "stats", "items": [
+          { "value": 68, "unit": "%", "label": "uống trước 9 giờ sáng" },
+          { "value": 3.2, "unit": "ly", "label": "trung bình mỗi tuần" },
+          { "value": "45K", "label": "giá chấp nhận được cho 1 ly" }
+        ] }
+      ]
+    },
+    {
+      "blocks": [
+        { "type": "bars", "title": "Lý do chọn quán", "unit": "%", "highlight": "Không gian yên tĩnh", "items": [
+          { "label": "Không gian yên tĩnh", "value": 41 },
+          { "label": "Gần nhà / chỗ làm", "value": 27 },
+          { "label": "Giá hợp lý", "value": 18 },
+          { "label": "Đồ uống lạ", "value": 9 },
+          { "label": "Khác", "value": 5 }
+        ], "note": "Câu hỏi mở, gom nhóm theo chủ đề." },
+        { "type": "segments", "title": "Uống ở đâu", "items": [
+          { "label": "Tại quán", "value": 46 },
+          { "label": "Mang đi", "value": 34 },
+          { "label": "Pha ở nhà", "value": 20 }
+        ] },
+        { "type": "quote", "text": "Mình cần một góc yên để làm việc 2 tiếng, ly cà phê chỉ là cái vé vào cửa.", "author": "Bình luận trên TikTok" }
+      ]
+    },
+    {
+      "blocks": [
+        { "type": "compare", "title": "Quán chuỗi và quán nhỏ", "left": { "title": "Quán chuỗi", "items": ["Ổn định, dễ đoán", "Đông, ồn giờ cao điểm", "Giá cao hơn"] }, "right": { "title": "Quán nhỏ", "items": ["Có **cá tính** riêng", "Yên tĩnh, chủ quán thân", "Dễ thành điểm quen"] } },
+        { "type": "list", "style": "steps", "title": "Gợi ý nội dung cho quán nhỏ", "items": [
+          { "title": "Quay góc ngồi làm việc", "text": "Ổ cắm, ánh sáng, độ yên tĩnh" },
+          { "title": "Kể chuyện ly đầu ngày", "text": "POV 7 giờ sáng, không cần lộ mặt" },
+          { "title": "Hỏi người xem", "text": "\"Bạn chọn quán vì điều gì?\"" }
+        ] },
+        { "type": "callout", "title": "Lưu lại", "text": "Bán **sự yên tĩnh**, không chỉ bán cà phê." }
+      ]
+    }
+  ]
+}

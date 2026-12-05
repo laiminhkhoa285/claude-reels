@@ -1,6 +1,26 @@
-# edit-reels
+# claude-reels
 
-Skill Claude Code để dựng **video dọc 9:16 (Reels / TikTok / Shorts) không lộ mặt** từ cảnh quay POV, có lồng tiếng tiếng Việt.
+Bộ skill Claude Code để **nghiên cứu thị trường → làm nội dung → xuất infographic và video dọc**.
+
+| Skill | Việc |
+|---|---|
+| `edit-reels` | Dựng Reels/TikTok POV có lồng tiếng tiếng Việt (chi tiết bên dưới) |
+| `infographic` | Xuất infographic PNG / PDF carousel / MP4 từ nội dung **đã duyệt**, tiếng Việt chuẩn dấu ([SKILL.md](.claude/skills/infographic/SKILL.md)) |
+| 16 skill marketing | Nghiên cứu khách hàng, đối thủ, kế hoạch, nội dung… từ [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) ([danh sách](.claude/skills/MARKETING-SKILLS.md)) |
+
+Ví dụ:
+
+> Nghiên cứu khách hàng của quán cà phê nhỏ ở Hà Nội qua bình luận TikTok và Google Maps.
+
+Sau khi bạn duyệt kết quả:
+
+> Làm carousel 4 trang từ bản nghiên cứu này, theme warm.
+
+Quy trình đầy đủ xem [CLAUDE.md](CLAUDE.md). Xuất infographic cần Node 18+ và Playwright (`npm i -g playwright && npx playwright install chromium`).
+
+## edit-reels
+
+Skill để dựng **video dọc 9:16 (Reels / TikTok / Shorts) không lộ mặt** từ cảnh quay POV, có lồng tiếng tiếng Việt.
 
 ## Làm được gì
 - Viết kịch bản kiểu POV, câu mở đầu thu hút.

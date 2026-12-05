@@ -1,0 +1,20 @@
+{
+  "name": "vi-du-story",
+  "status": "draft",
+  "size": "story",
+  "theme": "dark",
+  "brand": { "name": "Cà Phê Sáng", "handle": "@caphesang", "accent": "#f2a600" },
+  "source": "Số liệu minh hoạ",
+  "pages": [
+    { "align": "spread", "blocks": [
+      { "type": "title", "kicker": "3 bước", "text": "Pha phin ngon **trong 5 phút**" },
+      { "type": "timeline", "items": [
+        { "time": "Phút 0", "text": "Tráng phin bằng nước sôi, cho 20 g cà phê" },
+        { "time": "Phút 1", "text": "Rót 20 ml nước, ủ 30 giây cho nở" },
+        { "time": "Phút 2–5", "text": "Rót đầy, đậy nắp, chờ nhỏ giọt" }
+      ] },
+      { "type": "list", "style": "check", "items": ["Nước 92–96 °C", "Bột xay vừa, không quá mịn", "Tỉ lệ 1:5 cho vị đậm"] },
+      { "type": "callout", "text": "Lưu lại để sáng mai thử nhé!" }
+    ] }
+  ]
+}
