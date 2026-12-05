@@ -1,0 +1,18 @@
+# video, âm thanh, ảnh: nặng, không commit
+*.mp4
+*.mov
+*.m4v
+*.mkv
+*.avi
+*.webm
+*.mts
+*.mp3
+*.m4a
+*.wav
+*.aac
+*.jpg
+*.png
+*.ass
+projects/*/output/
+projects/*/.sheets/
+__pycache__/

@@ -1,0 +1,113 @@
+---
+name: edit-reels
+description: Dựng video dọc 9:16 (Reels, TikTok, Shorts) không lộ mặt từ cảnh quay POV + lồng tiếng tiếng Việt. Dùng khi người dùng muốn làm/edit/dựng reel, tiktok, video dọc, video POV, video lồng tiếng, tạo giọng đọc AI tiếng Việt từ kịch bản, thêm phụ đề tự động, ghép clip theo lời đọc, thêm nhạc nền. Hỗ trợ cả giọng AI (edge-tts, miễn phí) và file tự thu âm (Whisper).
+---
+
+# edit-reels: Reels/TikTok POV có lồng tiếng
+
+Mọi việc chạy qua một script: `scripts/reel.py` (Python + ffmpeg, chạy trên máy, không cần API key).
+Đường dẫn script tính từ thư mục chứa file SKILL.md này; dưới đây gọi là `$R`:
+
+```bash
+R=<thư mục skill>/scripts/reel.py
+```
+
+## 0. Chuẩn bị (lần đầu mỗi phiên)
+
+```bash
+bash <thư mục skill>/scripts/setup.sh
+```
+
+Mạng cần cho phép: `speech.platform.bing.com` (giọng AI) và `huggingface.co`, `us.aws.cdn.hf.co` (mô hình Whisper, chỉ cần khi dùng file tự thu).
+Nếu proxy chặn (HTTP 403), đề xuất thêm các host đó vào environment.
+
+## 1. Thư mục dự án
+
+Mỗi video là một thư mục trong `projects/` ở gốc repo:
+
+```
+projects/<ten-video>/
+  script.txt      # kịch bản (mỗi câu 1 dòng là đẹp nhất)
+  clips/          # các clip POV (mp4/mov…), đặt tên theo thứ tự muốn dùng: 01_xxx.mp4, 02_xxx.mp4
+  music.mp3       # (tuỳ chọn) nhạc nền
+  voice.m4a       # (tuỳ chọn) nếu người dùng tự thu âm
+  output/         # video xuất ra
+```
+
+Video và nhạc thường nặng. Chúng **không được commit** (đã có trong .gitignore). Chỉ commit `script.txt` và `plan.json` nếu người dùng muốn.
+
+## 2. Quy trình chuẩn
+
+### Bước A. Kịch bản
+Nếu người dùng chỉ đưa ý tưởng, viết kịch bản giúp họ theo phong cách POV/faceless:
+- Câu đầu là **hook** trong 1–2 giây đầu (câu hỏi, điều bất ngờ, "POV: …").
+- Câu ngắn, 6–14 chữ, văn nói tự nhiên, ngôi "mình/bạn".
+- 20–45 giây tổng cộng (khoảng 60–130 chữ), kết bằng câu hỏi hoặc lời kêu gọi (follow, lưu lại, bình luận).
+- Viết số và từ viết tắt theo cách đọc ("2 ly" → "hai ly", "km" → "ki lô mét") để giọng AI đọc đúng.
+Cho người dùng duyệt kịch bản trước khi tạo giọng.
+
+### Bước B. Giọng đọc
+**Giọng AI (mặc định):**
+```bash
+python3 $R voice projects/X/script.txt -o projects/X/voice.mp3 --voice nu    # hoặc --voice nam
+```
+- `--voice nu` = vi-VN-HoaiMyNeural, `--voice nam` = vi-VN-NamMinhNeural.
+- `--rate +8%` (mặc định) cho nhịp Reels. Dùng `+15%` nếu muốn nhanh hơn, `+0%` nếu muốn chậm, tình cảm.
+- Tạo ra `voice.mp3` và `voice.words.json` (thời gian chính xác từng chữ, đúng chính tả kịch bản).
+
+**Tự thu âm:**
+```bash
+python3 $R transcribe projects/X/voice.m4a --script projects/X/script.txt -o projects/X/voice.words.json
+```
+- Có `--script` thì phụ đề được sửa đúng chính tả theo kịch bản. Không có kịch bản thì bỏ `--script` và đọc lại bản nhận dạng in ra, sửa chữ sai trong words.json.
+- Nên cắt bỏ khoảng lặng thừa ở đầu file thu âm trước.
+
+### Bước C. Xem clip và lên kế hoạch cảnh
+```bash
+python3 $R inspect projects/X/clips --sheets projects/X/.sheets
+python3 $R plan --voice projects/X/voice.mp3 --words projects/X/voice.words.json --clips projects/X/clips -o projects/X/plan.json
+```
+- `inspect` in thời lượng, hướng (dọc/ngang), HDR và tạo ảnh 6 khung mỗi clip. **Hãy mở các ảnh này (Read) để xem nội dung clip.**
+- `plan` chia lời đọc thành các shot (mỗi shot tối đa ~3 giây lời đọc, ngắt ở dấu câu) và gán clip tạm theo thứ tự.
+- **Sửa `plan.json` cho khớp nội dung:** với mỗi shot, chọn `clip` có hình minh hoạ đúng câu đó, và `start` (giây) là đoạn đẹp nhất trong clip (xem mốc giờ trên ảnh). Câu nói "phở" thì dùng cảnh phở, v.v. Hạn chế dùng lại cùng một đoạn clip.
+- Giữ nguyên số shot và `duration`. Nếu muốn nhịp khác thì chạy lại `plan` với `--max-shot 2.2` (nhanh) hoặc `--max-shot 4` (chậm).
+
+### Bước D. Dựng video
+```bash
+python3 $R build --voice projects/X/voice.mp3 --words projects/X/voice.words.json \
+  --clips projects/X/clips --plan projects/X/plan.json \
+  --music projects/X/music.mp3 --ambient 0.1 --preview -o projects/X/output/reel.mp4
+```
+Kết quả: MP4 1080×1920, 30fps, H.264 + AAC, âm lượng chuẩn -14 LUFS, sẵn để đăng TikTok/Reels.
+
+Tuỳ chọn hay dùng:
+| Tuỳ chọn | Ý nghĩa |
+|---|---|
+| `--music file` / `--music-volume 0.22` | nhạc nền, tự lặp, **tự nhỏ đi khi có giọng đọc**, fade cuối |
+| `--ambient 0.1` | giữ tiếng gốc của clip (tiếng phố, gió…) rất nhỏ cho cảm giác POV thật |
+| `--fit blur` | clip quay ngang: đặt giữa nền mờ thay vì cắt (mặc định `cover` cắt kín khung) |
+| `--zoom 0.05` | zoom chậm mỗi cảnh (0 để tắt) |
+| `--grade warm/cool/vivid` | chỉnh màu nhanh |
+| `--upper` | phụ đề viết hoa |
+| `--highlight "#FFE14D"` | màu chữ đang đọc; `--no-highlight` để tắt |
+| `--font "Inter Black" --font-size 88` | font phụ đề (phải hỗ trợ tiếng Việt) |
+| `--caption-y 620` | vị trí phụ đề tính từ đáy (né thanh nút của TikTok) |
+| `--max-words 4` | số chữ tối đa mỗi dòng phụ đề |
+| `--no-captions` | không phụ đề |
+| `--preset veryfast` | xuất nhanh để xem thử; bản cuối dùng mặc định `medium` |
+
+### Bước E. Kiểm tra trước khi giao
+1. Mở `output/reel.preview.jpg` (8 khung) để xem cảnh có hợp lời không, phụ đề có bị che không.
+2. Trích vài khung ở các thời điểm có phụ đề, kiểm tra dấu tiếng Việt hiển thị đúng:
+   `ffmpeg -ss 3 -i output/reel.mp4 -frames:v 1 -vf scale=540:-2 f.jpg` rồi Read ảnh.
+3. Báo cho người dùng: thời lượng, số cảnh, đường dẫn file. Hỏi có muốn chỉnh gì (giọng, nhịp, clip từng câu, màu phụ đề) không.
+
+## 3. Lưu ý
+- Clip iPhone HDR được tự chuyển sang SDR để màu không bị bạc.
+- Clip ngắn hơn shot: tự làm chậm nhẹ (tới 0.72×) hoặc lặp lại.
+- Nhạc nền: chỉ dùng nhạc người dùng có quyền dùng (thư viện nhạc miễn phí của TikTok/CapCut, YouTube Audio Library, Mixkit…). Không tự tải nhạc có bản quyền.
+- Giọng AI của edge-tts là dịch vụ đọc của Microsoft Edge, miễn phí nhưng không có cam kết chính thức. Nếu nó lỗi, người dùng có thể tự thu âm và dùng `transcribe`.
+- Lỗi thường gặp:
+  - `Cannot connect to host speech.platform.bing.com` hoặc 403: mạng chặn, cần thêm host.
+  - `403` khi tải mô hình Whisper: cần cho phép `huggingface.co` và `us.aws.cdn.hf.co`.
+  - Phụ đề hiện ô vuông: font thiếu dấu tiếng Việt, đổi `--font` hoặc dùng `--fontsdir`.
