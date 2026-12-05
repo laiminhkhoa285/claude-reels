@@ -1,0 +1,13 @@
+{
+ "shots": [
+  {"clip": "01_IMG_3288.mov", "start": 0.2, "duration": 3.0, "note": "đi bộ cùng Khôi (tiêu đề)"},
+  {"clip": "01_IMG_3288.mov", "start": 7.0, "duration": 2.5, "note": "Khôi quay lại nhìn ba"},
+  {"clip": "03_IMG_3290.mov", "start": 0.2, "duration": 3.0, "note": "tới quán, nhìn ra phố"},
+  {"clip": "02_IMG_3289.mov", "start": 0.4, "duration": 2.5, "note": "Khôi ngồi bàn cà phê"},
+  {"clip": "03_IMG_3290.mov", "start": 3.5, "duration": 2.0, "note": "hiên quán, cảnh phố"},
+  {"clip": "02_IMG_3289.mov", "start": 4.6, "duration": 2.0, "note": "Khôi ngồi, kết"}
+ ],
+ "titles": [
+  {"text": "Buổi sáng cuối tuần|của ba và Khôi", "start": 0.3, "end": 2.9, "pos": "top"}
+ ]
+}

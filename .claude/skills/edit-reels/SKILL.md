@@ -102,6 +102,29 @@ Tuỳ chọn hay dùng:
    `ffmpeg -ss 3 -i output/reel.mp4 -frames:v 1 -vf scale=540:-2 f.jpg` rồi Read ảnh.
 3. Báo cho người dùng: thời lượng, số cảnh, đường dẫn file. Hỏi có muốn chỉnh gì (giọng, nhịp, clip từng câu, màu phụ đề) không.
 
+
+## 2b. Video chỉ có nhạc (không giọng đọc): lệnh `montage`
+
+Dùng cho vlog ngắn, cảnh đẹp, khoảnh khắc gia đình…
+
+1. `inspect` clip và **xem ảnh** để tìm khoảnh khắc đẹp (ví dụ người quay lại nhìn máy, cười). Cần chính xác thì trích thêm khung dày hơn quanh mốc đó.
+2. Nhạc: dùng nhạc người dùng đưa, hoặc tự tạo nhạc không bản quyền:
+   ```bash
+   python3 <skill>/scripts/gen_music.py -o projects/X/music.wav --seconds 15 --bpm 120 --seed 1   # --mood chill để êm hơn, đổi --seed để có giai điệu khác
+   ```
+3. Viết `projects/X/plan.json`. Ở 120 BPM mỗi phách là 0,5 s, nên cho thời lượng cảnh là bội của 0,5 để chuyển cảnh khớp nhịp. Tổng các `duration` bằng độ dài video:
+   ```json
+   {"shots": [{"clip": "01.mov", "start": 0.2, "duration": 3.0}, ...],
+    "titles": [{"text": "Dòng 1|dòng 2 (màu nhấn)", "start": 0.3, "end": 2.9, "pos": "top"}]}
+   ```
+   `pos` nhận `top`, `center` hoặc `bottom`. Không dùng emoji trong chữ vì libass hiển thị emoji không đẹp.
+4. Dựng:
+   ```bash
+   python3 $R montage --plan projects/X/plan.json --clips projects/X/clips --music projects/X/music.wav -o projects/X/output/video.mp4
+   ```
+   Tuỳ chọn: `--xfade 0.35` (chuyển cảnh mềm, 0 = cắt thẳng), `--transition fade|smoothleft|circleopen…`, `--grade warm|cool|vivid|none` (mặc định warm), `--ambient 0.1` (giữ chút tiếng gốc), `--title-font "Baloo 2"` (font tròn có kèm trong `assets/fonts`, hỗ trợ tiếng Việt), `--title-size 132`, `--title-accent "#FFD166"`.
+5. Nên xuất thêm bản **không nhạc** (bỏ `--music`) để người dùng tự gắn nhạc thịnh hành ngay trong TikTok/Instagram.
+
 ## 3. Lưu ý
 - Clip iPhone HDR được tự chuyển sang SDR để màu không bị bạc.
 - Clip ngắn hơn shot: tự làm chậm nhẹ (tới 0.72×) hoặc lặp lại.

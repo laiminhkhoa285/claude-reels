@@ -605,6 +605,128 @@ def cmd_build(args) -> None:
         log(f"ảnh xem trước: {prev}")
 
 
+# --------------------------------------------------------------------------- montage (chỉ nhạc)
+SKILL_FONTS = Path(__file__).resolve().parent.parent / "assets" / "fonts"
+
+
+def write_title_ass(path: Path, titles: list[dict], a) -> None:
+    """titles: [{text, start, end, pos: 'top'|'center'|'bottom'}]; '|' trong text = xuống dòng."""
+    base = hex_to_ass(a.title_color)
+    accent = hex_to_ass(a.title_accent)
+    head = (
+        "[Script Info]\nScriptType: v4.00+\nWrapStyle: 0\nScaledBorderAndShadow: yes\n"
+        f"PlayResX: {W}\nPlayResY: {H}\n\n[V4+ Styles]\n"
+        "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, "
+        "Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, "
+        "Alignment, MarginL, MarginR, MarginV, Encoding\n"
+        f"Style: T,{a.title_font},{a.title_size},{base},{base},&H00202020,&H78000000,"
+        f"-1,0,0,0,100,100,1,0,1,{a.title_outline},4,5,60,60,0,1\n\n"
+        "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"
+    )
+    ys = {"top": int(H * 0.24), "center": int(H * 0.45), "bottom": int(H * 0.72)}
+    lines = []
+    for t in titles:
+        y = ys.get(t.get("pos", "top"), ys["top"])
+        parts = [ass_escape(x.strip()) for x in t["text"].split("|")]
+        # dòng 2 trở đi dùng màu nhấn, nhỏ hơn chút
+        body = parts[0]
+        for extra in parts[1:]:
+            body += r"\N{\c" + accent + r"\fscx92\fscy92}" + extra + r"{\c" + base + r"\fscx100\fscy100}"
+        intro = (r"{\an5\pos(%d,%d)\fad(450,450)\fscx80\fscy80\t(0,380,\fscx104\fscy104)"
+                 r"\t(380,560,\fscx100\fscy100)}" % (W // 2, y))
+        lines.append(f"Dialogue: 0,{ass_time(t['start'])},{ass_time(t['end'])},T,,0,0,0,,{intro}{body}")
+    path.write_text(head + "\n".join(lines) + "\n", encoding="utf-8")
+
+
+def cmd_montage(args) -> None:
+    plan_path = Path(args.plan)
+    cfg = json.loads(plan_path.read_text(encoding="utf-8"))
+    shots = cfg["shots"]
+    if not shots:
+        die("plan không có shot nào")
+    clips_dir = Path(args.clips)
+    infos = {}
+    for sh in shots:
+        if sh["clip"] not in infos:
+            cp = clips_dir / sh["clip"]
+            if not cp.exists():
+                die(f"không thấy clip {cp}")
+            infos[sh["clip"]] = media_info(cp)
+    T = max(0.0, args.xfade)
+    durs = [float(sh["duration"]) for sh in shots]
+    total = sum(durs)
+    out = Path(args.out)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    work = Path(tempfile.mkdtemp(prefix="montage_"))
+    try:
+        segs = []
+        for k, sh in enumerate(shots):
+            d = durs[k] + (T if k < len(shots) - 1 else 0)
+            seg = work / f"s{k:02d}.mov"
+            log(f"shot {k + 1}/{len(shots)}: {sh['clip']} @{float(sh.get('start', 0)):.1f}s, {durs[k]:.2f}s")
+            render_shot(clips_dir / sh["clip"], infos[sh["clip"]], float(sh.get("start", 0)), d, seg, args,
+                        ambient=args.ambient > 0)
+            segs.append(seg)
+        # ghép có chuyển cảnh mềm
+        inputs = []
+        for sgm in segs:
+            inputs += ["-i", str(sgm)]
+        fc = []
+        if len(segs) == 1 or T == 0:
+            fc.append("".join(f"[{i}:v][{i}:a]" for i in range(len(segs)))
+                      + f"concat=n={len(segs)}:v=1:a=1[v][amb]")
+        else:
+            prev, aprev, off = "[0:v]", "[0:a]", 0.0
+            for i in range(1, len(segs)):
+                off += durs[i - 1]
+                trans = args.transition
+                fc.append(f"{prev}[{i}:v]xfade=transition={trans}:duration={T:.3f}:offset={off - T * 0:.3f}[v{i}]")
+                fc.append(f"{aprev}[{i}:a]acrossfade=d={T:.3f}[a{i}]")
+                prev, aprev = f"[v{i}]", f"[a{i}]"
+            fc.append(f"{prev}null[v]")
+            fc.append(f"{aprev}anull[amb]")
+        vlabel = "[v]"
+        titles = cfg.get("titles", [])
+        if titles:
+            ass = work / "titles.ass"
+            write_title_ass(ass, titles, args)
+            fontsdir = args.fontsdir or (str(SKILL_FONTS) if SKILL_FONTS.is_dir() else "")
+            fd = f":fontsdir='{fontsdir}'" if fontsdir else ""
+            fc.append(f"[v]ass='{ass.as_posix()}'{fd}[vt]")
+            vlabel = "[vt]"
+        n = len(segs)
+        mix = []
+        if args.music:
+            inputs += ["-stream_loop", "-1", "-i", str(args.music)]
+            fc.append(f"[{n}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{total:.3f},"
+                      f"volume={args.music_volume},afade=t=in:d=0.3,afade=t=out:st={max(0, total - 1.5):.3f}:d=1.5[mu]")
+            mix.append("[mu]")
+        if args.ambient > 0:
+            mix.append("[amb]")
+        else:
+            fc.append("[amb]anullsink")
+        if mix:
+            fc.append(f"{''.join(mix)}amix=inputs={len(mix)}:normalize=0:duration=longest,"
+                      f"atrim=0:{total:.3f},loudnorm=I={args.lufs}:TP=-1.5:LRA=11,aresample=48000[aout]")
+            amap = ["-map", "[aout]", "-c:a", "aac", "-b:a", "192k"]
+        else:
+            amap = ["-an"]
+        fc.append(f"{vlabel}trim=0:{total:.3f},setpts=PTS-STARTPTS,fade=t=out:st={max(0, total - 0.5):.3f}:d=0.5[vo]")
+        cmd = ["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", ";".join(fc),
+               "-map", "[vo]", *amap, "-t", f"{total:.3f}",
+               "-c:v", "libx264", "-preset", args.preset, "-crf", str(args.crf), "-profile:v", "high",
+               "-pix_fmt", "yuv420p", "-r", str(FPS), "-movflags", "+faststart", str(out)]
+        log("đang ghép chuyển cảnh, chữ, nhạc và xuất file...")
+        run(cmd)
+    finally:
+        if args.keep_temp:
+            log(f"giữ file tạm ở {work}")
+        else:
+            shutil.rmtree(work, ignore_errors=True)
+    mi = media_info(out)
+    log(f"XONG: {out} ({mi['duration']:.1f}s, {mi.get('width')}x{mi.get('height')}, {len(shots)} shot)")
+
+
 # --------------------------------------------------------------------------- CLI
 def add_shot_args(p):
     p.add_argument("--max-shot", type=float, default=3.0, help="độ dài lời đọc tối đa mỗi cảnh (giây), mặc định 3.0")
@@ -682,6 +804,31 @@ def main() -> None:
     p.add_argument("-o", "--out", default="output/reel.mp4")
     add_shot_args(p)
     p.set_defaults(fn=cmd_build)
+
+    p = sub.add_parser("montage", help="dựng video chỉ có nhạc (không giọng đọc) từ plan.json")
+    p.add_argument("--plan", required=True,
+                   help='JSON: {"shots":[{"clip","start","duration"}], "titles":[{"text","start","end","pos"}]}')
+    p.add_argument("--clips", required=True)
+    p.add_argument("--music", help="nhạc nền (hoặc tạo bằng gen_music.py)")
+    p.add_argument("--music-volume", type=float, default=1.0)
+    p.add_argument("--ambient", type=float, default=0.0, help="giữ tiếng gốc của clip, 0-1")
+    p.add_argument("--xfade", type=float, default=0.35, help="độ dài chuyển cảnh mềm (giây), 0 = cắt thẳng")
+    p.add_argument("--transition", default="fade", help="fade | smoothleft | smoothup | circleopen | dissolve ...")
+    p.add_argument("--fit", choices=["cover", "blur"], default="cover")
+    p.add_argument("--zoom", type=float, default=0.04)
+    p.add_argument("--grade", choices=["none", "warm", "cool", "vivid"], default="warm")
+    p.add_argument("--title-font", default="Baloo 2")
+    p.add_argument("--title-size", type=int, default=132)
+    p.add_argument("--title-outline", type=int, default=8)
+    p.add_argument("--title-color", default="#FFFFFF")
+    p.add_argument("--title-accent", default="#FFD166")
+    p.add_argument("--fontsdir")
+    p.add_argument("--lufs", type=float, default=-14.0)
+    p.add_argument("--crf", type=int, default=19)
+    p.add_argument("--preset", default="medium")
+    p.add_argument("--keep-temp", action="store_true")
+    p.add_argument("-o", "--out", default="output/montage.mp4")
+    p.set_defaults(fn=cmd_montage)
 
     args = ap.parse_args()
     args.fn(args)
