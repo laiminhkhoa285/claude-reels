@@ -152,6 +152,14 @@ def attach_script_text(words: list[dict], script: str) -> list[dict]:
 def cmd_voice(args) -> None:
     import edge_tts  # noqa
 
+    # edge-tts ghim chứng chỉ của certifi; sau proxy có CA riêng thì dùng SSL_CERT_FILE.
+    ca = os.environ.get("SSL_CERT_FILE")
+    if ca and os.path.exists(ca):
+        import ssl
+        import edge_tts.communicate as _c
+        import edge_tts.network as _n
+        _n.SSL_CTX = _c.SSL_CTX = ssl.create_default_context(cafile=ca)
+
     script_path = Path(args.script)
     text = script_path.read_text(encoding="utf-8").strip()
     if not text:

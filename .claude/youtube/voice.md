@@ -7,14 +7,15 @@ Các skill `/yt-*` đều đọc file này trước khi viết. Còn trống th�
 Một người cụ thể, không phải "mọi người". Ví dụ: "dân văn phòng 25–32 tuổi ở Sài Gòn, thích đi cà phê cuối tuần nhưng ngán quán đông".
 
 - Giới tính: cả nam và nữ, nên lời văn trung tính, không nói riêng với một giới
-- Độ tuổi, nơi sống, sở thích: (chưa điền)
+- Độ tuổi: sinh viên (khoảng 18–24)
+- Nơi sống, sở thích: (chưa điền)
 
 ## Chủ đề kênh
-- (chưa điền)
+- Đời sống sinh viên
 
 ## Định dạng
 - Loại: YouTube Shorts dọc 9:16, 20–45 giây, không lộ mặt, cảnh quay POV
-- Giọng: AI tiếng Việt, (nữ HoaiMy / nam NamMinh), tốc độ +8%
+- Giọng: AI tiếng Việt, đang chọn (nghe mẫu trong `projects/giong-mau/`), tốc độ +8%
 - Phụ đề: có, tô màu chữ đang đọc
 - Cách mở đầu: hook ngay câu đầu, không chào hỏi, không giới thiệu kênh
 - Cách kết: một lời kêu gọi duy nhất (chưa chọn: follow / lưu lại / bình luận)

@@ -143,5 +143,6 @@ Repo có thêm 5 skill YouTube (`yt-plan`, `yt-script`, `yt-package`, `yt-seo`, 
 - Giọng AI của edge-tts là dịch vụ đọc của Microsoft Edge, miễn phí nhưng không có cam kết chính thức. Nếu nó lỗi, người dùng có thể tự thu âm và dùng `transcribe`.
 - Lỗi thường gặp:
   - `Cannot connect to host speech.platform.bing.com` hoặc 403: mạng chặn, cần thêm host.
+  - `CERTIFICATE_VERIFY_FAILED` khi tạo giọng: mạng đi qua proxy có chứng chỉ riêng. Chạy với `SSL_CERT_FILE=<file CA của proxy>` (trong môi trường cloud của Claude là `/root/.ccr/ca-bundle.crt`); `reel.py voice` sẽ tự dùng file đó.
   - `403` khi tải mô hình Whisper: cần cho phép `huggingface.co` và `us.aws.cdn.hf.co`.
   - Phụ đề hiện ô vuông: font thiếu dấu tiếng Việt, đổi `--font` hoặc dùng `--fontsdir`.
