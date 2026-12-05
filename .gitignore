@@ -16,3 +16,5 @@
 projects/*/output/
 projects/*/.sheets/
 __pycache__/
+.cache/
+*.srt
