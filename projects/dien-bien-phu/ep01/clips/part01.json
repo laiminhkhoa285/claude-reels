@@ -1,0 +1,67 @@
+{
+ "title": "Canh bạc của người Pháp",
+ "source": "Nguồn: Wikipedia tiếng Việt, bài “Chiến dịch Điện Biên Phủ”",
+ "brand": "ĐIỆN BIÊN PHỦ · TẬP 01",
+ "format": "9:16",
+ "theme": "sepia",
+ "voice": "nam",
+ "rate": "+2%",
+ "corner": "PHẦN 1/6",
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "Tập 01 · Tháng 11/1953",
+   "title": "Canh bạc của **người Pháp**",
+   "subtitle": "Điện Biên Phủ – 56 ngày đêm làm thay đổi lịch sử",
+   "say": [
+    "Mười giờ ba mươi lăm phút, ngày hai mươi tháng mười một năm một nghìn chín trăm năm mươi ba.",
+    "Những chiếc dù của quân Pháp bung ra trên bầu trời một thung lũng hẻo lánh ở Tây Bắc Việt Nam.",
+    "Đó là nước đi mở đầu cho một canh bạc lớn. Đây là Điện Biên Phủ, năm mươi sáu ngày đêm làm thay đổi lịch sử. Tập một: Canh bạc của người Pháp."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Cuối năm 1953",
+   "heading": "Cuộc chiến bước sang **năm thứ 8**",
+   "body": "Quân Pháp lâm vào thế bị động và ngày càng lún sâu vào thất bại trên hầu khắp các chiến trường.",
+   "say": [
+    "Cuối năm một nghìn chín trăm năm mươi ba, chiến tranh Đông Dương đã kéo dài tám năm.",
+    "Quân Pháp lâm vào thế bị động, ngày càng lún sâu vào thất bại trên hầu khắp các chiến trường."
+   ]
+  },
+  {
+   "type": "number",
+   "value": "73%",
+   "label": "chiến phí của Pháp ở Đông Dương do Mỹ chi trả",
+   "note": "tính đến năm 1954",
+   "say": [
+    "Nền kinh tế Pháp gần như không còn gánh nổi chi phí cho cuộc chiến.",
+    "Tới năm một nghìn chín trăm năm mươi tư, bảy mươi ba phần trăm chiến phí của Pháp ở Đông Dương là do Mỹ chi trả."
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "Địa vị của chúng ta đã chuyển thành địa vị của **một kẻ đánh thuê** đơn thuần cho Mỹ.",
+   "author": "Tướng Henri Navarre, hồi ký",
+   "say": "Sự phụ thuộc lớn đến mức chính tướng Na-va của Pháp phải than phiền trong hồi ký: địa vị của chúng ta đã chuyển thành địa vị của một kẻ đánh thuê đơn thuần cho Mỹ."
+  },
+  {
+   "type": "point",
+   "label": "Henri Navarre",
+   "heading": "Đi tìm một **chiến thắng quyết định**",
+   "body": "Pháp cử Navarre làm Tổng Chỉ huy ở Đông Dương, để có một chiến thắng quân sự làm cơ sở cho đàm phán hòa bình trên thế mạnh.",
+   "say": [
+    "Pháp muốn chấm dứt chiến tranh, nhưng phải bằng một lối thoát danh dự.",
+    "Họ cử Tổng Chỉ huy Hen-ri Na-va sang Đông Dương, với nhiệm vụ giành một chiến thắng quân sự quyết định, để Pháp ngồi vào bàn đàm phán trên thế mạnh."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Tập 01",
+   "heading": "Xem tiếp **phần 2**",
+   "body": "Canh bạc của người Pháp",
+   "say": "Mời bạn xem tiếp phần 2.",
+   "min": 3.0
+  }
+ ]
+}

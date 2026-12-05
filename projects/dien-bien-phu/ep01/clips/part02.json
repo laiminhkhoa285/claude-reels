@@ -1,0 +1,75 @@
+{
+ "title": "Canh bạc của người Pháp",
+ "source": "Nguồn: Wikipedia tiếng Việt, bài “Chiến dịch Điện Biên Phủ”",
+ "brand": "ĐIỆN BIÊN PHỦ · TẬP 01",
+ "format": "9:16",
+ "theme": "sepia",
+ "voice": "nam",
+ "rate": "+2%",
+ "corner": "PHẦN 2/6",
+ "scenes": [
+  {
+   "type": "timeline",
+   "heading": "Kế hoạch Navarre",
+   "items": [
+    {
+     "time": "Bước 1",
+     "text": "Thu Đông 1953 – Xuân 1954: **phòng ngự** ở miền Bắc, tập trung lực lượng cơ động lớn, tiến công ở miền Nam"
+    },
+    {
+     "time": "Bước 2",
+     "text": "Từ Thu Đông 1954: **dồn toàn lực ra Bắc**, buộc Việt Minh đàm phán theo điều kiện của Pháp"
+    }
+   ],
+   "say": [
+    "Kế hoạch mang tên Na-va gồm hai bước.",
+    "Bước một, trong thu đông năm năm mươi ba và xuân năm năm mươi tư: giữ thế phòng ngự ở miền Bắc, tập trung một lực lượng cơ động lớn, đồng thời tiến công ở miền Nam.",
+    "Bước hai, từ thu đông năm năm mươi tư: dồn toàn lực ra Bắc, giành thắng lợi quân sự lớn, buộc Việt Minh phải đàm phán theo điều kiện của Pháp."
+   ]
+  },
+  {
+   "type": "compare",
+   "heading": "Tương quan lực lượng trước mùa khô 1953–1954",
+   "left": {
+    "title": "Quân Pháp",
+    "items": [
+     "445.000 quân",
+     "267 tiểu đoàn bộ binh",
+     "580 máy bay, 391 tàu"
+    ]
+   },
+   "right": {
+    "title": "Quân đội Nhân dân Việt Nam",
+    "items": [
+     "252.000 quân",
+     "127 tiểu đoàn bộ binh",
+     "Vẫn đơn thuần là bộ binh"
+    ]
+   },
+   "say": [
+    "Trên giấy tờ, Pháp vượt trội.",
+    "Họ có bốn trăm bốn mươi lăm nghìn quân, hai trăm sáu mươi bảy tiểu đoàn bộ binh, năm trăm tám mươi máy bay và ba trăm chín mươi mốt tàu.",
+    "Trong khi Quân đội Nhân dân Việt Nam có hai trăm năm mươi hai nghìn quân, một trăm hai mươi bảy tiểu đoàn, và lực lượng vẫn đơn thuần là bộ binh."
+   ]
+  },
+  {
+   "type": "number",
+   "value": "185/267",
+   "count": false,
+   "label": "tiểu đoàn Pháp phải làm nhiệm vụ chiếm đóng",
+   "note": "chỉ còn 82 tiểu đoàn cơ động",
+   "say": [
+    "Nhưng chiến tranh nhân dân và lối đánh du kích đã buộc Pháp phải dàn mỏng lực lượng.",
+    "Trong hai trăm sáu mươi bảy tiểu đoàn, có tới một trăm tám mươi lăm tiểu đoàn phải làm nhiệm vụ chiếm đóng. Chỉ còn tám mươi hai tiểu đoàn để cơ động."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Tập 01",
+   "heading": "Xem tiếp **phần 3**",
+   "body": "Canh bạc của người Pháp",
+   "say": "Mời bạn xem tiếp phần 3.",
+   "min": 3.0
+  }
+ ]
+}

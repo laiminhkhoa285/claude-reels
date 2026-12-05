@@ -1,0 +1,155 @@
+{
+ "title": "Canh bạc của người Pháp",
+ "source": "Nguồn: Wikipedia tiếng Việt, bài “Chiến dịch Điện Biên Phủ”",
+ "brand": "ĐIỆN BIÊN PHỦ · TẬP 01",
+ "format": "9:16",
+ "theme": "sepia",
+ "voice": "nam",
+ "rate": "+2%",
+ "corner": "PHẦN 3/6",
+ "scenes": [
+  {
+   "type": "quote",
+   "text": "Địch tập trung quân cơ động để tạo nên sức mạnh... **Không sợ!** Ta buộc chúng phải phân tán binh lực thì sức mạnh đó không còn.",
+   "author": "Chủ tịch Hồ Chí Minh, cuối tháng 8/1953",
+   "say": "Tại cuộc họp bàn kế hoạch tác chiến, Chủ tịch Hồ Chí Minh tổng kết: Địch tập trung quân cơ động để tạo nên sức mạnh. Không sợ! Ta buộc chúng phải phân tán binh lực thì sức mạnh đó không còn."
+  },
+  {
+   "type": "point",
+   "label": "Nỗi ám ảnh",
+   "heading": "Hội chứng **Thượng Lào**",
+   "body": "Nếu Việt Minh kiểm soát cả miền cực Bắc Đông Dương, nước Pháp sẽ tỏ ra bất lực trong việc bảo vệ các quốc gia liên kết.",
+   "say": [
+    "Với Na-va, có một nỗi ám ảnh: Thượng Lào, nơi có kinh đô Luông Pha-bang.",
+    "Nếu cả miền cực Bắc Đông Dương rơi vào tay Việt Minh, nước Pháp sẽ tỏ ra bất lực trong việc bảo vệ các quốc gia liên kết. Một thất bại chính trị mà Pháp không thể chấp nhận."
+   ]
+  },
+  {
+   "type": "map",
+   "heading": "Vị trí Điện Biên Phủ",
+   "aspect": 1.5,
+   "rim": 0.05,
+   "labels": [
+    {
+     "text": "VIỆT NAM",
+     "x": 0.72,
+     "y": 0.3
+    },
+    {
+     "text": "LÀO",
+     "x": 0.2,
+     "y": 0.62
+    }
+   ],
+   "areas": [
+    {
+     "points": [
+      [
+       0,
+       0.42
+      ],
+      [
+       0.18,
+       0.35
+      ],
+      [
+       0.34,
+       0.5
+      ],
+      [
+       0.36,
+       0.7
+      ],
+      [
+       0.5,
+       0.95
+      ],
+      [
+       0.5,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "color": "muted",
+     "alpha": 35
+    }
+   ],
+   "points": [
+    {
+     "x": 0.34,
+     "y": 0.42,
+     "label": "Điện Biên Phủ",
+     "color": "accent2",
+     "size": 40,
+     "label_size": 36,
+     "slot": 1
+    },
+    {
+     "x": 0.86,
+     "y": 0.55,
+     "label": "Hà Nội",
+     "shape": "square",
+     "color": "accent",
+     "slot": 2,
+     "pos": "left"
+    },
+    {
+     "x": 0.36,
+     "y": 0.12,
+     "label": "Lai Châu",
+     "color": "accent",
+     "slot": 3
+    },
+    {
+     "x": 0.16,
+     "y": 0.84,
+     "label": "Luangprabang",
+     "color": "accent",
+     "slot": 4
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.82,
+      0.53
+     ],
+     "to": [
+      0.4,
+      0.43
+     ],
+     "color": "muted",
+     "width": 5,
+     "slot": 2
+    }
+   ],
+   "say": [
+    "Để chặn đường vào Thượng Lào, người Pháp để mắt tới một thung lũng ở Tây Bắc.",
+    "Điện Biên Phủ cách Hà Nội ba trăm ki lô mét về phía tây,",
+    "cách Lai Châu tám mươi ki lô mét về phía nam,",
+    "và là một điểm chiến lược để bảo vệ tây bắc Lào cùng kinh đô Luông Pha-bang."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Tướng René Cogny",
+   "heading": "**Chiếc chìa khoá** của Thượng Lào",
+   "body": "Một thung lũng dài 15 km, rộng 5 km, sông Nậm Rốm chảy qua, có sẵn một sân bay dã chiến bỏ hoang từ năm 1945.",
+   "say": [
+    "Đó là một thung lũng phì nhiêu, dài mười lăm ki lô mét, rộng năm ki lô mét, có sông Nậm Rốm chảy qua và một sân bay dã chiến bị bỏ hoang từ năm bốn mươi lăm.",
+    "Tướng Cô-nhi, Tư lệnh Bắc Bộ, gọi nơi này là một căn cứ bộ binh, không quân lý tưởng, là chiếc chìa khoá của Thượng Lào."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Tập 01",
+   "heading": "Xem tiếp **phần 4**",
+   "body": "Canh bạc của người Pháp",
+   "say": "Mời bạn xem tiếp phần 4.",
+   "min": 3.0
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "title": "Canh bạc của người Pháp",
+ "source": "Nguồn: Wikipedia tiếng Việt, bài “Chiến dịch Điện Biên Phủ”",
+ "brand": "ĐIỆN BIÊN PHỦ · TẬP 01",
+ "format": "9:16",
+ "theme": "sepia",
+ "voice": "nam",
+ "rate": "+2%",
+ "corner": "PHẦN 4/6",
+ "scenes": [
+  {
+   "type": "timeline",
+   "heading": "Chiến dịch Castor",
+   "items": [
+    {
+     "time": "20/11/1953",
+     "text": "10 giờ 35: quân Pháp bắt đầu **nhảy dù** xuống Điện Biên Phủ"
+    },
+    {
+     "time": "20–22/11",
+     "text": "Thả xuống cánh đồng Mường Thanh **6 tiểu đoàn dù**, khoảng 4.500 quân"
+    },
+    {
+     "time": "24/11",
+     "text": "Đường băng được sửa xong, **máy bay hạ cánh** được"
+    }
+   ],
+   "say": [
+    "Cuộc hành quân mang tên Cát-xtô.",
+    "Mười giờ ba mươi lăm phút sáng ngày hai mươi tháng mười một, lính dù Pháp bắt đầu nhảy xuống thung lũng.",
+    "Chỉ trong ba ngày, Pháp ném xuống cánh đồng Mường Thanh sáu tiểu đoàn dù, khoảng bốn nghìn rưỡi quân.",
+    "Ngày hai mươi tư tháng mười một, đường băng được sửa xong. Máy bay lại có thể hạ cánh."
+   ]
+  },
+  {
+   "type": "number",
+   "value": "185",
+   "label": "người tới được Điện Biên Phủ",
+   "note": "trong số 2.100 quân Pháp rút khỏi Lai Châu",
+   "say": [
+    "Tháng mười hai, trước sức ép của Đại đoàn ba trăm mười sáu, Pháp buộc phải rút quân khỏi Lai Châu về Điện Biên Phủ.",
+    "Trên đường rút, họ gần như bị xóa sổ. Trong số hai nghìn một trăm người rời Lai Châu, chỉ một trăm tám mươi lăm người tới được Điện Biên Phủ."
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "Có cần bảo vệ Lào hay không? Tôi thì chỉ còn một cách **chấp nhận phương án chiến đấu ở Điện Biên Phủ**.",
+   "author": "Tướng Henri Navarre",
+   "say": [
+    "Ngày ba tháng mười hai năm năm mươi ba, Na-va quyết định chấp nhận chiến đấu ở Điện Biên Phủ.",
+    "Ông viết: Có cần bảo vệ Lào hay không? Tôi thì chỉ còn một cách chấp nhận phương án chiến đấu ở Điện Biên Phủ."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Tập 01",
+   "heading": "Xem tiếp **phần 5**",
+   "body": "Canh bạc của người Pháp",
+   "say": "Mời bạn xem tiếp phần 5.",
+   "min": 3.0
+  }
+ ]
+}

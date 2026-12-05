@@ -1,0 +1,53 @@
+{
+ "title": "Quyết định khó khăn nhất",
+ "source": "Nguồn: Wikipedia tiếng Việt, bài “Chiến dịch Điện Biên Phủ”",
+ "brand": "ĐIỆN BIÊN PHỦ · TẬP 02",
+ "format": "9:16",
+ "theme": "sepia",
+ "voice": "nam",
+ "rate": "+2%",
+ "corner": "PHẦN 6/6",
+ "scenes": [
+  {
+   "type": "quote",
+   "text": "Nếu tướng Giáp tiến công vào khoảng 25 tháng 1 như ý đồ ban đầu thì **chắc chắn ông ta sẽ thất bại**. Nhưng không may cho chúng ta, ông ta đã nhận ra điều đó.",
+   "author": "Tướng Henri Navarre, hồi ký",
+   "say": "Nhiều năm sau, chính tướng Na-va thừa nhận trong hồi ký: Nếu tướng Giáp tiến công vào khoảng hai mươi lăm tháng một như ý đồ ban đầu thì chắc chắn ông ta sẽ thất bại. Nhưng không may cho chúng ta, ông ta đã nhận ra điều đó."
+  },
+  {
+   "type": "timeline",
+   "heading": "Vòng vây khép lại",
+   "items": [
+    {
+     "time": "31/1/1954",
+     "text": "Tập đoàn cứ điểm lần đầu hứng **pháo kích trực tiếp**; quân Pháp hoàn toàn bị bao vây"
+    },
+    {
+     "time": "11/3/1954",
+     "text": "Chủ tịch Hồ Chí Minh gửi thư: **“Các chú sắp ra trận...”**"
+    }
+   ],
+   "say": [
+    "Ngày ba mươi mốt tháng một năm năm mươi tư, tập đoàn cứ điểm lần đầu hứng chịu pháo kích trực tiếp. Các toán tuần tra Pháp chạm trán bộ đội Việt Nam ở khắp các hướng. Quân Pháp đã hoàn toàn bị bao vây.",
+    "Ngày mười một tháng ba, Chủ tịch Hồ Chí Minh gửi thư tới các chiến sĩ: Các chú sắp ra trận. Nhiệm vụ các chú lần này rất to lớn, khó khăn nhưng rất vinh quang. Chúc các chú thắng to!"
+   ]
+  },
+  {
+   "type": "outro",
+   "heading": "Từ “nhanh” sang “chắc”",
+   "items": [
+    "Hoãn trận đánh khi **mọi thứ đã sẵn sàng**",
+    "Kéo pháo ra, chuẩn bị lại **gần 2 tháng**",
+    "Chọn **đánh chắc tiến chắc**, bóc vỏ từng cứ điểm"
+   ],
+   "cta": "Tập 03 · Sức mạnh của cả một dân tộc",
+   "say": [
+    "Tóm lại,",
+    "tướng Giáp đã hoãn trận đánh đúng lúc mọi thứ tưởng như đã sẵn sàng,",
+    "kéo pháo ra và chuẩn bị lại gần hai tháng,",
+    "để chọn con đường đánh chắc tiến chắc.",
+    "Nhưng đánh dài ngày nghĩa là phải nuôi hàng vạn con người giữa núi rừng, cách hậu phương hàng trăm ki lô mét. Người Pháp tin điều đó là không thể. Đón xem tập ba: Sức mạnh của cả một dân tộc."
+   ]
+  }
+ ]
+}

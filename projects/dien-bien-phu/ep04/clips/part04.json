@@ -1,0 +1,173 @@
+{
+ "title": "56 ngày đêm lịch sử",
+ "source": "Nguồn: Wikipedia tiếng Việt, bài “Chiến dịch Điện Biên Phủ”",
+ "brand": "ĐIỆN BIÊN PHỦ · TẬP 04",
+ "format": "9:16",
+ "theme": "sepia",
+ "voice": "nam",
+ "rate": "+2%",
+ "corner": "PHẦN 4/8",
+ "scenes": [
+  {
+   "type": "map",
+   "heading": "Đợt 2: dãy cao điểm phía đông",
+   "aspect": 1.35,
+   "river": [
+    [
+     0.44,
+     0.0
+    ],
+    [
+     0.47,
+     0.16
+    ],
+    [
+     0.44,
+     0.32
+    ],
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.47,
+     0.68
+    ],
+    [
+     0.52,
+     0.84
+    ],
+    [
+     0.5,
+     1.0
+    ]
+   ],
+   "points": [
+    {
+     "x": 0.42,
+     "y": 0.5,
+     "label": "Sở chỉ huy",
+     "shape": "square",
+     "color": "muted",
+     "size": 32,
+     "pos": "left"
+    },
+    {
+     "x": 0.72,
+     "y": 0.2,
+     "label": "E",
+     "color": "accent2",
+     "slot": 1
+    },
+    {
+     "x": 0.65,
+     "y": 0.32,
+     "label": "D1",
+     "color": "accent2",
+     "slot": 1
+    },
+    {
+     "x": 0.75,
+     "y": 0.47,
+     "label": "C1",
+     "color": "accent2",
+     "slot": 1
+    },
+    {
+     "x": 0.62,
+     "y": 0.6,
+     "label": "A1 (Eliane 2)",
+     "color": "accent",
+     "size": 40,
+     "pos": "bottom",
+     "slot": 2
+    },
+    {
+     "x": 0.8,
+     "y": 0.64,
+     "label": "C2",
+     "color": "accent",
+     "slot": 2
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.97,
+      0.1
+     ],
+     "to": [
+      0.76,
+      0.19
+     ],
+     "slot": 1
+    },
+    {
+     "from": [
+      0.97,
+      0.3
+     ],
+     "to": [
+      0.7,
+      0.32
+     ],
+     "slot": 1
+    },
+    {
+     "from": [
+      0.97,
+      0.47
+     ],
+     "to": [
+      0.8,
+      0.47
+     ],
+     "slot": 1
+    },
+    {
+     "from": [
+      0.97,
+      0.78
+     ],
+     "to": [
+      0.67,
+      0.63
+     ],
+     "slot": 2
+    }
+   ],
+   "say": [
+    "Mười tám giờ ngày ba mươi tháng ba, đợt hai bắt đầu, nhắm vào dãy đồi phía đông khống chế cánh đồng Mường Thanh.",
+    "Trong đêm, bộ đội chiếm được các cao điểm E, D một và C một.",
+    "Nhưng ở đồi A một, cao điểm then chốt khống chế cả khu vực sở chỉ huy của Đờ Cát, trận đánh giằng co. Quá nửa đêm, mỗi bên giữ được một nửa quả đồi."
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "Thưa Trung tá, chừng nào còn **một người sống sót**, tôi sẽ không bỏ Eliane.",
+   "author": "Thiếu tá Marcel Bigeard, đêm 31/3/1954",
+   "say": [
+    "Những cuộc phản kích của Pháp ngày ba mươi mốt tháng ba đều thất bại.",
+    "Đêm đó, khi được hỏi có giữ được A một không, Thiếu tá Bi-gia trả lời: Thưa Trung tá, chừng nào còn một người sống sót, tôi sẽ không bỏ Eliane. A một trở thành thành lũy cuối cùng của tập đoàn cứ điểm."
+   ]
+  },
+  {
+   "type": "number",
+   "value": "100 km",
+   "label": "chiến hào vây lấn tập đoàn cứ điểm",
+   "note": "sâu 1,7 m; đào vào ban đêm, bộ đội làm việc 14–18 tiếng mỗi ngày",
+   "say": [
+    "Rồi một cuộc chiến khác bắt đầu: cuộc chiến của những chiến hào.",
+    "Hơn một trăm ki lô mét hào được đào, sâu một mét bảy, chủ yếu vào ban đêm. Bộ đội và công binh lao động mười bốn đến mười tám tiếng mỗi ngày, trong mưa dầm, bùn lầy, dưới mưa bom bão đạn."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Tập 04",
+   "heading": "Xem tiếp **phần 5**",
+   "body": "56 ngày đêm lịch sử",
+   "say": "Mời bạn xem tiếp phần 5.",
+   "min": 3.0
+  }
+ ]
+}

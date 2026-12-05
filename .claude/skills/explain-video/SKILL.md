@@ -124,7 +124,23 @@ Giọng đọc được cache trong `.cache/tts/`, nên sửa hình rồi dựng
 | `--no-progress` | tắt thanh tiến độ trên cùng |
 | `--preset veryfast` | xuất nhanh để xem thử |
 
-Nhạc không bản quyền có thể tạo bằng skill edit-reels: `python3 .claude/skills/edit-reels/scripts/gen_music.py -o projects/<ten>/music.wav --seconds 90 --mood chill`.
+**Nhạc nền không bản quyền** (tự tổng hợp, lặp liền mạch):
+```bash
+python3 .claude/skills/explain-video/scripts/make_music.py -o projects/<ten>/music.wav --mood history --seconds 128
+```
+`--mood history` (trầm, trang nghiêm: lịch sử, tư liệu) | `tense` (căng, tối: điều tra, thảm hoạ) | `hopeful` (sáng, nhẹ: khoa học, đời sống). Skill edit-reels cũng có `gen_music.py --mood chill` cho nội dung nhẹ nhàng. Nếu người dùng có bản nhạc riêng được phép dùng, truyền thẳng vào `--music`.
+
+### Bước 5b (tuỳ chọn). Cắt thành clip ~1 phút cho TikTok / Reels / Shorts
+```bash
+python3 $X split projects/<ten>/storyboard.json --format 9:16 --outdir projects/<ten>/clips \
+        --brand "{brand}" --label "Tập 01"              # -> clips/part01.json, part02.json...
+python3 $X build projects/<ten>/clips/part01.json --cache projects/<ten>/.cache/tts \
+        --music projects/<ten>/music.wav -o projects/<ten>/clips/out/p01.mp4
+```
+- Cắt đúng ranh giới cảnh, chọn điểm cắt để mỗi clip gần `--target` (60 giây), trong khoảng `--min` 40 – `--max` 80 giây.
+- Mỗi clip trừ clip cuối có thêm cảnh "Xem tiếp phần k" (lời đọc đổi bằng `--next-say`). Góc phải trên hiện "PHẦN k/n" (đổi bằng `--corner`).
+- Luôn truyền `--cache` trỏ về cache của storyboard gốc để không phải tạo lại giọng đọc.
+- Clip không có cảnh mở đầu riêng: nếu cần "móc câu", sửa cảnh đầu của `partNN.json` trước khi dựng.
 
 ### Bước 6. Kiểm tra trước khi giao
 1. Mở `output/video.preview.jpg` (8 khung).

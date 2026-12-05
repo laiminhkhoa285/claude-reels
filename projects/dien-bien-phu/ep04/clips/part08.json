@@ -1,0 +1,49 @@
+{
+ "title": "56 ngày đêm lịch sử",
+ "source": "Nguồn: Wikipedia tiếng Việt, bài “Chiến dịch Điện Biên Phủ”",
+ "brand": "ĐIỆN BIÊN PHỦ · TẬP 04",
+ "format": "9:16",
+ "theme": "sepia",
+ "voice": "nam",
+ "rate": "+2%",
+ "corner": "PHẦN 8/8",
+ "scenes": [
+  {
+   "type": "number",
+   "value": "4.020",
+   "label": "chiến sĩ Quân đội Nhân dân Việt Nam hy sinh",
+   "note": "cùng 9.691 người bị thương, 792 người mất tích (theo hồ sơ quân y Việt Nam)",
+   "say": [
+    "Chiến thắng phải đổi bằng máu.",
+    "Theo hồ sơ quân y Việt Nam, bốn nghìn không trăm hai mươi chiến sĩ đã hy sinh, chín nghìn sáu trăm chín mươi mốt người bị thương, và bảy trăm chín mươi hai người mất tích."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Những ngôi mộ không tên",
+   "heading": "**3.976** ngôi mộ, chỉ **4** ngôi còn biết tên",
+   "body": "Một trận lũ năm 1954 cuốn trôi bia mộ. Chỉ còn biết tên các anh hùng Bế Văn Đàn, Phan Đình Giót, Tô Vĩnh Diện, Trần Can.",
+   "say": [
+    "Ba nghĩa trang liệt sĩ ở Điện Biên Phủ, gần đồi Độc Lập, đồi Him Lam và đồi A một, có tổng cộng ba nghìn chín trăm bảy mươi sáu ngôi mộ.",
+    "Một trận lũ lớn năm năm mươi tư đã cuốn trôi các bia mộ. Chỉ bốn ngôi mộ còn biết tên: các anh hùng Bế Văn Đàn, Phan Đình Giót, Tô Vĩnh Diện và Trần Can."
+   ]
+  },
+  {
+   "type": "outro",
+   "heading": "56 ngày đêm",
+   "items": [
+    "**Đợt 1**: phân khu Bắc sụp đổ trong 5 ngày",
+    "**Đợt 2**: vây lấn bằng hơn 100 km chiến hào",
+    "**Đợt 3**: A1 thất thủ, Đờ Cát bị bắt sống"
+   ],
+   "cta": "Tập 05 · Chiến thắng làm chấn động thế giới",
+   "say": [
+    "Năm mươi sáu ngày đêm.",
+    "Phân khu Bắc sụp đổ chỉ trong năm ngày.",
+    "Tập đoàn cứ điểm bị bóp nghẹt bằng hơn một trăm ki lô mét chiến hào.",
+    "Và đồi A một thất thủ, tướng Đờ Cát bị bắt sống ngay trong hầm chỉ huy.",
+    "Chỉ một ngày sau, ở Giơ-ne-vơ, Thụy Sĩ, Hội nghị về Đông Dương bắt đầu. Và tiếng vang của Điện Biên Phủ sẽ lan đi rất xa. Đón xem tập năm: Chiến thắng làm chấn động thế giới."
+   ]
+  }
+ ]
+}

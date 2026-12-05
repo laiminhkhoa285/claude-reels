@@ -1,0 +1,68 @@
+{
+ "title": "Sức mạnh của cả một dân tộc",
+ "source": "Nguồn: Wikipedia tiếng Việt, bài “Chiến dịch Điện Biên Phủ”",
+ "brand": "ĐIỆN BIÊN PHỦ · TẬP 03",
+ "format": "9:16",
+ "theme": "sepia",
+ "voice": "nam",
+ "rate": "+2%",
+ "corner": "PHẦN 1/6",
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "Tập 03 · Giai đoạn chuẩn bị",
+   "title": "Sức mạnh của **cả một dân tộc**",
+   "subtitle": "Điện Biên Phủ – 56 ngày đêm làm thay đổi lịch sử",
+   "say": [
+    "Hơn hai triệu dân công, và hơn một trăm nghìn tấn gạo.",
+    "Đó là con số cần có, nếu chỉ dùng đôi vai để gánh lương thực lên Điện Biên Phủ. Một con số không thể nào đáp ứng.",
+    "Vậy người Việt Nam đã làm điều đó bằng cách nào? Tập ba: Sức mạnh của cả một dân tộc."
+   ]
+  },
+  {
+   "type": "bullets",
+   "heading": "Bài toán hậu cần",
+   "numbered": true,
+   "items": [
+    "Ít nhất **4.200 tấn gạo** cho bộ đội",
+    "**100 tấn** rau, **100 tấn** thịt, **80 tấn** muối, **12 tấn** đường",
+    "Vận chuyển qua **500 km** đèo dốc, dưới bom đạn máy bay Pháp"
+   ],
+   "say": [
+    "Bộ Tổng Tham mưu và Tổng cục Cung cấp đã tính toán.",
+    "Bước đầu, chiến dịch cần ít nhất bốn nghìn hai trăm tấn gạo, chưa kể gạo cho dân công.",
+    "Cùng một trăm tấn rau, một trăm tấn thịt, tám mươi tấn muối và mười hai tấn đường.",
+    "Tất cả phải vận chuyển qua chặng đường dài năm trăm ki lô mét, phần lớn là đèo dốc hiểm trở, dưới sự đánh phá thường xuyên của máy bay Pháp."
+   ]
+  },
+  {
+   "type": "number",
+   "value": "24 kg",
+   "label": "gạo ăn dọc đường để 1 kg gạo tới được đích",
+   "note": "nếu gánh bộ bằng đòn gánh, theo kinh nghiệm chiến dịch Tây Bắc năm 1952",
+   "say": [
+    "Theo kinh nghiệm chiến dịch Tây Bắc năm năm mươi hai, nếu dân công gánh gạo bằng đòn gánh,",
+    "thì để có một ki lô gam gạo tới đích, phải có hai mươi bốn ki lô gam gạo ăn dọc đường."
+   ]
+  },
+  {
+   "type": "number",
+   "value": "2 triệu",
+   "count": false,
+   "label": "dân công cần huy động nếu chỉ gánh bộ",
+   "note": "cùng hơn 100.000 tấn gạo từ hậu phương, gấp nhiều lần khả năng có thể huy động",
+   "say": [
+    "Nếu chỉ gánh bộ, phải huy động từ hậu phương hơn một trăm nghìn tấn gạo, và hơn hai triệu dân công.",
+    "Cả hai con số đều cao gấp nhiều lần so với nguồn lực có thể huy động được."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Tập 03",
+   "heading": "Xem tiếp **phần 2**",
+   "body": "Sức mạnh của cả một dân tộc",
+   "say": "Mời bạn xem tiếp phần 2.",
+   "min": 3.0
+  }
+ ]
+}

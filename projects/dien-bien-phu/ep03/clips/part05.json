@@ -1,0 +1,66 @@
+{
+ "title": "Sức mạnh của cả một dân tộc",
+ "source": "Nguồn: Wikipedia tiếng Việt, bài “Chiến dịch Điện Biên Phủ”",
+ "brand": "ĐIỆN BIÊN PHỦ · TẬP 03",
+ "format": "9:16",
+ "theme": "sepia",
+ "voice": "nam",
+ "rate": "+2%",
+ "corner": "PHẦN 5/6",
+ "scenes": [
+  {
+   "type": "bullets",
+   "heading": "Sức người, sức của",
+   "numbered": false,
+   "items": [
+    "**20.991** xe đạp thồ, **11.800** bè mảng",
+    "Hơn **7.000** xe cút kít, **1.800** xe trâu, **325** xe ngựa",
+    "**25.056 tấn** gạo, **907 tấn** thịt đóng góp cho chiến dịch"
+   ],
+   "say": [
+    "Cùng với họ là",
+    "hai mươi nghìn chín trăm chín mươi mốt xe đạp thồ và mười một nghìn tám trăm bè mảng,",
+    "hơn bảy nghìn xe cút kít, một nghìn tám trăm xe trâu, ba trăm hai mươi lăm xe ngựa,",
+    "và hai mươi lăm nghìn tấn gạo, chín trăm linh bảy tấn thịt đóng góp cho chiến dịch."
+   ]
+  },
+  {
+   "type": "number",
+   "value": "87.000",
+   "label": "người được bảo đảm hậu cần trong chiến dịch",
+   "note": "53.830 bộ đội chủ lực (dự kiến 35.000) và 33.300 thanh niên xung phong, dân công",
+   "say": [
+    "Số hàng tới được mặt trận đã bảo đảm cho hơn tám mươi bảy nghìn người,",
+    "trong đó có năm mươi ba nghìn tám trăm ba mươi bộ đội chủ lực, nhiều hơn hẳn con số dự kiến ban đầu là ba mươi lăm nghìn."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Tiết kiệm từng viên đạn",
+   "heading": "Bắn từ **5 viên** pháo trở lên phải có chữ ký của Tổng Tư lệnh",
+   "body": "Từ 3 viên phải được Tham mưu trưởng chiến dịch xác nhận. Cả chiến dịch chỉ có hơn 15.000 viên đạn pháo 105 mm dự trữ.",
+   "say": [
+    "Đạn pháo thì vô cùng quý.",
+    "Muốn pháo một trăm linh năm li bắn chi viện, cứ từ ba viên phải được Tham mưu trưởng chiến dịch xác nhận, còn từ năm viên trở lên phải được chính Đại tướng Võ Nguyên Giáp ký duyệt. Bởi dự trữ chỉ có hơn mười lăm nghìn viên, nếu bắn như Pháp thì sẽ hết sạch chỉ sau vài ngày."
+   ]
+  },
+  {
+   "type": "number",
+   "value": "0,85%",
+   "label": "viện trợ Liên Xô, Trung Quốc cho Việt Minh, so với viện trợ Mỹ cho Pháp",
+   "note": "21.517 tấn hàng, khoảng 34 triệu USD, từ 6/1950 đến 6/1954",
+   "say": [
+    "Lựu pháo, vũ khí và đạn dược viện trợ từ Trung Quốc có vai trò quan trọng.",
+    "Nhưng tổng lượng viện trợ Liên Xô và Trung Quốc dành cho Việt Minh, từ năm năm mươi đến năm năm mươi tư, chỉ bằng khoảng không phẩy tám mươi lăm phần trăm lượng viện trợ Mỹ cấp cho Pháp."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Tập 03",
+   "heading": "Xem tiếp **phần 6**",
+   "body": "Sức mạnh của cả một dân tộc",
+   "say": "Mời bạn xem tiếp phần 6.",
+   "min": 3.0
+  }
+ ]
+}

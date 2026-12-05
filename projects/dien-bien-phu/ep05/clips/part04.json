@@ -1,0 +1,59 @@
+{
+ "title": "Chiến thắng làm chấn động thế giới",
+ "source": "Nguồn: Wikipedia tiếng Việt, bài “Chiến dịch Điện Biên Phủ” và “Hiệp định Genève 1954”",
+ "brand": "ĐIỆN BIÊN PHỦ · TẬP 05",
+ "format": "9:16",
+ "theme": "sepia",
+ "voice": "nam",
+ "rate": "+2%",
+ "corner": "PHẦN 4/6",
+ "scenes": [
+  {
+   "type": "number",
+   "value": "20/7/1954",
+   "count": false,
+   "label": "Hiệp định đình chỉ chiến sự tại Việt Nam được ký",
+   "note": "do Thiếu tướng Henri Delteil và Thứ trưởng Bộ Quốc phòng Tạ Quang Bửu ký",
+   "say": [
+    "Ngày hai mươi tháng bảy năm năm mươi tư, Hiệp định đình chỉ chiến sự tại Việt Nam được ký kết.",
+    "Người ký là Thiếu tướng Hăng-ri Đen-tây thay mặt Tổng Tư lệnh quân Liên hiệp Pháp, và giáo sư Tạ Quang Bửu, Thứ trưởng Bộ Quốc phòng, thay mặt Tổng Tư lệnh Quân đội nhân dân Việt Nam."
+   ]
+  },
+  {
+   "type": "bullets",
+   "heading": "Hiệp định Genève quy định",
+   "numbered": true,
+   "items": [
+    "Tôn trọng **độc lập, chủ quyền, toàn vẹn lãnh thổ** của Việt Nam, Lào, Campuchia",
+    "**Ngừng bắn**, lập lại hòa bình trên toàn Đông Dương",
+    "Cấm đưa quân đội, vũ khí nước ngoài và lập **căn cứ quân sự nước ngoài**",
+    "Ủy ban quốc tế **Ấn Độ, Ba Lan, Canada** giám sát"
+   ],
+   "say": [
+    "Các nước tham dự cam kết tôn trọng độc lập, chủ quyền và toàn vẹn lãnh thổ của Việt Nam, Lào và Campuchia, không can thiệp vào công việc nội bộ.",
+    "Các bên ngừng bắn, lập lại hòa bình trên toàn Đông Dương.",
+    "Cấm đưa quân đội, nhân viên quân sự và vũ khí nước ngoài vào Đông Dương. Nước ngoài không được đặt căn cứ quân sự.",
+    "Một ủy ban quốc tế gồm Ấn Độ, Ba Lan và Canada giám sát việc thi hành."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Sông Bến Hải · vĩ tuyến 17",
+   "heading": "Giới tuyến **quân sự tạm thời**",
+   "body": "Không thể diễn giải bằng bất cứ cách nào là một biên giới chính trị hay lãnh thổ. Tổng tuyển cử thống nhất dự kiến vào tháng 7/1956.",
+   "say": [
+    "Sông Bến Hải, ở vĩ tuyến mười bảy, trở thành giới tuyến quân sự tạm thời. Quân đội nhân dân Việt Nam tập kết ra Bắc, quân Liên hiệp Pháp tập kết vào Nam.",
+    "Văn kiện ghi rõ: đường giới tuyến này không thể diễn giải bằng bất cứ cách nào là một biên giới chính trị hay lãnh thổ.",
+    "Tuyên bố cuối cùng của hội nghị định rằng cuộc tổng tuyển cử thống nhất đất nước sẽ được tổ chức vào tháng bảy năm năm mươi sáu."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Tập 05",
+   "heading": "Xem tiếp **phần 5**",
+   "body": "Chiến thắng làm chấn động thế giới",
+   "say": "Mời bạn xem tiếp phần 5.",
+   "min": 3.0
+  }
+ ]
+}

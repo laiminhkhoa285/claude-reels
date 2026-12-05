@@ -1,0 +1,51 @@
+{
+ "title": "Chiến thắng làm chấn động thế giới",
+ "source": "Nguồn: Wikipedia tiếng Việt, bài “Chiến dịch Điện Biên Phủ” và “Hiệp định Genève 1954”",
+ "brand": "ĐIỆN BIÊN PHỦ · TẬP 05",
+ "format": "9:16",
+ "theme": "sepia",
+ "voice": "nam",
+ "rate": "+2%",
+ "corner": "PHẦN 5/6",
+ "scenes": [
+  {
+   "type": "point",
+   "label": "Một hòa bình dang dở",
+   "heading": "Mỹ và Quốc gia Việt Nam **không ký**",
+   "body": "Mỹ chỉ ra tuyên bố riêng; Quốc gia Việt Nam từ chối ký. Cuộc tổng tuyển cử năm 1956 rốt cuộc không diễn ra.",
+   "say": [
+    "Nhưng phái đoàn Mỹ không ký hiệp định mà chỉ ra một tuyên bố riêng. Chính phủ Quốc gia Việt Nam từ chối ký.",
+    "Cuộc tổng tuyển cử năm năm mươi sáu rốt cuộc không diễn ra. Và như lời Chủ tịch Hồ Chí Minh nói với tướng Giáp ngay sau chiến thắng: Đừng chủ quan, còn phải đánh với Mỹ nữa."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Ý nghĩa quốc tế",
+   "heading": "Lần đầu tiên **trong lịch sử**",
+   "body": "Quân đội của một nước từng là thuộc địa ở châu Á đánh bại đội quân hiện đại của một cường quốc châu Âu, có Hoa Kỳ hậu thuẫn.",
+   "say": [
+    "Với thế giới, Điện Biên Phủ mang một ý nghĩa rất lớn.",
+    "Lần đầu tiên, quân đội của một nước từng là thuộc địa ở châu Á đánh bại đội quân hiện đại của một cường quốc châu Âu, được Hoa Kỳ hậu thuẫn."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Maroc · Tunisie · Algérie",
+   "heading": "“Casablanca, **Điện Biên Phủ** của người Pháp”",
+   "body": "Người dân ăn mừng từ Algiers, Dakar tới Tananarive. Ở Tunis có món “Tagine Điện Biên Phủ”.",
+   "say": [
+    "Tin chiến thắng lan khắp các thuộc địa của Pháp. Người dân ăn mừng từ An-giê ở Algérie, Đa-ca ở Senegal tới Ta-na-na-ri-vơ ở Madagascar.",
+    "Ở Casablanca, Maroc, xuất hiện những tấm bưu thiếp ghi: Casablanca, Điện Biên Phủ của người Pháp.",
+    "Ở Tunis, người ta phục vụ một món ăn mang tên Tagine Điện Biên Phủ."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Tập 05",
+   "heading": "Xem tiếp **phần 6**",
+   "body": "Chiến thắng làm chấn động thế giới",
+   "say": "Mời bạn xem tiếp phần 6.",
+   "min": 3.0
+  }
+ ]
+}

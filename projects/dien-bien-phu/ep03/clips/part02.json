@@ -1,0 +1,187 @@
+{
+ "title": "Sức mạnh của cả một dân tộc",
+ "source": "Nguồn: Wikipedia tiếng Việt, bài “Chiến dịch Điện Biên Phủ”",
+ "brand": "ĐIỆN BIÊN PHỦ · TẬP 03",
+ "format": "9:16",
+ "theme": "sepia",
+ "voice": "nam",
+ "rate": "+2%",
+ "corner": "PHẦN 2/6",
+ "scenes": [
+  {
+   "type": "bullets",
+   "heading": "Lời giải",
+   "numbered": true,
+   "items": [
+    "Đồng bào Tây Bắc **tiết kiệm lương thực**, đóng góp ngay tại chỗ",
+    "Dân công cùng công binh **làm đường, sửa đường**",
+    "Huy động mọi phương tiện: **xe ngựa, xe đạp thồ, thuyền bè**"
+   ],
+   "say": [
+    "Chủ tịch Hồ Chí Minh, Bộ Chính trị và Tổng Quân ủy đã đề ra những giải pháp quyết đoán.",
+    "Động viên nhân dân và các dân tộc Tây Bắc tiết kiệm lương thực, đóng góp ngay tại chỗ.",
+    "Động viên dân công cùng công binh làm đường, sửa đường.",
+    "Và huy động tối đa xe ngựa, xe đạp thồ, thuyền bè, để giảm đến mức thấp nhất lượng lương thực bị tiêu hao dọc đường."
+   ]
+  },
+  {
+   "type": "map",
+   "heading": "Tuyến đường lên Điện Biên Phủ",
+   "aspect": 1.7,
+   "rim": 0.04,
+   "points": [
+    {
+     "x": 0.92,
+     "y": 0.16,
+     "label": "Yên Bái",
+     "shape": "square",
+     "pos": "left",
+     "slot": 1
+    },
+    {
+     "x": 0.66,
+     "y": 0.3,
+     "label": "Tạ Khoa",
+     "pos": "top",
+     "slot": 1
+    },
+    {
+     "x": 0.6,
+     "y": 0.62,
+     "label": "Cò Nòi",
+     "pos": "bottom",
+     "slot": 1
+    },
+    {
+     "x": 0.86,
+     "y": 0.78,
+     "label": "Mộc Châu",
+     "pos": "left",
+     "slot": 2
+    },
+    {
+     "x": 0.47,
+     "y": 0.5,
+     "label": "Sơn La",
+     "pos": "top",
+     "slot": 2
+    },
+    {
+     "x": 0.25,
+     "y": 0.28,
+     "label": "Tuần Giáo",
+     "pos": "top",
+     "slot": 3
+    },
+    {
+     "x": 0.08,
+     "y": 0.55,
+     "label": "Điện Biên Phủ",
+     "color": "accent2",
+     "size": 40,
+     "pos": "bottom",
+     "slot": 3
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.9,
+      0.18
+     ],
+     "to": [
+      0.68,
+      0.29
+     ],
+     "width": 7,
+     "slot": 1
+    },
+    {
+     "from": [
+      0.66,
+      0.33
+     ],
+     "to": [
+      0.61,
+      0.58
+     ],
+     "width": 7,
+     "slot": 1
+    },
+    {
+     "from": [
+      0.84,
+      0.76
+     ],
+     "to": [
+      0.63,
+      0.63
+     ],
+     "width": 7,
+     "slot": 2
+    },
+    {
+     "from": [
+      0.58,
+      0.6
+     ],
+     "to": [
+      0.49,
+      0.53
+     ],
+     "width": 7,
+     "slot": 2
+    },
+    {
+     "from": [
+      0.45,
+      0.48
+     ],
+     "to": [
+      0.28,
+      0.31
+     ],
+     "width": 7,
+     "slot": 3
+    },
+    {
+     "from": [
+      0.23,
+      0.31
+     ],
+     "to": [
+      0.11,
+      0.52
+     ],
+     "width": 9,
+     "color": "accent",
+     "slot": 3
+    }
+   ],
+   "say": [
+    "Các tuyến đường của chiến dịch đều phải bảo đảm cho ô tô đi được.",
+    "Đường mười ba, từ Yên Bái qua bến phà Tạ Khoa, lên tới Cò Nòi.",
+    "Đường bốn mươi mốt, từ Mộc Châu lên Sơn La.",
+    "Rồi từ Sơn La đi Tuần Giáo, và từ Tuần Giáo vào Điện Biên Phủ, đoạn sau này gọi là đường bốn mươi hai."
+   ]
+  },
+  {
+   "type": "number",
+   "value": "82 km",
+   "label": "đường Tuần Giáo – Điện Biên Phủ, trước chỉ rộng 1 m",
+   "note": "được mở rộng cho xe kéo pháo, trong khoảng một tháng",
+   "say": [
+    "Con đường Tuần Giáo, Điện Biên Phủ dài tám mươi hai ki lô mét, trước đây chỉ rộng một mét.",
+    "Chỉ trong một tháng, bộ đội và thanh niên xung phong đã mở rộng nó, để xe kéo pháo vào tới cách Điện Biên mười lăm ki lô mét."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Tập 03",
+   "heading": "Xem tiếp **phần 3**",
+   "body": "Sức mạnh của cả một dân tộc",
+   "say": "Mời bạn xem tiếp phần 3.",
+   "min": 3.0
+  }
+ ]
+}

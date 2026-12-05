@@ -1,0 +1,50 @@
+{
+ "title": "56 ngày đêm lịch sử",
+ "source": "Nguồn: Wikipedia tiếng Việt, bài “Chiến dịch Điện Biên Phủ”",
+ "brand": "ĐIỆN BIÊN PHỦ · TẬP 04",
+ "format": "9:16",
+ "theme": "sepia",
+ "voice": "nam",
+ "rate": "+2%",
+ "corner": "PHẦN 6/8",
+ "scenes": [
+  {
+   "type": "number",
+   "value": "5.500",
+   "label": "viên đạn pháo 105 mm thu được từ dù tiếp tế của Pháp",
+   "note": "khoảng 1/3 kho đạn pháo của Quân đội Nhân dân Việt Nam",
+   "say": [
+    "Vòng vây càng thu hẹp, máy bay Pháp càng khó thả dù chính xác. Có ngày, quá nửa số hàng rơi ra ngoài vị trí, nhiều kiện rơi sang trận địa Việt Nam.",
+    "Tổng cộng, bộ đội thu được hơn năm nghìn năm trăm viên đạn pháo một trăm linh năm li từ dù của Pháp, bằng khoảng một phần ba kho đạn của mình."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Washington, tháng 4/1954",
+   "heading": "Kế hoạch **“Chim kền kền”**",
+   "body": "Đô đốc Radford đề xuất dùng 60 máy bay B-29 ném bom quanh Điện Biên Phủ. Ngày 9/4, trước sự phản đối quyết liệt của tướng Ridgway, kế hoạch bị đình chỉ.",
+   "say": [
+    "Ở Washington, Đô đốc Rát-pho đề xuất dùng sáu mươi máy bay ném bom B hai mươi chín từ Phi-líp-pin để cứu Điện Biên Phủ. Theo hồi ký của Ních-xơn, kế hoạch mang tên Chim kền kền còn tính tới cả ba quả bom nguyên tử chiến thuật.",
+    "Nhưng ngày chín tháng tư, Tham mưu trưởng Lục quân Mỹ Rít-uây phản đối quyết liệt, cho rằng ném bom sẽ kéo Mỹ vào một cuộc chiến tranh bộ binh tốn kém ở châu Á. Kế hoạch bị đình chỉ."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Đợt 3 · Đồi A1",
+   "heading": "Đường hầm và **1 tấn bộc phá**",
+   "body": "Một đội 25 cán bộ, chiến sĩ do Nguyễn Phú Xuyên Khung chỉ huy đào hầm vào sát hầm ngầm của Pháp, ngay trước mũi súng đối phương.",
+   "say": [
+    "Đợt ba bắt đầu ngày một tháng năm. Để phá hầm ngầm kiên cố trên đồi A một, công binh đào một đường hầm vào sát lòng đồi.",
+    "Một đội hai mươi lăm cán bộ, chiến sĩ do Nguyễn Phú Xuyên Khung chỉ huy làm việc ngay trước mũi súng quân Pháp, trong hầm thiếu không khí, đèn đuốc mang vào đều tắt. Ngày năm tháng năm, đường hầm hoàn thành, một tấn bộc phá được đưa vào."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Tập 04",
+   "heading": "Xem tiếp **phần 7**",
+   "body": "56 ngày đêm lịch sử",
+   "say": "Mời bạn xem tiếp phần 7.",
+   "min": 3.0
+  }
+ ]
+}

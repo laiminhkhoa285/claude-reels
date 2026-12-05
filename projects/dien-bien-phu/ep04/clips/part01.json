@@ -1,0 +1,164 @@
+{
+ "title": "56 ngày đêm lịch sử",
+ "source": "Nguồn: Wikipedia tiếng Việt, bài “Chiến dịch Điện Biên Phủ”",
+ "brand": "ĐIỆN BIÊN PHỦ · TẬP 04",
+ "format": "9:16",
+ "theme": "sepia",
+ "voice": "nam",
+ "rate": "+2%",
+ "corner": "PHẦN 1/8",
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "Tập 04 · 13/3 – 7/5/1954",
+   "title": "56 ngày đêm **lịch sử**",
+   "subtitle": "Điện Biên Phủ – 56 ngày đêm làm thay đổi lịch sử",
+   "say": [
+    "Ngày mười ba tháng ba năm một nghìn chín trăm năm mươi tư.",
+    "Bốn mươi khẩu lựu pháo, súng cối và sơn pháo đồng loạt khai hỏa vào đồi Him Lam.",
+    "Năm mươi sáu ngày đêm khốc liệt bắt đầu. Tập bốn: Năm mươi sáu ngày đêm lịch sử."
+   ]
+  },
+  {
+   "type": "timeline",
+   "heading": "Ba đợt tiến công",
+   "items": [
+    {
+     "time": "Đợt 1",
+     "text": "13/3 – 17/3: tiêu diệt **phân khu Bắc**"
+    },
+    {
+     "time": "Đợt 2",
+     "text": "30/3 – 26/4: đánh **dãy cao điểm phía đông**, vây lấn, bóp nghẹt"
+    },
+    {
+     "time": "Đợt 3",
+     "text": "1/5 – 7/5: đánh dứt điểm, **tổng công kích**"
+    }
+   ],
+   "say": [
+    "Vì khó khăn về hậu cần, chiến dịch không diễn ra liên tục mà chia thành ba đợt tiến công. Sau mỗi đợt lại bổ sung quân số và hậu cần.",
+    "Đợt một, từ mười ba đến mười bảy tháng ba: tiêu diệt phân khu Bắc.",
+    "Đợt hai, từ ba mươi tháng ba đến hai mươi sáu tháng tư: đánh chiếm dãy cao điểm phía đông, vây lấn, bóp nghẹt tập đoàn cứ điểm.",
+    "Đợt ba, từ một đến bảy tháng năm: đánh dứt điểm và tổng công kích."
+   ]
+  },
+  {
+   "type": "map",
+   "heading": "Đợt 1: phân khu Bắc",
+   "aspect": 1.35,
+   "river": [
+    [
+     0.44,
+     0.0
+    ],
+    [
+     0.47,
+     0.16
+    ],
+    [
+     0.44,
+     0.32
+    ],
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.47,
+     0.68
+    ],
+    [
+     0.52,
+     0.84
+    ],
+    [
+     0.5,
+     1.0
+    ]
+   ],
+   "points": [
+    {
+     "x": 0.48,
+     "y": 0.46,
+     "label": "Mường Thanh",
+     "shape": "square",
+     "color": "muted",
+     "size": 32,
+     "pos": "bottom"
+    },
+    {
+     "x": 0.72,
+     "y": 0.2,
+     "label": "Him Lam · 13/3",
+     "color": "accent2",
+     "slot": 1
+    },
+    {
+     "x": 0.52,
+     "y": 0.07,
+     "label": "Độc Lập · 15/3",
+     "color": "accent2",
+     "slot": 2
+    },
+    {
+     "x": 0.25,
+     "y": 0.15,
+     "label": "Bản Kéo · 17/3",
+     "color": "accent2",
+     "pos": "left",
+     "slot": 3
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.95,
+      0.08
+     ],
+     "to": [
+      0.76,
+      0.18
+     ],
+     "slot": 1
+    },
+    {
+     "from": [
+      0.82,
+      0.02
+     ],
+     "to": [
+      0.57,
+      0.07
+     ],
+     "slot": 2
+    },
+    {
+     "from": [
+      0.04,
+      0.05
+     ],
+     "to": [
+      0.21,
+      0.13
+     ],
+     "slot": 3
+    }
+   ],
+   "say": [
+    "Để bảo đảm nguyên tắc trận đầu phải thắng, lực lượng tiến công được bố trí mạnh gấp ba lần quân Pháp, nếu kể cả dự phòng là gấp năm lần.",
+    "Ngày mười ba tháng ba, Đại đoàn ba trăm mười hai tiến công Him Lam.",
+    "Ngày mười lăm, đến lượt đồi Độc Lập.",
+    "Ngày mười bảy, cứ điểm Bản Kéo."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Tập 04",
+   "heading": "Xem tiếp **phần 2**",
+   "body": "56 ngày đêm lịch sử",
+   "say": "Mời bạn xem tiếp phần 2.",
+   "min": 3.0
+  }
+ ]
+}

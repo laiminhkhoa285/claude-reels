@@ -1,0 +1,67 @@
+{
+ "title": "Chiến thắng làm chấn động thế giới",
+ "source": "Nguồn: Wikipedia tiếng Việt, bài “Chiến dịch Điện Biên Phủ” và “Hiệp định Genève 1954”",
+ "brand": "ĐIỆN BIÊN PHỦ · TẬP 05",
+ "format": "9:16",
+ "theme": "sepia",
+ "voice": "nam",
+ "rate": "+2%",
+ "corner": "PHẦN 1/6",
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "Tập 05 · Tháng 5 – 7/1954",
+   "title": "Chiến thắng làm **chấn động thế giới**",
+   "subtitle": "Điện Biên Phủ – 56 ngày đêm làm thay đổi lịch sử",
+   "say": [
+    "Chiều ngày bảy tháng năm năm một nghìn chín trăm năm mươi tư, lá cờ quyết chiến quyết thắng tung bay trên nóc hầm chỉ huy của tướng Đờ Cát.",
+    "Nhưng câu chuyện Điện Biên Phủ chưa kết thúc ở đó. Tập năm: Chiến thắng làm chấn động thế giới."
+   ]
+  },
+  {
+   "type": "number",
+   "value": "11.721",
+   "label": "binh lính Liên hiệp Pháp bị bắt làm tù binh",
+   "note": "khoảng 1/3 số tù binh Việt Minh bắt được trong cả cuộc chiến",
+   "say": [
+    "Toàn bộ quân Pháp ở Điện Biên Phủ bị tiêu diệt hoặc bị bắt.",
+    "Theo số liệu được trích dẫn, mười một nghìn bảy trăm hai mươi mốt binh lính Liên hiệp Pháp bị bắt làm tù binh, khoảng một phần ba số tù binh bị bắt trong cả cuộc chiến."
+   ]
+  },
+  {
+   "type": "bullets",
+   "heading": "Thiệt hại của quân Pháp",
+   "numbered": false,
+   "items": [
+    "**1.747 – 2.293** người chết, **1.729** mất tích",
+    "**5.240 – 6.650** người bị thương",
+    "**17 tiểu đoàn** bộ binh và lính dù, **3 tiểu đoàn** pháo binh bị loại",
+    "**1.706** sĩ quan và hạ sĩ quan, gồm **1 chuẩn tướng**"
+   ],
+   "say": [
+    "Về phía Pháp, số người chết được ghi nhận từ một nghìn bảy trăm bốn mươi bảy đến hai nghìn hai trăm chín mươi ba, cùng một nghìn bảy trăm hai mươi chín người mất tích.",
+    "Từ năm nghìn hai trăm bốn mươi đến sáu nghìn sáu trăm năm mươi người bị thương.",
+    "Toàn bộ mười bảy tiểu đoàn bộ binh và lính dù, ba tiểu đoàn pháo binh bị loại khỏi vòng chiến đấu.",
+    "Một nghìn bảy trăm linh sáu sĩ quan và hạ sĩ quan bị diệt và bị bắt, trong đó có một chuẩn tướng."
+   ]
+  },
+  {
+   "type": "number",
+   "value": "59",
+   "label": "máy bay Pháp bị phá hủy",
+   "note": "38 chiếc bị bắn rơi, 21 chiếc bị phá hủy trên sân bay; thêm 186 chiếc bị hư hại",
+   "say": [
+    "Trên bầu trời, Pháp mất năm mươi chín máy bay: ba mươi tám chiếc bị bắn rơi và hai mươi mốt chiếc bị phá hủy ngay trên sân bay.",
+    "Một trăm tám mươi sáu chiếc khác bị hư hại."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Tập 05",
+   "heading": "Xem tiếp **phần 2**",
+   "body": "Chiến thắng làm chấn động thế giới",
+   "say": "Mời bạn xem tiếp phần 2.",
+   "min": 3.0
+  }
+ ]
+}

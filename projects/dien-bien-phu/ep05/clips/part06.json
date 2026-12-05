@@ -1,0 +1,70 @@
+{
+ "title": "Chiến thắng làm chấn động thế giới",
+ "source": "Nguồn: Wikipedia tiếng Việt, bài “Chiến dịch Điện Biên Phủ” và “Hiệp định Genève 1954”",
+ "brand": "ĐIỆN BIÊN PHỦ · TẬP 05",
+ "format": "9:16",
+ "theme": "sepia",
+ "voice": "nam",
+ "rate": "+2%",
+ "corner": "PHẦN 6/6",
+ "scenes": [
+  {
+   "type": "timeline",
+   "heading": "Làn sóng giải phóng",
+   "items": [
+    {
+     "time": "5/1954",
+     "text": "Pháp thất thủ tại **Điện Biên Phủ**"
+    },
+    {
+     "time": "3 tháng sau",
+     "text": "Nhân dân **Algérie** nổi dậy đòi độc lập"
+    },
+    {
+     "time": "Nửa năm sau",
+     "text": "Đến lượt **Maroc** và **Tunisie**"
+    },
+    {
+     "time": "1967",
+     "text": "Pháp trao trả độc lập cho **tất cả các thuộc địa**"
+    }
+   ],
+   "say": [
+    "Năm năm mươi tư, Pháp thất thủ ở Điện Biên Phủ.",
+    "Theo bài viết, chỉ ba tháng sau, nhân dân Algérie, thuộc địa lớn nhất của Pháp, nổi dậy đòi độc lập.",
+    "Nửa năm sau đến lượt Maroc và Tunisie. Hàng chục thuộc địa khác cũng nổi dậy trong vài năm sau đó.",
+    "Đến năm một nghìn chín trăm sáu mươi bảy, Pháp đã phải trao trả độc lập cho tất cả các thuộc địa."
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "Điện Biên Phủ không chỉ là một chiến thắng quân sự. Đó là **khẳng định của người dân châu Á và châu Phi** trước người châu Âu.",
+   "author": "Ferhat Abbas, Tổng thống đầu tiên của Algérie (1962)",
+   "say": "Năm một nghìn chín trăm sáu mươi hai, Phéc-hát Áp-bát, người sau này trở thành tổng thống đầu tiên của Algérie, viết: Điện Biên Phủ không chỉ là một chiến thắng quân sự. Đó là khẳng định của người dân châu Á và châu Phi trước người châu Âu. Đó là xác nhận về nhân quyền quy mô toàn cầu."
+  },
+  {
+   "type": "quote",
+   "text": "Người ta có thể đánh bại một quân đội, chứ **không thể đánh bại được một dân tộc**.",
+   "author": "Tướng Christian de Castries, trước Ủy ban Điều tra của Bộ Quốc phòng Pháp",
+   "say": "Còn tướng Đờ Cát, người chỉ huy tập đoàn cứ điểm, khi trở về Pháp đã trả lời trước Ủy ban Điều tra của Bộ Quốc phòng: Người ta có thể đánh bại một quân đội, chứ không thể đánh bại được một dân tộc."
+  },
+  {
+   "type": "outro",
+   "heading": "56 ngày đêm làm thay đổi lịch sử",
+   "items": [
+    "**Canh bạc** của Navarre ở lòng chảo Mường Thanh",
+    "**Quyết định** đổi phương châm khó khăn nhất",
+    "**Sức mạnh** của hàng chục vạn dân công",
+    "**56 ngày đêm** và tiếng vang khắp thế giới"
+   ],
+   "cta": "Hết series · Cảm ơn bạn đã theo dõi",
+   "say": [
+    "Năm mươi sáu ngày đêm làm thay đổi lịch sử.",
+    "Một canh bạc của người Pháp giữa lòng chảo Mường Thanh.",
+    "Một quyết định khó khăn nhất trong cuộc đời cầm quân của tướng Giáp.",
+    "Sức mạnh của cả một dân tộc, trên đôi vai dân công và những chiếc xe đạp thồ.",
+    "Và năm mươi sáu ngày đêm khói lửa, mà tiếng vang còn lan tới tận châu Phi. Cảm ơn bạn đã theo dõi series Điện Biên Phủ."
+   ]
+  }
+ ]
+}

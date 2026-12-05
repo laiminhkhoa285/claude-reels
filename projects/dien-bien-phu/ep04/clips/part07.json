@@ -1,0 +1,63 @@
+{
+ "title": "56 ngày đêm lịch sử",
+ "source": "Nguồn: Wikipedia tiếng Việt, bài “Chiến dịch Điện Biên Phủ”",
+ "brand": "ĐIỆN BIÊN PHỦ · TẬP 04",
+ "format": "9:16",
+ "theme": "sepia",
+ "voice": "nam",
+ "rate": "+2%",
+ "corner": "PHẦN 7/8",
+ "scenes": [
+  {
+   "type": "timeline",
+   "heading": "Những giờ cuối cùng",
+   "items": [
+    {
+     "time": "1–2/5",
+     "text": "Đồi C1 bị chiếm sau hơn 30 ngày đêm; cụm Dominique bị xóa sổ"
+    },
+    {
+     "time": "6/5 · 20:30",
+     "text": "Khối bộc phá **nổ trên đồi A1**, hiệu lệnh xung phong"
+    },
+    {
+     "time": "7/5 · sáng",
+     "text": "Cờ Quyết chiến Quyết thắng **tung bay trên A1**"
+    },
+    {
+     "time": "7/5 · 15:00",
+     "text": "Lệnh **tổng công kích** vào Mường Thanh"
+    }
+   ],
+   "say": [
+    "Đêm đầu tiên của đợt ba, đồi C một bị chiếm, sau hơn ba mươi ngày đêm giằng co. Rạng sáng ngày hai, trung tâm đề kháng Dominique bị xóa sổ.",
+    "Đúng hai mươi giờ ba mươi ngày sáu tháng năm, một tiếng nổ trầm vang lên. Khối bộc phá thổi bay lô cốt trên đồi A một, mở đường cho bộ đội xung phong.",
+    "Sáng ngày bảy tháng năm, lá cờ Quyết chiến Quyết thắng tung bay trên cao điểm A một.",
+    "Ba giờ chiều, các đại đoàn nhận lệnh: không cần đợi trời tối, lập tức tổng công kích vào Mường Thanh."
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "Các ông hàng đi. **Các ông thua rồi.** Các ông phải ra lệnh cho các ổ đề kháng bỏ súng, đầu hàng.",
+   "author": "Đại đội trưởng Tạ Quốc Luật, khoảng 17 giờ ngày 7/5/1954 (đại ý)",
+   "say": [
+    "Khoảng mười bảy giờ, năm chiến sĩ của Đại đội ba trăm sáu mươi, do Đại đội trưởng Tạ Quốc Luật dẫn đầu, tiến vào hầm chỉ huy, nơi tướng Đờ Cát và các sĩ quan Pháp đang ở.",
+    "Tạ Quốc Luật nói bằng tiếng Pháp, đại ý: Các ông hàng đi. Các ông thua rồi. Các ông phải ra lệnh cho các ổ đề kháng bỏ súng, đầu hàng."
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "Toàn bộ quân địch tại khu trung tâm **đã đầu hàng**. Đã bắt được tướng Đờ Cát.",
+   "author": "Báo cáo của Đại đoàn 312, 17 giờ 30 ngày 7/5/1954",
+   "say": "Năm giờ ba mươi chiều ngày bảy tháng năm năm năm mươi tư, Đại đoàn ba trăm mười hai báo cáo lên: Toàn bộ quân địch tại khu trung tâm đã đầu hàng. Đã bắt được tướng Đờ Cát."
+  },
+  {
+   "type": "point",
+   "label": "Tập 04",
+   "heading": "Xem tiếp **phần 8**",
+   "body": "56 ngày đêm lịch sử",
+   "say": "Mời bạn xem tiếp phần 8.",
+   "min": 3.0
+  }
+ ]
+}

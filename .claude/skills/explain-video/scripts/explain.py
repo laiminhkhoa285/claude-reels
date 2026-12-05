@@ -496,7 +496,7 @@ def make_ctx(board: dict, scale: float = 1.0) -> Ctx:
         th["accent2"] = board["accent2"]
     if board["format"] == "9:16":
         box = (90, 300, W - 180, 1030)
-        s = 1.0
+        s = 1.1
     elif board["format"] == "16:9":
         box = (150, 150, W - 300, 790)
         s = 1.18
@@ -991,8 +991,9 @@ def background(ctx: Ctx, board: dict, idx: int, n: int):
     if brand:
         t = text_img(brand, TextStyle("bold", int(34 * max(ctx.s, 0.85)), ctx.c("muted")), W)
         compose(img, t, mx, head_y)
-    if board.get("counter", True) and n > 1:
-        t = text_img(f"{idx + 1:02d}/{n:02d}", TextStyle("bold", int(34 * max(ctx.s, 0.85)), ctx.c("muted")), W)
+    corner = board.get("corner") or (f"{idx + 1:02d}/{n:02d}" if board.get("counter", True) and n > 1 else "")
+    if corner:
+        t = text_img(corner, TextStyle("bold", int(34 * max(ctx.s, 0.85)), ctx.c("muted")), W)
         compose(img, t, W - mx - t.width, head_y)
     return img
 
@@ -1417,6 +1418,57 @@ def cmd_build(args) -> None:
         log(f"ảnh xem trước: {prev}")
 
 
+def cmd_split(args) -> None:
+    """Chia một storyboard dài thành nhiều clip ngắn (mặc định ~60 giây), cắt đúng ranh giới cảnh."""
+    src = Path(args.storyboard)
+    board = load_board(src, args)
+    scenes_t, _w, _p, _t = plan_timeline(board, args)
+    durs = [x["dur"] for x in scenes_t]
+    n = len(durs)
+    extra = 3.5  # cảnh "xem tiếp" ở cuối mỗi clip (trừ clip cuối)
+    INF = float("inf")
+    best = [INF] * (n + 1)
+    prev = [0] * (n + 1)
+    best[0] = 0.0
+    for j in range(1, n + 1):
+        for i in range(j - 1, -1, -1):
+            d = sum(durs[i:j]) + (extra if j < n else 0)
+            if d > args.max and j - i > 1:
+                break
+            cost = best[i] + (d - args.target) ** 2 + (400 if d < args.min else 0)
+            if cost < best[j]:
+                best[j], prev[j] = cost, i
+    cuts = []
+    j = n
+    while j > 0:
+        cuts.append((prev[j], j))
+        j = prev[j]
+    cuts.reverse()
+    out = Path(args.outdir) if args.outdir else src.parent / "clips"
+    out.mkdir(parents=True, exist_ok=True)
+    raw = json.loads(src.read_text(encoding="utf-8"))
+    if args.format:
+        raw["format"] = args.format
+    N = len(cuts)
+    brand0 = raw.get("brand", "")
+    tmpl = args.brand or "{brand}"
+    for k, (i, j) in enumerate(cuts, 1):
+        b = {kk: v for kk, v in raw.items() if kk != "scenes"}
+        b["brand"] = tmpl.format(brand=brand0, k=k, n=N, label=args.label or "")
+        b["corner"] = args.corner.format(k=k, n=N)
+        sc = [dict(x) for x in raw["scenes"][i:j]]
+        if k < N:
+            sc.append({"type": "point", "label": args.label or "Còn tiếp",
+                       "heading": f"Xem tiếp **phần {k + 1}**", "body": raw.get("title", ""),
+                       "say": args.next_say.format(k=k + 1), "min": 3.0})
+        b["scenes"] = sc
+        f = out / f"part{k:02d}.json"
+        f.write_text(json.dumps(b, ensure_ascii=False, indent=1), encoding="utf-8")
+        d = sum(durs[i:j]) + (extra if k < N else 0)
+        log(f"{f.name}: cảnh {i + 1}–{j}, khoảng {d:.0f}s")
+    log(f"đã chia thành {N} clip -> {out}. Dựng từng clip bằng lệnh build (dùng chung cache giọng đọc với --cache).")
+
+
 # --------------------------------------------------------------------------- CLI
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -1469,6 +1521,24 @@ def main() -> None:
     p.add_argument("--preview", action="store_true", help="xuất thêm ảnh xem trước 8 khung")
     p.add_argument("--keep-temp", action="store_true")
     p.set_defaults(fn=cmd_build)
+
+    p = sub.add_parser("split", help="chia storyboard dài thành các clip ngắn ~1 phút")
+    common(p)
+    p.add_argument("--outdir", help="thư mục ghi các partNN.json (mặc định clips/ cạnh storyboard)")
+    p.add_argument("--target", type=float, default=60.0, help="độ dài mong muốn mỗi clip (giây)")
+    p.add_argument("--min", type=float, default=40.0, help="tránh clip ngắn hơn mức này")
+    p.add_argument("--max", type=float, default=80.0, help="clip không dài quá mức này (trừ khi 1 cảnh đã dài hơn)")
+    p.add_argument("--brand", help="nhãn góc trên cho từng clip, có thể dùng {brand} {k} {n} {label}")
+    p.add_argument("--corner", default="PHẦN {k}/{n}", help="chữ góc phải trên (thay số cảnh), dùng {k} {n}")
+    p.add_argument("--label", help="nhãn ngắn của cảnh 'xem tiếp', vd \"Tập 01\"")
+    p.add_argument("--next-say", default="Mời bạn xem tiếp phần {k}.", help="lời đọc cảnh 'xem tiếp'")
+    p.add_argument("--voice")
+    p.add_argument("--rate")
+    p.add_argument("--lead", type=float, default=0.35)
+    p.add_argument("--gap", type=float, default=0.3)
+    p.add_argument("--tail", type=float, default=0.5)
+    p.add_argument("--cache", help="thư mục cache giọng đọc (mặc định .cache/tts cạnh storyboard)")
+    p.set_defaults(fn=cmd_split)
 
     args = ap.parse_args()
     args.fn(args)

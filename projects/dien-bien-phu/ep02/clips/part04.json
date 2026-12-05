@@ -1,0 +1,71 @@
+{
+ "title": "Quyết định khó khăn nhất",
+ "source": "Nguồn: Wikipedia tiếng Việt, bài “Chiến dịch Điện Biên Phủ”",
+ "brand": "ĐIỆN BIÊN PHỦ · TẬP 02",
+ "format": "9:16",
+ "theme": "sepia",
+ "voice": "nam",
+ "rate": "+2%",
+ "corner": "PHẦN 4/6",
+ "scenes": [
+  {
+   "type": "compare",
+   "heading": "Hai phương châm tác chiến",
+   "left": {
+    "title": "Đánh nhanh thắng nhanh",
+    "items": [
+     "Tiến công ồ ạt, đồng loạt, thọc sâu",
+     "Dự kiến 3 ngày đêm",
+     "Mang nhiều tính chủ quan"
+    ]
+   },
+   "right": {
+    "title": "Đánh chắc tiến chắc",
+    "items": [
+     "Đánh dài ngày, “bóc vỏ” dần",
+     "Diệt từng cứ điểm từ ngoài vào trong",
+     "Vây lấn, đào hào áp sát"
+    ]
+   },
+   "say": [
+    "Tướng Giáp cho rằng phương án đánh nhanh mang nhiều tính chủ quan, không đánh giá đúng thực lực hai bên.",
+    "Đánh nhanh thắng nhanh là dồn toàn lực vào một trận tiến công ồ ạt, thọc sâu, kết thúc trong ba ngày đêm.",
+    "Còn đánh chắc tiến chắc là đánh dài ngày, bóc vỏ dần tập đoàn cứ điểm, tiêu diệt từng cứ điểm từ ngoài vào trong, bằng cách vây lấn và đào hào áp sát."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Sáng 26/1/1954",
+   "heading": "Cuộc họp **không có ý kiến thống nhất**",
+   "body": "Không ai tin rằng trận này sẽ chắc thắng. Nhưng quyết định cuối cùng thuộc về Tổng Tư lệnh.",
+   "say": [
+    "Sáng hai mươi sáu tháng một, cuộc họp Đảng ủy và Bộ Chỉ huy không đi đến được ý kiến thống nhất, dù không ai tin trận này sẽ chắc thắng.",
+    "Và tướng Giáp quyết định hoãn cuộc tấn công chiều hôm đó."
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "Để bảo đảm nguyên tắc cao nhất là “đánh chắc thắng”, cần chuyển phương châm từ “đánh nhanh thắng nhanh” sang **“đánh chắc tiến chắc”**. Nay quyết định hoãn cuộc tiến công... và **kéo pháo ra**.",
+   "author": "Đại tướng Võ Nguyên Giáp, kết luận ngày 26/1/1954",
+   "say": "Ông kết luận: Để bảo đảm nguyên tắc cao nhất là đánh chắc thắng, cần chuyển phương châm tiêu diệt địch từ đánh nhanh thắng nhanh sang đánh chắc tiến chắc. Nay quyết định hoãn cuộc tiến công. Ra lệnh cho bộ đội trên toàn tuyến lui về địa điểm tập kết, và kéo pháo ra."
+  },
+  {
+   "type": "point",
+   "label": "Cái giá của quyết định",
+   "heading": "Quyết định khó khăn nhất **trong đời cầm quân**",
+   "body": "Hậu cần tăng lên gấp nhiều lần, phải đánh sang cả mùa mưa, phải kéo pháo ra rồi kéo vào những vị trí mới.",
+   "say": [
+    "Sau này, tướng Võ Nguyên Giáp cho rằng đây là quyết định khó khăn nhất trong đời cầm quân của mình.",
+    "Bởi đổi phương châm nghĩa là nhu cầu hậu cần tăng lên gấp nhiều lần, trận đánh có thể kéo dài sang mùa mưa, và những khẩu pháo vừa kéo vào phải kéo ra, rồi lại kéo vào những vị trí mới."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Tập 02",
+   "heading": "Xem tiếp **phần 5**",
+   "body": "Quyết định khó khăn nhất",
+   "say": "Mời bạn xem tiếp phần 5.",
+   "min": 3.0
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "title": "Chiến thắng làm chấn động thế giới",
+ "source": "Nguồn: Wikipedia tiếng Việt, bài “Chiến dịch Điện Biên Phủ” và “Hiệp định Genève 1954”",
+ "brand": "ĐIỆN BIÊN PHỦ · TẬP 05",
+ "format": "9:16",
+ "theme": "sepia",
+ "voice": "nam",
+ "rate": "+2%",
+ "corner": "PHẦN 2/6",
+ "scenes": [
+  {
+   "type": "number",
+   "value": "4.020",
+   "label": "chiến sĩ Quân đội nhân dân Việt Nam hy sinh",
+   "note": "cùng 9.691 người bị thương và 792 người mất tích, theo hồ sơ quân y Việt Nam",
+   "say": [
+    "Cái giá của chiến thắng cũng vô cùng lớn.",
+    "Theo hồ sơ quân y Việt Nam, bốn nghìn không trăm hai mươi chiến sĩ đã hy sinh, chín nghìn sáu trăm chín mươi mốt người bị thương, và bảy trăm chín mươi hai người mất tích."
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "Thắng lợi tuy lớn nhưng **mới là bắt đầu**. Chúng ta không nên vì thắng mà kiêu, không nên chủ quan khinh địch.",
+   "author": "Chủ tịch Hồ Chí Minh, thư khen ngày 8/5/1954",
+   "say": "Ngày tám tháng năm, Chủ tịch Hồ Chí Minh gửi thư khen cán bộ, chiến sĩ, dân công, thanh niên xung phong và đồng bào. Người viết: Thắng lợi tuy lớn nhưng mới là bắt đầu. Chúng ta không nên vì thắng mà kiêu, không nên chủ quan khinh địch."
+  },
+  {
+   "type": "point",
+   "label": "Sáng 8/5/1954 · Giơ-ne-vơ",
+   "heading": "Từ chiến trường **tới bàn đàm phán**",
+   "body": "Hội nghị Genève khai mạc từ 26/4/1954. Một ngày sau khi Điện Biên Phủ thất thủ, vấn đề Đông Dương chính thức được đưa ra bàn.",
+   "say": [
+    "Ở Thụy Sĩ, Hội nghị Giơ-ne-vơ đã khai mạc từ hai mươi sáu tháng tư.",
+    "Tin Điện Biên Phủ thất thủ vừa tới, thì ngay sáng tám tháng năm, đúng một ngày sau, vấn đề Đông Dương chính thức được đưa ra bàn."
+   ]
+  },
+  {
+   "type": "bullets",
+   "heading": "Các đoàn tại bàn hội nghị",
+   "numbered": false,
+   "items": [
+    "**Liên Xô** và **Anh**: đồng chủ tịch",
+    "**Pháp**, **Mỹ**, **Trung Quốc**",
+    "**Việt Nam Dân chủ Cộng hòa**: trưởng đoàn Phạm Văn Đồng",
+    "**Quốc gia Việt Nam**, **Lào**, **Campuchia**"
+   ],
+   "say": [
+    "Liên Xô và Anh làm đồng chủ tịch hội nghị.",
+    "Bên cạnh là các đoàn Pháp, Mỹ và Trung Quốc.",
+    "Phái đoàn Việt Nam Dân chủ Cộng hòa do ông Phạm Văn Đồng làm trưởng đoàn.",
+    "Cùng với đoàn Quốc gia Việt Nam, Lào và Campuchia."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Tập 05",
+   "heading": "Xem tiếp **phần 3**",
+   "body": "Chiến thắng làm chấn động thế giới",
+   "say": "Mời bạn xem tiếp phần 3.",
+   "min": 3.0
+  }
+ ]
+}

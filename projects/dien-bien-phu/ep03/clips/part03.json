@@ -1,0 +1,41 @@
+{
+ "title": "Sức mạnh của cả một dân tộc",
+ "source": "Nguồn: Wikipedia tiếng Việt, bài “Chiến dịch Điện Biên Phủ”",
+ "brand": "ĐIỆN BIÊN PHỦ · TẬP 03",
+ "format": "9:16",
+ "theme": "sepia",
+ "voice": "nam",
+ "rate": "+2%",
+ "corner": "PHẦN 3/6",
+ "scenes": [
+  {
+   "type": "point",
+   "label": "15 km cuối cùng",
+   "heading": "Kéo pháo **bằng sức người**",
+   "body": "Lựu pháo 105 mm nặng 2,2 tấn, pháo cao xạ 37 mm nặng 2,1 tấn. Đường kéo pháo rộng 3 m, mở mới hoàn toàn, vượt đỉnh Pha Sông cao 1.150 m, được ngụy trang toàn bộ.",
+   "say": [
+    "Từ đó, những khẩu pháo được kéo bằng tay vào trận địa, trên quãng đường mười lăm ki lô mét.",
+    "Đường kéo pháo rộng ba mét, mở mới hoàn toàn, vượt qua đỉnh Pha Sông cao một nghìn một trăm năm mươi mét, và được ngụy trang toàn bộ để máy bay trinh sát Pháp khó phát hiện.",
+    "Những khẩu lựu pháo nặng hai phẩy hai tấn, những khẩu pháo cao xạ nặng hai phẩy một tấn, được tháo rời, kéo lên, rồi lắp ráp lại. Đã có những hy sinh như anh hùng Tô Vĩnh Diện, người lấy thân mình cứu khẩu pháo cao xạ khỏi lăn xuống vực."
+   ]
+  },
+  {
+   "type": "number",
+   "value": "1.186",
+   "label": "trận không kích của máy bay Pháp vào các tuyến giao thông",
+   "note": "ngày cao nhất: 250 lần máy bay ném bom",
+   "say": [
+    "Để ngăn chặn, máy bay Pháp đã không kích một nghìn một trăm tám mươi sáu trận vào các tuyến giao thông. Ngày cao nhất có tới hai trăm năm mươi lần máy bay ném bom.",
+    "Đèo Lũng Lô, đèo Pha Đin, ngã ba Cò Nòi, Tuần Giáo, bến phà Tạ Khoa trở thành trọng điểm. Có ngày, Pháp ném xuống Cò Nòi và đèo Pha Đin từ một trăm sáu mươi đến ba trăm quả bom."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Tập 03",
+   "heading": "Xem tiếp **phần 4**",
+   "body": "Sức mạnh của cả một dân tộc",
+   "say": "Mời bạn xem tiếp phần 4.",
+   "min": 3.0
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "title": "Canh bạc của người Pháp",
+ "source": "Nguồn: Wikipedia tiếng Việt, bài “Chiến dịch Điện Biên Phủ”",
+ "brand": "ĐIỆN BIÊN PHỦ · TẬP 01",
+ "format": "9:16",
+ "theme": "sepia",
+ "voice": "nam",
+ "rate": "+2%",
+ "corner": "PHẦN 5/6",
+ "scenes": [
+  {
+   "type": "map",
+   "heading": "Tập đoàn cứ điểm Điện Biên Phủ",
+   "aspect": 1.35,
+   "river": [
+    [
+     0.44,
+     0.0
+    ],
+    [
+     0.47,
+     0.16
+    ],
+    [
+     0.44,
+     0.32
+    ],
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.47,
+     0.68
+    ],
+    [
+     0.52,
+     0.84
+    ],
+    [
+     0.5,
+     1.0
+    ]
+   ],
+   "labels": [
+    {
+     "text": "sông Nậm Rốm",
+     "x": 0.6,
+     "y": 0.72
+    },
+    {
+     "text": "sân bay",
+     "x": 0.395,
+     "y": 0.15
+    }
+   ],
+   "areas": [
+    {
+     "points": [
+      [
+       0.37,
+       0.2
+      ],
+      [
+       0.42,
+       0.2
+      ],
+      [
+       0.42,
+       0.36
+      ],
+      [
+       0.37,
+       0.36
+      ]
+     ],
+     "color": "muted",
+     "alpha": 70
+    }
+   ],
+   "points": [
+    {
+     "x": 0.52,
+     "y": 0.07,
+     "label": "Độc Lập (Gabrielle)",
+     "slot": 1
+    },
+    {
+     "x": 0.72,
+     "y": 0.2,
+     "label": "Him Lam (Béatrice)",
+     "slot": 1
+    },
+    {
+     "x": 0.25,
+     "y": 0.15,
+     "label": "Bản Kéo (Anne-Marie)",
+     "slot": 1,
+     "pos": "left"
+    },
+    {
+     "x": 0.48,
+     "y": 0.46,
+     "label": "Sở chỉ huy Mường Thanh",
+     "slot": 2,
+     "shape": "square",
+     "color": "accent2",
+     "size": 36,
+     "pos": "left"
+    },
+    {
+     "x": 0.64,
+     "y": 0.36,
+     "label": "Dominique",
+     "slot": 2
+    },
+    {
+     "x": 0.64,
+     "y": 0.52,
+     "label": "Eliane (đồi A1)",
+     "slot": 2
+    },
+    {
+     "x": 0.3,
+     "y": 0.32,
+     "label": "Huguette",
+     "slot": 2,
+     "pos": "left"
+    },
+    {
+     "x": 0.42,
+     "y": 0.62,
+     "label": "Claudine",
+     "slot": 2,
+     "pos": "left"
+    },
+    {
+     "x": 0.52,
+     "y": 0.9,
+     "label": "Hồng Cúm (Isabelle)",
+     "slot": 3
+    }
+   ],
+   "say": [
+    "Từ tháng mười hai, Đại tá Đờ Cát biến thung lũng thành một pháo đài, chia làm ba phân khu.",
+    "Phân khu Bắc với các cứ điểm đồi Độc Lập, Bản Kéo, cùng Him Lam ở phía đông bắc, chặn những con đường dẫn vào lòng chảo.",
+    "Phân khu Trung tâm, mạnh nhất, tập trung hai phần ba lực lượng, quanh sở chỉ huy và sân bay Mường Thanh, với các cụm cứ điểm trên dãy đồi phía đông.",
+    "Và phân khu Nam, cụm cứ điểm cùng sân bay dự bị Hồng Cúm."
+   ]
+  },
+  {
+   "type": "bullets",
+   "heading": "“Con nhím” Điện Biên Phủ",
+   "items": [
+    "**49 cứ điểm**, chia thành 3 phân khu",
+    "**2 sân bay**: Mường Thanh và Hồng Cúm",
+    "Khoảng **16.200 quân**, 10 xe tăng M24",
+    "Hàng ngàn km **dây kẽm gai**, hàng vạn quả mìn"
+   ],
+   "say": [
+    "Người Pháp gọi nó là con nhím.",
+    "Mười trung tâm đề kháng, chia thành bốn mươi chín cứ điểm, yểm trợ lẫn nhau.",
+    "Hai sân bay, Mường Thanh và Hồng Cúm, để lập cầu hàng không.",
+    "Khoảng mười sáu nghìn hai trăm quân, cùng mười xe tăng M hai mươi bốn được tháo rời, chở bằng máy bay rồi lắp ráp lại.",
+    "Xung quanh là hàng ngàn ki lô mét dây kẽm gai và hàng vạn quả mìn."
+   ]
+  },
+  {
+   "type": "number",
+   "value": "200–300",
+   "count": false,
+   "label": "tấn hàng tiếp tế mỗi ngày bằng máy bay",
+   "note": "gần 100 lượt máy bay vận tải mỗi ngày, nối với Hà Nội, Hải Phòng",
+   "say": [
+    "Sự sống của con nhím phụ thuộc vào bầu trời.",
+    "Trung bình mỗi ngày, gần một trăm lượt máy bay vận tải chở lên Điện Biên Phủ khoảng hai đến ba trăm tấn hàng."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Tập 01",
+   "heading": "Xem tiếp **phần 6**",
+   "body": "Canh bạc của người Pháp",
+   "say": "Mời bạn xem tiếp phần 6.",
+   "min": 3.0
+  }
+ ]
+}

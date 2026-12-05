@@ -1,0 +1,67 @@
+{
+ "title": "Sức mạnh của cả một dân tộc",
+ "source": "Nguồn: Wikipedia tiếng Việt, bài “Chiến dịch Điện Biên Phủ”",
+ "brand": "ĐIỆN BIÊN PHỦ · TẬP 03",
+ "format": "9:16",
+ "theme": "sepia",
+ "voice": "nam",
+ "rate": "+2%",
+ "corner": "PHẦN 4/6",
+ "scenes": [
+  {
+   "type": "bullets",
+   "heading": "Giữ cho đường luôn thông",
+   "numbered": false,
+   "items": [
+    "Sửa **308 km** đường ô tô",
+    "Làm mới **63 km** đường kéo pháo",
+    "Phá **102 thác** trên sông Nậm Na",
+    "Đào đắp **35.000 m³** đất, **15.000 m³** đá"
+   ],
+   "say": [
+    "Công binh, pháo cao xạ và hàng vạn dân công bám các trục đường, sửa chữa cả ngày lẫn đêm.",
+    "Họ sửa ba trăm linh tám ki lô mét đường ô tô,",
+    "làm mới sáu mươi ba ki lô mét đường kéo pháo,",
+    "phá một trăm linh hai thác để chở hàng bằng thuyền trên sông Nậm Na,",
+    "đào đắp ba mươi lăm nghìn mét khối đất và mười lăm nghìn mét khối đá. Suốt chiến dịch, hiếm có đoạn đường nào bị đứt quá hai mươi bốn giờ."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Vũ khí bất ngờ",
+   "heading": "Chiếc **xe đạp thồ**",
+   "body": "Mỗi xe chở 200–300 kg, gấp hơn 10 lần một người gánh bộ, ăn ít gạo dọc đường hơn, và đi được cả những đường lầy lội mà ô tô không qua nổi.",
+   "say": [
+    "Một trong những lực lượng quan trọng nhất là đội xe thồ, với hơn hai vạn người.",
+    "Mỗi chiếc xe đạp được cải tiến có thể chở từ hai đến ba trăm ki lô gam, gấp hơn mười lần một người gánh bộ, lại tốn ít gạo ăn dọc đường hơn, và đi được cả những con đường gồ ghề, lầy lội mà ô tô không thể đi qua."
+   ]
+  },
+  {
+   "type": "number",
+   "value": "352 kg",
+   "label": "kỷ lục chở hàng của một chiếc xe đạp thồ",
+   "note": "ông Ma Văn Thắng, Thanh Ba, Phú Thọ; chiếc xe nay được trưng bày tại Bảo tàng Lịch sử Quân sự Việt Nam",
+   "say": [
+    "Kỷ lục thuộc về ông Ma Văn Thắng, chỉ huy một đội dân công ở Thanh Ba, Phú Thọ: ba trăm năm mươi hai ki lô gam trên một chiếc xe đạp.",
+    "Chiếc xe thồ của ông hiện được trưng bày tại Bảo tàng Lịch sử Quân sự Việt Nam."
+   ]
+  },
+  {
+   "type": "number",
+   "value": "261.451",
+   "label": "dân công được huy động cho chiến dịch",
+   "note": "từ các dân tộc Tây Bắc, Việt Bắc, Liên khu 3, Liên khu 4...",
+   "say": [
+    "Tổng cộng, chiến dịch đã huy động được hơn hai trăm sáu mươi mốt nghìn dân công, từ các dân tộc Tây Bắc, Việt Bắc, Liên khu ba, Liên khu bốn."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Tập 03",
+   "heading": "Xem tiếp **phần 5**",
+   "body": "Sức mạnh của cả một dân tộc",
+   "say": "Mời bạn xem tiếp phần 5.",
+   "min": 3.0
+  }
+ ]
+}

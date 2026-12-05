@@ -1,0 +1,69 @@
+{
+ "title": "Quyết định khó khăn nhất",
+ "source": "Nguồn: Wikipedia tiếng Việt, bài “Chiến dịch Điện Biên Phủ”",
+ "brand": "ĐIỆN BIÊN PHỦ · TẬP 02",
+ "format": "9:16",
+ "theme": "sepia",
+ "voice": "nam",
+ "rate": "+2%",
+ "corner": "PHẦN 2/6",
+ "scenes": [
+  {
+   "type": "bullets",
+   "heading": "Những khó khăn trước mắt",
+   "numbered": true,
+   "items": [
+    "Chưa có kinh nghiệm đánh công kiên lớn **trên cấp tiểu đoàn**",
+    "Phải băng qua khoảng **200 m** trống trải, dày đặc dây kẽm gai và mìn",
+    "Pháp áp đảo hỏa lực: **gấp 6 lần** về đạn pháo"
+   ],
+   "say": [
+    "Nhưng thử thách là rất lớn.",
+    "Quân đội Nhân dân Việt Nam chưa có kinh nghiệm đánh công kiên lớn trên cấp tiểu đoàn.",
+    "Để tiếp cận đồn Pháp, bộ đội phải chạy khoảng hai trăm mét giữa địa hình trống trải, dày đặc dây kẽm gai và bãi mìn.",
+    "Và quân Pháp áp đảo về hỏa lực: gấp sáu lần về đạn pháo, hơn tuyệt đối về không quân và xe tăng."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Theo tính toán",
+   "heading": "Mỗi người lính phải hứng **2 trái pháo, 1 trái bom, 6 viên đạn cối**",
+   "body": "Trong khi không có xe tăng hay pháo tự hành để che chắn khi tiến công.",
+   "say": [
+    "Trung bình, cứ một bộ đội Việt Nam phải hứng chịu hai trái pháo, một trái bom và sáu viên đạn cối.",
+    "Trong khi không có xe tăng hay pháo tự hành nào để che chắn khi tiến công."
+   ]
+  },
+  {
+   "type": "timeline",
+   "heading": "Kế hoạch ban đầu",
+   "items": [
+    {
+     "time": "14/1/1954",
+     "text": "Tại hang Thẩm Púa, phổ biến lệnh tác chiến **“đánh nhanh thắng nhanh”**, dự định nổ súng ngày 20/1"
+    },
+    {
+     "time": "25/1",
+     "text": "Một đơn vị trọng pháo vào trận địa chậm: **lùi ngày nổ súng** 5 ngày, đến 17 giờ 25/1"
+    },
+    {
+     "time": "26/1",
+     "text": "Tin về ngày nổ súng **bị lộ**: hoãn thêm 24 giờ"
+    }
+   ],
+   "say": [
+    "Ngày mười bốn tháng một năm năm mươi tư, tại hang Thẩm Púa, Bộ Chỉ huy chiến dịch phổ biến lệnh tác chiến bí mật theo phương án đánh nhanh thắng nhanh. Ngày nổ súng dự định là hai mươi tháng một.",
+    "Một đơn vị trọng pháo vào trận địa chậm, ngày nổ súng lùi lại năm ngày, đến mười bảy giờ ngày hai mươi lăm.",
+    "Rồi tin về ngày nổ súng bị lộ. Trận đánh hoãn thêm hai mươi tư giờ, sang ngày hai mươi sáu."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Tập 02",
+   "heading": "Xem tiếp **phần 3**",
+   "body": "Quyết định khó khăn nhất",
+   "say": "Mời bạn xem tiếp phần 3.",
+   "min": 3.0
+  }
+ ]
+}

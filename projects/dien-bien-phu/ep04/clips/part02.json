@@ -1,0 +1,48 @@
+{
+ "title": "56 ngày đêm lịch sử",
+ "source": "Nguồn: Wikipedia tiếng Việt, bài “Chiến dịch Điện Biên Phủ”",
+ "brand": "ĐIỆN BIÊN PHỦ · TẬP 04",
+ "format": "9:16",
+ "theme": "sepia",
+ "voice": "nam",
+ "rate": "+2%",
+ "corner": "PHẦN 2/8",
+ "scenes": [
+  {
+   "type": "bullets",
+   "heading": "Trận Him Lam, đêm 13/3",
+   "numbered": false,
+   "items": [
+    "18 giờ 30: sở chỉ huy trúng đạn, **Thiếu tá Pégot tử trận**",
+    "**Trung tá Gaucher**, chỉ huy phân khu Trung tâm, cũng tử trận",
+    "**18 máy bay** trên sân bay bị phá hủy",
+    "Khoảng 23 giờ 30: **cứ điểm thất thủ**"
+   ],
+   "say": [
+    "Đêm mười ba tháng ba, pháo binh mở màn dữ dội.",
+    "Mười tám giờ ba mươi, một quả đạn pháo trúng sở chỉ huy, giết chết tiểu đoàn trưởng, Thiếu tá Pê-gô, cùng hầu hết ban tham mưu.",
+    "Ít phút sau, Trung tá Gô-sê, chỉ huy toàn bộ phân khu Trung tâm, cũng tử trận.",
+    "Mười tám máy bay Pháp đang đậu trên sân bay bị đạn pháo phá hủy.",
+    "Khoảng hai mươi ba giờ ba mươi, các tiểu đoàn của Đại đoàn ba trăm mười hai đột phá vào vị trí cuối cùng. Him Lam thất thủ. Khoảng ba trăm năm mươi lính lê dương bị tiêu diệt, bị thương hoặc bị bắt."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Sáng 15/3",
+   "heading": "Cờ **Quyết chiến Quyết thắng** trên đồi Độc Lập",
+   "body": "Tiểu đoàn lính Algérie giữ đồi bị xóa sổ. Cuộc phản kích của 2 tiểu đoàn dù cùng 5 xe tăng bị pháo binh đẩy lùi.",
+   "say": [
+    "Ba giờ ba mươi phút sáng ngày mười lăm, cuộc tiến công đồi Độc Lập bắt đầu.",
+    "Đến sáu giờ ba mươi, lá cờ Quyết chiến Quyết thắng lỗ chỗ vết đạn đã tung bay trên đỉnh đồi. Quân Pháp phản kích bằng hai tiểu đoàn dù, khoảng một nghìn lính cùng năm xe tăng, nhưng bị pháo binh Việt Nam đẩy lùi."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Tập 04",
+   "heading": "Xem tiếp **phần 3**",
+   "body": "56 ngày đêm lịch sử",
+   "say": "Mời bạn xem tiếp phần 3.",
+   "min": 3.0
+  }
+ ]
+}
