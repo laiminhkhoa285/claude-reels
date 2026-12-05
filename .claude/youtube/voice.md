@@ -6,7 +6,8 @@ Các skill `/yt-*` đều đọc file này trước khi viết. Còn trống th�
 ## Kênh nói với ai
 Một người cụ thể, không phải "mọi người". Ví dụ: "dân văn phòng 25–32 tuổi ở Sài Gòn, thích đi cà phê cuối tuần nhưng ngán quán đông".
 
-- (chưa điền)
+- Giới tính: cả nam và nữ, nên lời văn trung tính, không nói riêng với một giới
+- Độ tuổi, nơi sống, sở thích: (chưa điền)
 
 ## Chủ đề kênh
 - (chưa điền)
