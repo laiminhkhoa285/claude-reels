@@ -1,0 +1,95 @@
+{
+ "title": "Sức mạnh của cả một dân tộc",
+ "source": "Nguồn: Wikipedia tiếng Việt, bài “Chiến dịch Điện Biên Phủ”",
+ "brand": "ĐIỆN BIÊN PHỦ · 56 NGÀY ĐÊM",
+ "format": "16:9",
+ "theme": "sepia",
+ "voice": "nam",
+ "rate": "+2%",
+ "scenes": [
+  {"type": "title", "kicker": "Tập 03 · Giai đoạn chuẩn bị", "title": "Sức mạnh của **cả một dân tộc**",
+   "subtitle": "Điện Biên Phủ – 56 ngày đêm làm thay đổi lịch sử",
+   "say": ["Hơn hai triệu dân công, và hơn một trăm nghìn tấn gạo.", "Đó là con số cần có, nếu chỉ dùng đôi vai để gánh lương thực lên Điện Biên Phủ. Một con số không thể nào đáp ứng.", "Vậy người Việt Nam đã làm điều đó bằng cách nào? Tập ba: Sức mạnh của cả một dân tộc."]},
+
+  {"type": "bullets", "heading": "Bài toán hậu cần", "numbered": true,
+   "items": ["Ít nhất **4.200 tấn gạo** cho bộ đội", "**100 tấn** rau, **100 tấn** thịt, **80 tấn** muối, **12 tấn** đường", "Vận chuyển qua **500 km** đèo dốc, dưới bom đạn máy bay Pháp"],
+   "say": ["Bộ Tổng Tham mưu và Tổng cục Cung cấp đã tính toán.", "Bước đầu, chiến dịch cần ít nhất bốn nghìn hai trăm tấn gạo, chưa kể gạo cho dân công.", "Cùng một trăm tấn rau, một trăm tấn thịt, tám mươi tấn muối và mười hai tấn đường.", "Tất cả phải vận chuyển qua chặng đường dài năm trăm ki lô mét, phần lớn là đèo dốc hiểm trở, dưới sự đánh phá thường xuyên của máy bay Pháp."]},
+
+  {"type": "number", "value": "24 kg", "label": "gạo ăn dọc đường để 1 kg gạo tới được đích", "note": "nếu gánh bộ bằng đòn gánh, theo kinh nghiệm chiến dịch Tây Bắc năm 1952",
+   "say": ["Theo kinh nghiệm chiến dịch Tây Bắc năm năm mươi hai, nếu dân công gánh gạo bằng đòn gánh,", "thì để có một ki lô gam gạo tới đích, phải có hai mươi bốn ki lô gam gạo ăn dọc đường."]},
+
+  {"type": "number", "value": "2 triệu", "count": false, "label": "dân công cần huy động nếu chỉ gánh bộ", "note": "cùng hơn 100.000 tấn gạo từ hậu phương, gấp nhiều lần khả năng có thể huy động",
+   "say": ["Nếu chỉ gánh bộ, phải huy động từ hậu phương hơn một trăm nghìn tấn gạo, và hơn hai triệu dân công.", "Cả hai con số đều cao gấp nhiều lần so với nguồn lực có thể huy động được."]},
+
+  {"type": "bullets", "heading": "Lời giải", "numbered": true,
+   "items": ["Đồng bào Tây Bắc **tiết kiệm lương thực**, đóng góp ngay tại chỗ", "Dân công cùng công binh **làm đường, sửa đường**", "Huy động mọi phương tiện: **xe ngựa, xe đạp thồ, thuyền bè**"],
+   "say": ["Chủ tịch Hồ Chí Minh, Bộ Chính trị và Tổng Quân ủy đã đề ra những giải pháp quyết đoán.", "Động viên nhân dân và các dân tộc Tây Bắc tiết kiệm lương thực, đóng góp ngay tại chỗ.", "Động viên dân công cùng công binh làm đường, sửa đường.", "Và huy động tối đa xe ngựa, xe đạp thồ, thuyền bè, để giảm đến mức thấp nhất lượng lương thực bị tiêu hao dọc đường."]},
+
+  {"type": "map", "heading": "Tuyến đường lên Điện Biên Phủ", "aspect": 1.7, "rim": 0.04,
+   "points": [{"x": 0.92, "y": 0.16, "label": "Yên Bái", "shape": "square", "pos": "left", "slot": 1},
+              {"x": 0.66, "y": 0.3, "label": "Tạ Khoa", "pos": "top", "slot": 1},
+              {"x": 0.6, "y": 0.62, "label": "Cò Nòi", "pos": "bottom", "slot": 1},
+              {"x": 0.86, "y": 0.78, "label": "Mộc Châu", "pos": "left", "slot": 2},
+              {"x": 0.47, "y": 0.5, "label": "Sơn La", "pos": "top", "slot": 2},
+              {"x": 0.25, "y": 0.28, "label": "Tuần Giáo", "pos": "top", "slot": 3},
+              {"x": 0.08, "y": 0.55, "label": "Điện Biên Phủ", "color": "accent2", "size": 40, "pos": "bottom", "slot": 3}],
+   "arrows": [{"from": [0.9, 0.18], "to": [0.68, 0.29], "width": 7, "slot": 1},
+              {"from": [0.66, 0.33], "to": [0.61, 0.58], "width": 7, "slot": 1},
+              {"from": [0.84, 0.76], "to": [0.63, 0.63], "width": 7, "slot": 2},
+              {"from": [0.58, 0.6], "to": [0.49, 0.53], "width": 7, "slot": 2},
+              {"from": [0.45, 0.48], "to": [0.28, 0.31], "width": 7, "slot": 3},
+              {"from": [0.23, 0.31], "to": [0.11, 0.52], "width": 9, "color": "accent", "slot": 3}],
+   "say": ["Các tuyến đường của chiến dịch đều phải bảo đảm cho ô tô đi được.", "Đường mười ba, từ Yên Bái qua bến phà Tạ Khoa, lên tới Cò Nòi.", "Đường bốn mươi mốt, từ Mộc Châu lên Sơn La.", "Rồi từ Sơn La đi Tuần Giáo, và từ Tuần Giáo vào Điện Biên Phủ, đoạn sau này gọi là đường bốn mươi hai."]},
+
+  {"type": "number", "value": "82 km", "label": "đường Tuần Giáo – Điện Biên Phủ, trước chỉ rộng 1 m", "note": "được mở rộng cho xe kéo pháo, trong khoảng một tháng",
+   "say": ["Con đường Tuần Giáo, Điện Biên Phủ dài tám mươi hai ki lô mét, trước đây chỉ rộng một mét.", "Chỉ trong một tháng, bộ đội và thanh niên xung phong đã mở rộng nó, để xe kéo pháo vào tới cách Điện Biên mười lăm ki lô mét."]},
+
+  {"type": "point", "label": "15 km cuối cùng", "heading": "Kéo pháo **bằng sức người**",
+   "body": "Lựu pháo 105 mm nặng 2,2 tấn, pháo cao xạ 37 mm nặng 2,1 tấn. Đường kéo pháo rộng 3 m, mở mới hoàn toàn, vượt đỉnh Pha Sông cao 1.150 m, được ngụy trang toàn bộ.",
+   "say": ["Từ đó, những khẩu pháo được kéo bằng tay vào trận địa, trên quãng đường mười lăm ki lô mét.", "Đường kéo pháo rộng ba mét, mở mới hoàn toàn, vượt qua đỉnh Pha Sông cao một nghìn một trăm năm mươi mét, và được ngụy trang toàn bộ để máy bay trinh sát Pháp khó phát hiện.", "Những khẩu lựu pháo nặng hai phẩy hai tấn, những khẩu pháo cao xạ nặng hai phẩy một tấn, được tháo rời, kéo lên, rồi lắp ráp lại. Đã có những hy sinh như anh hùng Tô Vĩnh Diện, người lấy thân mình cứu khẩu pháo cao xạ khỏi lăn xuống vực."]},
+
+  {"type": "number", "value": "1.186", "label": "trận không kích của máy bay Pháp vào các tuyến giao thông", "note": "ngày cao nhất: 250 lần máy bay ném bom",
+   "say": ["Để ngăn chặn, máy bay Pháp đã không kích một nghìn một trăm tám mươi sáu trận vào các tuyến giao thông. Ngày cao nhất có tới hai trăm năm mươi lần máy bay ném bom.", "Đèo Lũng Lô, đèo Pha Đin, ngã ba Cò Nòi, Tuần Giáo, bến phà Tạ Khoa trở thành trọng điểm. Có ngày, Pháp ném xuống Cò Nòi và đèo Pha Đin từ một trăm sáu mươi đến ba trăm quả bom."]},
+
+  {"type": "bullets", "heading": "Giữ cho đường luôn thông", "numbered": false,
+   "items": ["Sửa **308 km** đường ô tô", "Làm mới **63 km** đường kéo pháo", "Phá **102 thác** trên sông Nậm Na", "Đào đắp **35.000 m³** đất, **15.000 m³** đá"],
+   "say": ["Công binh, pháo cao xạ và hàng vạn dân công bám các trục đường, sửa chữa cả ngày lẫn đêm.", "Họ sửa ba trăm linh tám ki lô mét đường ô tô,", "làm mới sáu mươi ba ki lô mét đường kéo pháo,", "phá một trăm linh hai thác để chở hàng bằng thuyền trên sông Nậm Na,", "đào đắp ba mươi lăm nghìn mét khối đất và mười lăm nghìn mét khối đá. Suốt chiến dịch, hiếm có đoạn đường nào bị đứt quá hai mươi bốn giờ."]},
+
+  {"type": "point", "label": "Vũ khí bất ngờ", "heading": "Chiếc **xe đạp thồ**",
+   "body": "Mỗi xe chở 200–300 kg, gấp hơn 10 lần một người gánh bộ, ăn ít gạo dọc đường hơn, và đi được cả những đường lầy lội mà ô tô không qua nổi.",
+   "say": ["Một trong những lực lượng quan trọng nhất là đội xe thồ, với hơn hai vạn người.", "Mỗi chiếc xe đạp được cải tiến có thể chở từ hai đến ba trăm ki lô gam, gấp hơn mười lần một người gánh bộ, lại tốn ít gạo ăn dọc đường hơn, và đi được cả những con đường gồ ghề, lầy lội mà ô tô không thể đi qua."]},
+
+  {"type": "number", "value": "352 kg", "label": "kỷ lục chở hàng của một chiếc xe đạp thồ", "note": "ông Ma Văn Thắng, Thanh Ba, Phú Thọ; chiếc xe nay được trưng bày tại Bảo tàng Lịch sử Quân sự Việt Nam",
+   "say": ["Kỷ lục thuộc về ông Ma Văn Thắng, chỉ huy một đội dân công ở Thanh Ba, Phú Thọ: ba trăm năm mươi hai ki lô gam trên một chiếc xe đạp.", "Chiếc xe thồ của ông hiện được trưng bày tại Bảo tàng Lịch sử Quân sự Việt Nam."]},
+
+  {"type": "number", "value": "261.451", "label": "dân công được huy động cho chiến dịch", "note": "từ các dân tộc Tây Bắc, Việt Bắc, Liên khu 3, Liên khu 4...",
+   "say": ["Tổng cộng, chiến dịch đã huy động được hơn hai trăm sáu mươi mốt nghìn dân công, từ các dân tộc Tây Bắc, Việt Bắc, Liên khu ba, Liên khu bốn."]},
+
+  {"type": "bullets", "heading": "Sức người, sức của", "numbered": false,
+   "items": ["**20.991** xe đạp thồ, **11.800** bè mảng", "Hơn **7.000** xe cút kít, **1.800** xe trâu, **325** xe ngựa", "**25.056 tấn** gạo, **907 tấn** thịt đóng góp cho chiến dịch"],
+   "say": ["Cùng với họ là", "hai mươi nghìn chín trăm chín mươi mốt xe đạp thồ và mười một nghìn tám trăm bè mảng,", "hơn bảy nghìn xe cút kít, một nghìn tám trăm xe trâu, ba trăm hai mươi lăm xe ngựa,", "và hai mươi lăm nghìn tấn gạo, chín trăm linh bảy tấn thịt đóng góp cho chiến dịch."]},
+
+  {"type": "number", "value": "87.000", "label": "người được bảo đảm hậu cần trong chiến dịch", "note": "53.830 bộ đội chủ lực (dự kiến 35.000) và 33.300 thanh niên xung phong, dân công",
+   "say": ["Số hàng tới được mặt trận đã bảo đảm cho hơn tám mươi bảy nghìn người,", "trong đó có năm mươi ba nghìn tám trăm ba mươi bộ đội chủ lực, nhiều hơn hẳn con số dự kiến ban đầu là ba mươi lăm nghìn."]},
+
+  {"type": "point", "label": "Tiết kiệm từng viên đạn", "heading": "Bắn từ **5 viên** pháo trở lên phải có chữ ký của Tổng Tư lệnh",
+   "body": "Từ 3 viên phải được Tham mưu trưởng chiến dịch xác nhận. Cả chiến dịch chỉ có hơn 15.000 viên đạn pháo 105 mm dự trữ.",
+   "say": ["Đạn pháo thì vô cùng quý.", "Muốn pháo một trăm linh năm li bắn chi viện, cứ từ ba viên phải được Tham mưu trưởng chiến dịch xác nhận, còn từ năm viên trở lên phải được chính Đại tướng Võ Nguyên Giáp ký duyệt. Bởi dự trữ chỉ có hơn mười lăm nghìn viên, nếu bắn như Pháp thì sẽ hết sạch chỉ sau vài ngày."]},
+
+  {"type": "number", "value": "0,85%", "label": "viện trợ Liên Xô, Trung Quốc cho Việt Minh, so với viện trợ Mỹ cho Pháp", "note": "21.517 tấn hàng, khoảng 34 triệu USD, từ 6/1950 đến 6/1954",
+   "say": ["Lựu pháo, vũ khí và đạn dược viện trợ từ Trung Quốc có vai trò quan trọng.", "Nhưng tổng lượng viện trợ Liên Xô và Trung Quốc dành cho Việt Minh, từ năm năm mươi đến năm năm mươi tư, chỉ bằng khoảng không phẩy tám mươi lăm phần trăm lượng viện trợ Mỹ cấp cho Pháp."]},
+
+  {"type": "quote", "text": "Không phải viện trợ của Trung Quốc đã đánh bại tướng Navarre mà chính là **những chiếc xe đạp** Peugeot thồ 200, 300 kg hàng và đẩy bằng sức người.",
+   "author": "Nhà báo Pháp Jules Roy",
+   "say": "Một nhà báo Pháp đã viết: Không phải viện trợ của Trung Quốc đã đánh bại tướng Na-va, mà chính là những chiếc xe đạp thồ hai trăm, ba trăm ki lô gam hàng và đẩy bằng sức người, những con người ăn chưa đủ no và ngủ thì nằm ngay dưới đất."},
+
+  {"type": "quote", "text": "Một lần nữa, kỹ thuật lại bị thua bởi **những con người có tâm hồn** và một lòng tin.",
+   "author": "Tướng Paul Ély, Tổng Tham mưu trưởng Quân đội Pháp",
+   "say": "Còn tướng Pôn Ê-ly, Tổng Tham mưu trưởng Quân đội Pháp khi đó, sau này nhận định: Một lần nữa, kỹ thuật lại bị thua bởi những con người có tâm hồn và một lòng tin."},
+
+  {"type": "outro", "heading": "Điều người Pháp không tính tới",
+   "items": ["Hơn **26 vạn dân công**, hơn **2 vạn xe đạp thồ**", "Những con đường mở giữa núi rừng, **dưới bom đạn**", "Những khẩu pháo **kéo bằng tay** lên đỉnh núi"],
+   "cta": "Tập 04 · 56 ngày đêm lịch sử",
+   "say": ["Các tướng lĩnh, nhà nghiên cứu của cả hai bên đều thống nhất: một nguyên nhân chính của chiến thắng là việc huy động được nguồn sức người rất lớn cho hậu cần, điều mà Pháp cho rằng không thể làm được.", "Hơn hai mươi sáu vạn dân công, hơn hai vạn chiếc xe đạp thồ,", "những con đường mở giữa núi rừng dưới bom đạn,", "và những khẩu pháo được kéo bằng tay lên đỉnh núi.", "Giờ đây, mọi thứ đã sẵn sàng. Ngày mười ba tháng ba năm năm mươi tư, pháo binh Việt Nam sẽ lên tiếng. Đón xem tập bốn: Năm mươi sáu ngày đêm lịch sử."]}
+ ]
+}

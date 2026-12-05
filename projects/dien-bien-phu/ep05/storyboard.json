@@ -1,0 +1,288 @@
+{
+ "title": "Chiến thắng làm chấn động thế giới",
+ "source": "Nguồn: Wikipedia tiếng Việt, bài “Chiến dịch Điện Biên Phủ” và “Hiệp định Genève 1954”",
+ "brand": "ĐIỆN BIÊN PHỦ · 56 NGÀY ĐÊM",
+ "format": "16:9",
+ "theme": "sepia",
+ "voice": "nam",
+ "rate": "+2%",
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "Tập 05 · Tháng 5 – 7/1954",
+   "title": "Chiến thắng làm **chấn động thế giới**",
+   "subtitle": "Điện Biên Phủ – 56 ngày đêm làm thay đổi lịch sử",
+   "say": [
+    "Chiều ngày bảy tháng năm năm một nghìn chín trăm năm mươi tư, lá cờ quyết chiến quyết thắng tung bay trên nóc hầm chỉ huy của tướng Đờ Cát.",
+    "Nhưng câu chuyện Điện Biên Phủ chưa kết thúc ở đó. Tập năm: Chiến thắng làm chấn động thế giới."
+   ]
+  },
+  {
+   "type": "number",
+   "value": "11.721",
+   "label": "binh lính Liên hiệp Pháp bị bắt làm tù binh",
+   "note": "khoảng 1/3 số tù binh Việt Minh bắt được trong cả cuộc chiến",
+   "say": [
+    "Toàn bộ quân Pháp ở Điện Biên Phủ bị tiêu diệt hoặc bị bắt.",
+    "Theo số liệu được trích dẫn, mười một nghìn bảy trăm hai mươi mốt binh lính Liên hiệp Pháp bị bắt làm tù binh, khoảng một phần ba số tù binh bị bắt trong cả cuộc chiến."
+   ]
+  },
+  {
+   "type": "bullets",
+   "heading": "Thiệt hại của quân Pháp",
+   "numbered": false,
+   "items": [
+    "**1.747 – 2.293** người chết, **1.729** mất tích",
+    "**5.240 – 6.650** người bị thương",
+    "**17 tiểu đoàn** bộ binh và lính dù, **3 tiểu đoàn** pháo binh bị loại",
+    "**1.706** sĩ quan và hạ sĩ quan, gồm **1 chuẩn tướng**"
+   ],
+   "say": [
+    "Về phía Pháp, số người chết được ghi nhận từ một nghìn bảy trăm bốn mươi bảy đến hai nghìn hai trăm chín mươi ba, cùng một nghìn bảy trăm hai mươi chín người mất tích.",
+    "Từ năm nghìn hai trăm bốn mươi đến sáu nghìn sáu trăm năm mươi người bị thương.",
+    "Toàn bộ mười bảy tiểu đoàn bộ binh và lính dù, ba tiểu đoàn pháo binh bị loại khỏi vòng chiến đấu.",
+    "Một nghìn bảy trăm linh sáu sĩ quan và hạ sĩ quan bị diệt và bị bắt, trong đó có một chuẩn tướng."
+   ]
+  },
+  {
+   "type": "number",
+   "value": "59",
+   "label": "máy bay Pháp bị phá hủy",
+   "note": "38 chiếc bị bắn rơi, 21 chiếc bị phá hủy trên sân bay; thêm 186 chiếc bị hư hại",
+   "say": [
+    "Trên bầu trời, Pháp mất năm mươi chín máy bay: ba mươi tám chiếc bị bắn rơi và hai mươi mốt chiếc bị phá hủy ngay trên sân bay.",
+    "Một trăm tám mươi sáu chiếc khác bị hư hại."
+   ]
+  },
+  {
+   "type": "number",
+   "value": "4.020",
+   "label": "chiến sĩ Quân đội nhân dân Việt Nam hy sinh",
+   "note": "cùng 9.691 người bị thương và 792 người mất tích, theo hồ sơ quân y Việt Nam",
+   "say": [
+    "Cái giá của chiến thắng cũng vô cùng lớn.",
+    "Theo hồ sơ quân y Việt Nam, bốn nghìn không trăm hai mươi chiến sĩ đã hy sinh, chín nghìn sáu trăm chín mươi mốt người bị thương, và bảy trăm chín mươi hai người mất tích."
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "Thắng lợi tuy lớn nhưng **mới là bắt đầu**. Chúng ta không nên vì thắng mà kiêu, không nên chủ quan khinh địch.",
+   "author": "Chủ tịch Hồ Chí Minh, thư khen ngày 8/5/1954",
+   "say": "Ngày tám tháng năm, Chủ tịch Hồ Chí Minh gửi thư khen cán bộ, chiến sĩ, dân công, thanh niên xung phong và đồng bào. Người viết: Thắng lợi tuy lớn nhưng mới là bắt đầu. Chúng ta không nên vì thắng mà kiêu, không nên chủ quan khinh địch."
+  },
+  {
+   "type": "point",
+   "label": "Sáng 8/5/1954 · Giơ-ne-vơ",
+   "heading": "Từ chiến trường **tới bàn đàm phán**",
+   "body": "Hội nghị Genève khai mạc từ 26/4/1954. Một ngày sau khi Điện Biên Phủ thất thủ, vấn đề Đông Dương chính thức được đưa ra bàn.",
+   "say": [
+    "Ở Thụy Sĩ, Hội nghị Giơ-ne-vơ đã khai mạc từ hai mươi sáu tháng tư.",
+    "Tin Điện Biên Phủ thất thủ vừa tới, thì ngay sáng tám tháng năm, đúng một ngày sau, vấn đề Đông Dương chính thức được đưa ra bàn."
+   ]
+  },
+  {
+   "type": "bullets",
+   "heading": "Các đoàn tại bàn hội nghị",
+   "numbered": false,
+   "items": [
+    "**Liên Xô** và **Anh**: đồng chủ tịch",
+    "**Pháp**, **Mỹ**, **Trung Quốc**",
+    "**Việt Nam Dân chủ Cộng hòa**: trưởng đoàn Phạm Văn Đồng",
+    "**Quốc gia Việt Nam**, **Lào**, **Campuchia**"
+   ],
+   "say": [
+    "Liên Xô và Anh làm đồng chủ tịch hội nghị.",
+    "Bên cạnh là các đoàn Pháp, Mỹ và Trung Quốc.",
+    "Phái đoàn Việt Nam Dân chủ Cộng hòa do ông Phạm Văn Đồng làm trưởng đoàn.",
+    "Cùng với đoàn Quốc gia Việt Nam, Lào và Campuchia."
+   ]
+  },
+  {
+   "type": "timeline",
+   "heading": "Hơn hai tháng đàm phán",
+   "items": [
+    {
+     "time": "8/5 – 23/6",
+     "text": "Các bên trình bày lập trường, **tiến triển chậm chạp**"
+    },
+    {
+     "time": "24/6 – 20/7",
+     "text": "Pháp và VNDCCH **đàm phán trực tiếp**"
+    },
+    {
+     "time": "19/7",
+     "text": "Trung Quốc xác nhận với Pháp phương án **vĩ tuyến 17**"
+    },
+    {
+     "time": "Chiều 20/7",
+     "text": "VNDCCH chấp nhận, hội nghị **đi tới ký kết**"
+    }
+   ],
+   "say": [
+    "Từ tám tháng năm đến hai mươi ba tháng sáu, các bên trình bày lập trường. Khoảng cách quá lớn khiến đàm phán tiến triển rất chậm.",
+    "Từ hai mươi bốn tháng sáu, phái đoàn Pháp và Việt Nam Dân chủ Cộng hòa đàm phán trực tiếp về những vấn đề cụ thể.",
+    "Ngày mười chín tháng bảy, Trung Quốc xác nhận với đoàn Pháp phương án lấy vĩ tuyến mười bảy làm giới tuyến.",
+    "Và phải đến phiên họp chiều hai mươi tháng bảy, để hội nghị có thể kết thúc, phía Việt Nam mới chấp nhận."
+   ]
+  },
+  {
+   "type": "compare",
+   "heading": "Cuộc mặc cả về giới tuyến",
+   "left": {
+    "title": "Việt Nam Dân chủ Cộng hòa",
+    "items": [
+     "Ban đầu: tập kết tại chỗ",
+     "Đề nghị **vĩ tuyến 13**",
+     "Hạ dần xuống **14**, rồi **16**"
+    ]
+   },
+   "right": {
+    "title": "Pháp",
+    "items": [
+     "Bác bỏ tập kết tại chỗ",
+     "Đòi **vĩ tuyến 18**",
+     "Giữ lập trường cứng rắn"
+    ]
+   },
+   "say": [
+    "Lúc đầu, phía Việt Nam đề nghị tập kết tại chỗ, không chia vùng. Pháp lập tức bác bỏ.",
+    "Việt Nam đưa ra vĩ tuyến mười ba, để giữ được cố đô Huế, Đà Nẵng và Tây Nguyên. Pháp đòi vĩ tuyến mười tám.",
+    "Ngày chín tháng bảy, Việt Nam hạ xuống vĩ tuyến mười bốn, rồi mười sáu. Pháp vẫn giữ vững lập trường."
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "Nếu các đồng chí đánh tiếp, **Mỹ sẽ nhảy vào** can thiệp.",
+   "author": "Chu Ân Lai nói với phái đoàn VNDCCH, tháng 7/1954",
+   "say": "Thủ tướng Trung Quốc Chu Ân Lai nói với phái đoàn Việt Nam: Nếu các đồng chí đánh tiếp, Mỹ sẽ nhảy vào can thiệp."
+  },
+  {
+   "type": "number",
+   "value": "20/7/1954",
+   "count": false,
+   "label": "Hiệp định đình chỉ chiến sự tại Việt Nam được ký",
+   "note": "do Thiếu tướng Henri Delteil và Thứ trưởng Bộ Quốc phòng Tạ Quang Bửu ký",
+   "say": [
+    "Ngày hai mươi tháng bảy năm năm mươi tư, Hiệp định đình chỉ chiến sự tại Việt Nam được ký kết.",
+    "Người ký là Thiếu tướng Hăng-ri Đen-tây thay mặt Tổng Tư lệnh quân Liên hiệp Pháp, và giáo sư Tạ Quang Bửu, Thứ trưởng Bộ Quốc phòng, thay mặt Tổng Tư lệnh Quân đội nhân dân Việt Nam."
+   ]
+  },
+  {
+   "type": "bullets",
+   "heading": "Hiệp định Genève quy định",
+   "numbered": true,
+   "items": [
+    "Tôn trọng **độc lập, chủ quyền, toàn vẹn lãnh thổ** của Việt Nam, Lào, Campuchia",
+    "**Ngừng bắn**, lập lại hòa bình trên toàn Đông Dương",
+    "Cấm đưa quân đội, vũ khí nước ngoài và lập **căn cứ quân sự nước ngoài**",
+    "Ủy ban quốc tế **Ấn Độ, Ba Lan, Canada** giám sát"
+   ],
+   "say": [
+    "Các nước tham dự cam kết tôn trọng độc lập, chủ quyền và toàn vẹn lãnh thổ của Việt Nam, Lào và Campuchia, không can thiệp vào công việc nội bộ.",
+    "Các bên ngừng bắn, lập lại hòa bình trên toàn Đông Dương.",
+    "Cấm đưa quân đội, nhân viên quân sự và vũ khí nước ngoài vào Đông Dương. Nước ngoài không được đặt căn cứ quân sự.",
+    "Một ủy ban quốc tế gồm Ấn Độ, Ba Lan và Canada giám sát việc thi hành."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Sông Bến Hải · vĩ tuyến 17",
+   "heading": "Giới tuyến **quân sự tạm thời**",
+   "body": "Không thể diễn giải bằng bất cứ cách nào là một biên giới chính trị hay lãnh thổ. Tổng tuyển cử thống nhất dự kiến vào tháng 7/1956.",
+   "say": [
+    "Sông Bến Hải, ở vĩ tuyến mười bảy, trở thành giới tuyến quân sự tạm thời. Quân đội nhân dân Việt Nam tập kết ra Bắc, quân Liên hiệp Pháp tập kết vào Nam.",
+    "Văn kiện ghi rõ: đường giới tuyến này không thể diễn giải bằng bất cứ cách nào là một biên giới chính trị hay lãnh thổ.",
+    "Tuyên bố cuối cùng của hội nghị định rằng cuộc tổng tuyển cử thống nhất đất nước sẽ được tổ chức vào tháng bảy năm năm mươi sáu."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Một hòa bình dang dở",
+   "heading": "Mỹ và Quốc gia Việt Nam **không ký**",
+   "body": "Mỹ chỉ ra tuyên bố riêng; Quốc gia Việt Nam từ chối ký. Cuộc tổng tuyển cử năm 1956 rốt cuộc không diễn ra.",
+   "say": [
+    "Nhưng phái đoàn Mỹ không ký hiệp định mà chỉ ra một tuyên bố riêng. Chính phủ Quốc gia Việt Nam từ chối ký.",
+    "Cuộc tổng tuyển cử năm năm mươi sáu rốt cuộc không diễn ra. Và như lời Chủ tịch Hồ Chí Minh nói với tướng Giáp ngay sau chiến thắng: Đừng chủ quan, còn phải đánh với Mỹ nữa."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Ý nghĩa quốc tế",
+   "heading": "Lần đầu tiên **trong lịch sử**",
+   "body": "Quân đội của một nước từng là thuộc địa ở châu Á đánh bại đội quân hiện đại của một cường quốc châu Âu, có Hoa Kỳ hậu thuẫn.",
+   "say": [
+    "Với thế giới, Điện Biên Phủ mang một ý nghĩa rất lớn.",
+    "Lần đầu tiên, quân đội của một nước từng là thuộc địa ở châu Á đánh bại đội quân hiện đại của một cường quốc châu Âu, được Hoa Kỳ hậu thuẫn."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Maroc · Tunisie · Algérie",
+   "heading": "“Casablanca, **Điện Biên Phủ** của người Pháp”",
+   "body": "Người dân ăn mừng từ Algiers, Dakar tới Tananarive. Ở Tunis có món “Tagine Điện Biên Phủ”.",
+   "say": [
+    "Tin chiến thắng lan khắp các thuộc địa của Pháp. Người dân ăn mừng từ An-giê ở Algérie, Đa-ca ở Senegal tới Ta-na-na-ri-vơ ở Madagascar.",
+    "Ở Casablanca, Maroc, xuất hiện những tấm bưu thiếp ghi: Casablanca, Điện Biên Phủ của người Pháp.",
+    "Ở Tunis, người ta phục vụ một món ăn mang tên Tagine Điện Biên Phủ."
+   ]
+  },
+  {
+   "type": "timeline",
+   "heading": "Làn sóng giải phóng",
+   "items": [
+    {
+     "time": "5/1954",
+     "text": "Pháp thất thủ tại **Điện Biên Phủ**"
+    },
+    {
+     "time": "3 tháng sau",
+     "text": "Nhân dân **Algérie** nổi dậy đòi độc lập"
+    },
+    {
+     "time": "Nửa năm sau",
+     "text": "Đến lượt **Maroc** và **Tunisie**"
+    },
+    {
+     "time": "1967",
+     "text": "Pháp trao trả độc lập cho **tất cả các thuộc địa**"
+    }
+   ],
+   "say": [
+    "Năm năm mươi tư, Pháp thất thủ ở Điện Biên Phủ.",
+    "Theo bài viết, chỉ ba tháng sau, nhân dân Algérie, thuộc địa lớn nhất của Pháp, nổi dậy đòi độc lập.",
+    "Nửa năm sau đến lượt Maroc và Tunisie. Hàng chục thuộc địa khác cũng nổi dậy trong vài năm sau đó.",
+    "Đến năm một nghìn chín trăm sáu mươi bảy, Pháp đã phải trao trả độc lập cho tất cả các thuộc địa."
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "Điện Biên Phủ không chỉ là một chiến thắng quân sự. Đó là **khẳng định của người dân châu Á và châu Phi** trước người châu Âu.",
+   "author": "Ferhat Abbas, Tổng thống đầu tiên của Algérie (1962)",
+   "say": "Năm một nghìn chín trăm sáu mươi hai, Phéc-hát Áp-bát, người sau này trở thành tổng thống đầu tiên của Algérie, viết: Điện Biên Phủ không chỉ là một chiến thắng quân sự. Đó là khẳng định của người dân châu Á và châu Phi trước người châu Âu. Đó là xác nhận về nhân quyền quy mô toàn cầu."
+  },
+  {
+   "type": "quote",
+   "text": "Người ta có thể đánh bại một quân đội, chứ **không thể đánh bại được một dân tộc**.",
+   "author": "Tướng Christian de Castries, trước Ủy ban Điều tra của Bộ Quốc phòng Pháp",
+   "say": "Còn tướng Đờ Cát, người chỉ huy tập đoàn cứ điểm, khi trở về Pháp đã trả lời trước Ủy ban Điều tra của Bộ Quốc phòng: Người ta có thể đánh bại một quân đội, chứ không thể đánh bại được một dân tộc."
+  },
+  {
+   "type": "outro",
+   "heading": "56 ngày đêm làm thay đổi lịch sử",
+   "items": [
+    "**Canh bạc** của Navarre ở lòng chảo Mường Thanh",
+    "**Quyết định** đổi phương châm khó khăn nhất",
+    "**Sức mạnh** của hàng chục vạn dân công",
+    "**56 ngày đêm** và tiếng vang khắp thế giới"
+   ],
+   "cta": "Hết series · Cảm ơn bạn đã theo dõi",
+   "say": [
+    "Năm mươi sáu ngày đêm làm thay đổi lịch sử.",
+    "Một canh bạc của người Pháp giữa lòng chảo Mường Thanh.",
+    "Một quyết định khó khăn nhất trong cuộc đời cầm quân của tướng Giáp.",
+    "Sức mạnh của cả một dân tộc, trên đôi vai dân công và những chiếc xe đạp thồ.",
+    "Và năm mươi sáu ngày đêm khói lửa, mà tiếng vang còn lan tới tận châu Phi. Cảm ơn bạn đã theo dõi series Điện Biên Phủ."
+   ]
+  }
+ ]
+}

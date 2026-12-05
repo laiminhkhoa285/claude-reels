@@ -1,0 +1,98 @@
+{
+ "title": "Quyết định khó khăn nhất",
+ "source": "Nguồn: Wikipedia tiếng Việt, bài “Chiến dịch Điện Biên Phủ”",
+ "brand": "ĐIỆN BIÊN PHỦ · 56 NGÀY ĐÊM",
+ "format": "16:9",
+ "theme": "sepia",
+ "voice": "nam",
+ "rate": "+2%",
+ "scenes": [
+  {"type": "title", "kicker": "Tập 02 · Tháng 1/1954", "title": "Quyết định **khó khăn nhất**",
+   "subtitle": "Điện Biên Phủ – 56 ngày đêm làm thay đổi lịch sử",
+   "say": ["Ngày hai mươi sáu tháng một năm một nghìn chín trăm năm mươi tư.", "Pháo đã vào trận địa. Bộ đội chờ giờ nổ súng. Mọi thứ đã sẵn sàng.", "Thế nhưng vị Tổng Tư lệnh lại ra một mệnh lệnh không ai ngờ tới: hoãn tấn công, kéo pháo ra. Tập hai: Quyết định khó khăn nhất."]},
+
+  {"type": "quote", "text": "Tiêu diệt tập đoàn cứ điểm Điện Biên Phủ để tạo nên **một bước ngoặt mới** trong chiến tranh, trước khi đế quốc Mỹ can thiệp sâu hơn vào Đông Dương.",
+   "author": "Quyết tâm của Trung ương Đảng Lao động Việt Nam",
+   "say": ["Phía Việt Nam nhìn Điện Biên Phủ như một cơ hội tiêu diệt lớn, và chấp nhận thách thức của người Pháp.", "Trung ương Đảng hạ quyết tâm: tiêu diệt tập đoàn cứ điểm Điện Biên Phủ để tạo nên một bước ngoặt mới trong chiến tranh, trước khi đế quốc Mỹ can thiệp sâu hơn vào Đông Dương."]},
+
+  {"type": "bullets", "heading": "Lực lượng tham gia chiến dịch", "numbered": false,
+   "items": ["4 đại đoàn bộ binh: **304, 308, 312, 316**", "Đại đoàn công pháo **351**", "**24 khẩu lựu pháo 105 mm**", "Tư lệnh kiêm Bí thư Đảng ủy: **Đại tướng Võ Nguyên Giáp**"],
+   "say": ["Lực lượng được huy động gồm", "bốn đại đoàn bộ binh: ba trăm linh tư, ba trăm linh tám, ba trăm mười hai và ba trăm mười sáu,", "Đại đoàn công binh, pháo binh ba trăm năm mươi mốt,", "với hai mươi tư khẩu lựu pháo một trăm linh năm li.", "Tư lệnh kiêm Bí thư Đảng ủy mặt trận là Đại tướng Võ Nguyên Giáp."]},
+
+  {"type": "bullets", "heading": "Những khó khăn trước mắt", "numbered": true,
+   "items": ["Chưa có kinh nghiệm đánh công kiên lớn **trên cấp tiểu đoàn**", "Phải băng qua khoảng **200 m** trống trải, dày đặc dây kẽm gai và mìn", "Pháp áp đảo hỏa lực: **gấp 6 lần** về đạn pháo"],
+   "say": ["Nhưng thử thách là rất lớn.", "Quân đội Nhân dân Việt Nam chưa có kinh nghiệm đánh công kiên lớn trên cấp tiểu đoàn.", "Để tiếp cận đồn Pháp, bộ đội phải chạy khoảng hai trăm mét giữa địa hình trống trải, dày đặc dây kẽm gai và bãi mìn.", "Và quân Pháp áp đảo về hỏa lực: gấp sáu lần về đạn pháo, hơn tuyệt đối về không quân và xe tăng."]},
+
+  {"type": "point", "label": "Theo tính toán", "heading": "Mỗi người lính phải hứng **2 trái pháo, 1 trái bom, 6 viên đạn cối**",
+   "body": "Trong khi không có xe tăng hay pháo tự hành để che chắn khi tiến công.",
+   "say": ["Trung bình, cứ một bộ đội Việt Nam phải hứng chịu hai trái pháo, một trái bom và sáu viên đạn cối.", "Trong khi không có xe tăng hay pháo tự hành nào để che chắn khi tiến công."]},
+
+  {"type": "timeline", "heading": "Kế hoạch ban đầu",
+   "items": [{"time": "14/1/1954", "text": "Tại hang Thẩm Púa, phổ biến lệnh tác chiến **“đánh nhanh thắng nhanh”**, dự định nổ súng ngày 20/1"},
+             {"time": "25/1", "text": "Một đơn vị trọng pháo vào trận địa chậm: **lùi ngày nổ súng** 5 ngày, đến 17 giờ 25/1"},
+             {"time": "26/1", "text": "Tin về ngày nổ súng **bị lộ**: hoãn thêm 24 giờ"}],
+   "say": ["Ngày mười bốn tháng một năm năm mươi tư, tại hang Thẩm Púa, Bộ Chỉ huy chiến dịch phổ biến lệnh tác chiến bí mật theo phương án đánh nhanh thắng nhanh. Ngày nổ súng dự định là hai mươi tháng một.", "Một đơn vị trọng pháo vào trận địa chậm, ngày nổ súng lùi lại năm ngày, đến mười bảy giờ ngày hai mươi lăm.", "Rồi tin về ngày nổ súng bị lộ. Trận đánh hoãn thêm hai mươi tư giờ, sang ngày hai mươi sáu."]},
+
+  {"type": "map", "heading": "Phương án “đánh nhanh thắng nhanh”", "aspect": 1.35,
+   "river": [[0.44, 0.0], [0.47, 0.16], [0.44, 0.32], [0.5, 0.5], [0.47, 0.68], [0.52, 0.84], [0.5, 1.0]],
+   "points": [{"x": 0.48, "y": 0.46, "label": "Sở chỉ huy Đờ Cát", "shape": "square", "color": "accent2", "size": 36, "pos": "bottom"},
+              {"x": 0.64, "y": 0.36, "label": "Cao điểm phía đông", "color": "muted"},
+              {"x": 0.1, "y": 0.62, "label": "Đại đoàn 308", "color": "accent", "slot": 1, "pos": "bottom"},
+              {"x": 0.9, "y": 0.68, "label": "Đại đoàn 312, 316", "color": "accent", "slot": 2, "pos": "bottom"}],
+   "arrows": [{"from": [0.12, 0.5], "to": [0.44, 0.47], "slot": 1, "color": "accent"},
+              {"from": [0.92, 0.2], "to": [0.7, 0.33], "slot": 2, "color": "accent"},
+              {"from": [0.92, 0.55], "to": [0.7, 0.45], "slot": 2, "color": "accent"}],
+   "say": ["Theo phương án này, trận đánh sẽ kết thúc trong ba ngày đêm, bằng một cuộc tiến công ồ ạt, đồng loạt.", "Đại đoàn ba trăm linh tám đánh từ hướng tây, xuyên qua các vị trí trên cánh đồng, thọc thẳng tới sở chỉ huy của Đờ Cát.", "Các đại đoàn ba trăm mười hai và ba trăm mười sáu đột kích hướng đông, nơi có những cao điểm trọng yếu. Phương án đã được phê duyệt, vì đánh sớm khi Pháp chưa củng cố xong thì có nhiều khả năng thắng."]},
+
+  {"type": "point", "label": "Đêm 25/1/1954", "heading": "Sau **một ngày dài suy nghĩ**",
+   "body": "Tướng Giáp nhận thấy ba khó khăn rõ rệt, khiến phương án đánh nhanh không thể bảo đảm chắc thắng.",
+   "say": ["Đêm hai mươi lăm tháng một, sau cả một ngày dài suy nghĩ, tướng Giáp đi đến một kết luận khác.", "Ông nhận thấy ba khó khăn rõ rệt."]},
+
+  {"type": "bullets", "heading": "Ba khó khăn rõ rệt", "numbered": true,
+   "items": ["Chưa quen đánh **công sự liên hoàn**: trận Nà Sản năm 1953 đã không thành công", "Pháo binh và bộ binh **chưa diễn tập** hiệp đồng kỹ lưỡng", "Chỉ quen đánh ban đêm, chưa quen **công đồn ban ngày** trên địa hình bằng phẳng"],
+   "say": ["Thứ nhất, bộ đội chủ lực chưa có nhiều trang bị và kinh nghiệm đánh các công sự liên hoàn. Trận Nà Sản năm năm mươi ba đã không thành công và bị thương vong nhiều.", "Thứ hai, đây là một trận hiệp đồng lớn, nhưng pháo binh và bộ binh chưa qua tập luyện, diễn tập kỹ lưỡng.", "Thứ ba, bộ đội quen tác chiến ban đêm, nơi dễ ẩn náu. Họ chưa có kinh nghiệm công đồn ban ngày trên địa hình bằng phẳng, trước một đối phương có máy bay, pháo binh, xe tăng chi viện."]},
+
+  {"type": "compare", "heading": "Hai phương châm tác chiến",
+   "left": {"title": "Đánh nhanh thắng nhanh", "items": ["Tiến công ồ ạt, đồng loạt, thọc sâu", "Dự kiến 3 ngày đêm", "Mang nhiều tính chủ quan"]},
+   "right": {"title": "Đánh chắc tiến chắc", "items": ["Đánh dài ngày, “bóc vỏ” dần", "Diệt từng cứ điểm từ ngoài vào trong", "Vây lấn, đào hào áp sát"]},
+   "say": ["Tướng Giáp cho rằng phương án đánh nhanh mang nhiều tính chủ quan, không đánh giá đúng thực lực hai bên.", "Đánh nhanh thắng nhanh là dồn toàn lực vào một trận tiến công ồ ạt, thọc sâu, kết thúc trong ba ngày đêm.", "Còn đánh chắc tiến chắc là đánh dài ngày, bóc vỏ dần tập đoàn cứ điểm, tiêu diệt từng cứ điểm từ ngoài vào trong, bằng cách vây lấn và đào hào áp sát."]},
+
+  {"type": "point", "label": "Sáng 26/1/1954", "heading": "Cuộc họp **không có ý kiến thống nhất**",
+   "body": "Không ai tin rằng trận này sẽ chắc thắng. Nhưng quyết định cuối cùng thuộc về Tổng Tư lệnh.",
+   "say": ["Sáng hai mươi sáu tháng một, cuộc họp Đảng ủy và Bộ Chỉ huy không đi đến được ý kiến thống nhất, dù không ai tin trận này sẽ chắc thắng.", "Và tướng Giáp quyết định hoãn cuộc tấn công chiều hôm đó."]},
+
+  {"type": "quote", "text": "Để bảo đảm nguyên tắc cao nhất là “đánh chắc thắng”, cần chuyển phương châm từ “đánh nhanh thắng nhanh” sang **“đánh chắc tiến chắc”**. Nay quyết định hoãn cuộc tiến công... và **kéo pháo ra**.",
+   "author": "Đại tướng Võ Nguyên Giáp, kết luận ngày 26/1/1954",
+   "say": "Ông kết luận: Để bảo đảm nguyên tắc cao nhất là đánh chắc thắng, cần chuyển phương châm tiêu diệt địch từ đánh nhanh thắng nhanh sang đánh chắc tiến chắc. Nay quyết định hoãn cuộc tiến công. Ra lệnh cho bộ đội trên toàn tuyến lui về địa điểm tập kết, và kéo pháo ra."},
+
+  {"type": "point", "label": "Cái giá của quyết định", "heading": "Quyết định khó khăn nhất **trong đời cầm quân**",
+   "body": "Hậu cần tăng lên gấp nhiều lần, phải đánh sang cả mùa mưa, phải kéo pháo ra rồi kéo vào những vị trí mới.",
+   "say": ["Sau này, tướng Võ Nguyên Giáp cho rằng đây là quyết định khó khăn nhất trong đời cầm quân của mình.", "Bởi đổi phương châm nghĩa là nhu cầu hậu cần tăng lên gấp nhiều lần, trận đánh có thể kéo dài sang mùa mưa, và những khẩu pháo vừa kéo vào phải kéo ra, rồi lại kéo vào những vị trí mới."]},
+
+  {"type": "bullets", "heading": "Gần 2 tháng chuẩn bị lại", "numbered": true,
+   "items": ["**Kéo pháo ra**, tiếp tục đánh nghi binh", "Mở đường **rộng hơn, dài hơn** quanh núi rừng", "**Kéo pháo vào** những vị trí mới, công sự kiên cố hơn", "Đào hào **sâu hơn**, áp sát căn cứ Pháp **gần hơn**"],
+   "say": ["Trong gần hai tháng sau đó,", "pháo được kéo ra, bộ đội tiếp tục đánh nghi binh,", "mở đường rộng hơn, dài hơn quanh núi rừng Điện Biên Phủ,", "rồi lại kéo pháo vào, xây công sự kiên cố hơn,", "đào hào sâu hơn và tiếp cận gần hơn căn cứ của quân Pháp."]},
+
+  {"type": "point", "label": "Nguyên tắc mới", "heading": "**Hỏa khí phân tán**, hỏa lực tập trung",
+   "body": "Pháo đặt trong hầm khoét sâu vào lòng núi, chỉ cách mục tiêu 5–7 km, từ nhiều hướng bắn chụm vào một điểm. Pháo binh Pháp thì nằm giữa lòng chảo, phơi mình trên trận địa.",
+   "say": ["Các trận địa pháo cũng được bố trí lại theo nguyên tắc tướng Giáp đề ra: hỏa khí phân tán, hỏa lực tập trung.", "Pháo được đặt trong những hầm khoét sâu vào lòng núi, chỉ cách mục tiêu năm đến bảy ki lô mét, từ nhiều hướng bắn chụm vào một điểm. Ngược lại, pháo binh Pháp nằm ngay giữa lòng chảo, phơi mình trên trận địa."]},
+
+  {"type": "point", "label": "Nghi binh", "heading": "Những khẩu **pháo bằng gỗ**",
+   "body": "Gỗ sơn đen xếp thành pháo giả, ghếch nòng lên. Khi trận địa thật khai hỏa, chiến sĩ nghi binh tung bộc phá nhỏ lên không để đánh lừa máy bay trinh sát Pháp.",
+   "say": ["Pháo binh Việt Nam còn lập cả trận địa giả: những thanh gỗ sơn đen, xếp thành pháo, ghếch nòng lên trời.", "Khi trận địa thật khai hỏa, chiến sĩ nghi binh tung những quả bộc phá nhỏ lên không, để máy bay trinh sát Pháp tưởng đó là pháo thật, và gọi bom đạn trút xuống những khẩu pháo bằng gỗ."]},
+
+  {"type": "quote", "text": "Nếu tướng Giáp tiến công vào khoảng 25 tháng 1 như ý đồ ban đầu thì **chắc chắn ông ta sẽ thất bại**. Nhưng không may cho chúng ta, ông ta đã nhận ra điều đó.",
+   "author": "Tướng Henri Navarre, hồi ký",
+   "say": "Nhiều năm sau, chính tướng Na-va thừa nhận trong hồi ký: Nếu tướng Giáp tiến công vào khoảng hai mươi lăm tháng một như ý đồ ban đầu thì chắc chắn ông ta sẽ thất bại. Nhưng không may cho chúng ta, ông ta đã nhận ra điều đó."},
+
+  {"type": "timeline", "heading": "Vòng vây khép lại",
+   "items": [{"time": "31/1/1954", "text": "Tập đoàn cứ điểm lần đầu hứng **pháo kích trực tiếp**; quân Pháp hoàn toàn bị bao vây"},
+             {"time": "11/3/1954", "text": "Chủ tịch Hồ Chí Minh gửi thư: **“Các chú sắp ra trận...”**"}],
+   "say": ["Ngày ba mươi mốt tháng một năm năm mươi tư, tập đoàn cứ điểm lần đầu hứng chịu pháo kích trực tiếp. Các toán tuần tra Pháp chạm trán bộ đội Việt Nam ở khắp các hướng. Quân Pháp đã hoàn toàn bị bao vây.", "Ngày mười một tháng ba, Chủ tịch Hồ Chí Minh gửi thư tới các chiến sĩ: Các chú sắp ra trận. Nhiệm vụ các chú lần này rất to lớn, khó khăn nhưng rất vinh quang. Chúc các chú thắng to!"]},
+
+  {"type": "outro", "heading": "Từ “nhanh” sang “chắc”",
+   "items": ["Hoãn trận đánh khi **mọi thứ đã sẵn sàng**", "Kéo pháo ra, chuẩn bị lại **gần 2 tháng**", "Chọn **đánh chắc tiến chắc**, bóc vỏ từng cứ điểm"],
+   "cta": "Tập 03 · Sức mạnh của cả một dân tộc",
+   "say": ["Tóm lại,", "tướng Giáp đã hoãn trận đánh đúng lúc mọi thứ tưởng như đã sẵn sàng,", "kéo pháo ra và chuẩn bị lại gần hai tháng,", "để chọn con đường đánh chắc tiến chắc.", "Nhưng đánh dài ngày nghĩa là phải nuôi hàng vạn con người giữa núi rừng, cách hậu phương hàng trăm ki lô mét. Người Pháp tin điều đó là không thể. Đón xem tập ba: Sức mạnh của cả một dân tộc."]}
+ ]
+}

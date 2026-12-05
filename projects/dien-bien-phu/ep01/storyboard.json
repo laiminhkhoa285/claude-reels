@@ -1,0 +1,508 @@
+{
+ "title": "Canh bạc của người Pháp",
+ "source": "Nguồn: Wikipedia tiếng Việt, bài “Chiến dịch Điện Biên Phủ”",
+ "brand": "ĐIỆN BIÊN PHỦ · 56 NGÀY ĐÊM",
+ "format": "16:9",
+ "theme": "sepia",
+ "voice": "nam",
+ "rate": "+2%",
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "Tập 01 · Tháng 11/1953",
+   "title": "Canh bạc của **người Pháp**",
+   "subtitle": "Điện Biên Phủ – 56 ngày đêm làm thay đổi lịch sử",
+   "say": [
+    "Mười giờ ba mươi lăm phút, ngày hai mươi tháng mười một năm một nghìn chín trăm năm mươi ba.",
+    "Những chiếc dù của quân Pháp bung ra trên bầu trời một thung lũng hẻo lánh ở Tây Bắc Việt Nam.",
+    "Đó là nước đi mở đầu cho một canh bạc lớn. Đây là Điện Biên Phủ, năm mươi sáu ngày đêm làm thay đổi lịch sử. Tập một: Canh bạc của người Pháp."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Cuối năm 1953",
+   "heading": "Cuộc chiến bước sang **năm thứ 8**",
+   "body": "Quân Pháp lâm vào thế bị động và ngày càng lún sâu vào thất bại trên hầu khắp các chiến trường.",
+   "say": [
+    "Cuối năm một nghìn chín trăm năm mươi ba, chiến tranh Đông Dương đã kéo dài tám năm.",
+    "Quân Pháp lâm vào thế bị động, ngày càng lún sâu vào thất bại trên hầu khắp các chiến trường."
+   ]
+  },
+  {
+   "type": "number",
+   "value": "73%",
+   "label": "chiến phí của Pháp ở Đông Dương do Mỹ chi trả",
+   "note": "tính đến năm 1954",
+   "say": [
+    "Nền kinh tế Pháp gần như không còn gánh nổi chi phí cho cuộc chiến.",
+    "Tới năm một nghìn chín trăm năm mươi tư, bảy mươi ba phần trăm chiến phí của Pháp ở Đông Dương là do Mỹ chi trả."
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "Địa vị của chúng ta đã chuyển thành địa vị của **một kẻ đánh thuê** đơn thuần cho Mỹ.",
+   "author": "Tướng Henri Navarre, hồi ký",
+   "say": "Sự phụ thuộc lớn đến mức chính tướng Na-va của Pháp phải than phiền trong hồi ký: địa vị của chúng ta đã chuyển thành địa vị của một kẻ đánh thuê đơn thuần cho Mỹ."
+  },
+  {
+   "type": "point",
+   "label": "Henri Navarre",
+   "heading": "Đi tìm một **chiến thắng quyết định**",
+   "body": "Pháp cử Navarre làm Tổng Chỉ huy ở Đông Dương, để có một chiến thắng quân sự làm cơ sở cho đàm phán hòa bình trên thế mạnh.",
+   "say": [
+    "Pháp muốn chấm dứt chiến tranh, nhưng phải bằng một lối thoát danh dự.",
+    "Họ cử Tổng Chỉ huy Hen-ri Na-va sang Đông Dương, với nhiệm vụ giành một chiến thắng quân sự quyết định, để Pháp ngồi vào bàn đàm phán trên thế mạnh."
+   ]
+  },
+  {
+   "type": "timeline",
+   "heading": "Kế hoạch Navarre",
+   "items": [
+    {
+     "time": "Bước 1",
+     "text": "Thu Đông 1953 – Xuân 1954: **phòng ngự** ở miền Bắc, tập trung lực lượng cơ động lớn, tiến công ở miền Nam"
+    },
+    {
+     "time": "Bước 2",
+     "text": "Từ Thu Đông 1954: **dồn toàn lực ra Bắc**, buộc Việt Minh đàm phán theo điều kiện của Pháp"
+    }
+   ],
+   "say": [
+    "Kế hoạch mang tên Na-va gồm hai bước.",
+    "Bước một, trong thu đông năm năm mươi ba và xuân năm năm mươi tư: giữ thế phòng ngự ở miền Bắc, tập trung một lực lượng cơ động lớn, đồng thời tiến công ở miền Nam.",
+    "Bước hai, từ thu đông năm năm mươi tư: dồn toàn lực ra Bắc, giành thắng lợi quân sự lớn, buộc Việt Minh phải đàm phán theo điều kiện của Pháp."
+   ]
+  },
+  {
+   "type": "compare",
+   "heading": "Tương quan lực lượng trước mùa khô 1953–1954",
+   "left": {
+    "title": "Quân Pháp",
+    "items": [
+     "445.000 quân",
+     "267 tiểu đoàn bộ binh",
+     "580 máy bay, 391 tàu"
+    ]
+   },
+   "right": {
+    "title": "Quân đội Nhân dân Việt Nam",
+    "items": [
+     "252.000 quân",
+     "127 tiểu đoàn bộ binh",
+     "Vẫn đơn thuần là bộ binh"
+    ]
+   },
+   "say": [
+    "Trên giấy tờ, Pháp vượt trội.",
+    "Họ có bốn trăm bốn mươi lăm nghìn quân, hai trăm sáu mươi bảy tiểu đoàn bộ binh, năm trăm tám mươi máy bay và ba trăm chín mươi mốt tàu.",
+    "Trong khi Quân đội Nhân dân Việt Nam có hai trăm năm mươi hai nghìn quân, một trăm hai mươi bảy tiểu đoàn, và lực lượng vẫn đơn thuần là bộ binh."
+   ]
+  },
+  {
+   "type": "number",
+   "value": "185/267",
+   "count": false,
+   "label": "tiểu đoàn Pháp phải làm nhiệm vụ chiếm đóng",
+   "note": "chỉ còn 82 tiểu đoàn cơ động",
+   "say": [
+    "Nhưng chiến tranh nhân dân và lối đánh du kích đã buộc Pháp phải dàn mỏng lực lượng.",
+    "Trong hai trăm sáu mươi bảy tiểu đoàn, có tới một trăm tám mươi lăm tiểu đoàn phải làm nhiệm vụ chiếm đóng. Chỉ còn tám mươi hai tiểu đoàn để cơ động."
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "Địch tập trung quân cơ động để tạo nên sức mạnh... **Không sợ!** Ta buộc chúng phải phân tán binh lực thì sức mạnh đó không còn.",
+   "author": "Chủ tịch Hồ Chí Minh, cuối tháng 8/1953",
+   "say": "Tại cuộc họp bàn kế hoạch tác chiến, Chủ tịch Hồ Chí Minh tổng kết: Địch tập trung quân cơ động để tạo nên sức mạnh. Không sợ! Ta buộc chúng phải phân tán binh lực thì sức mạnh đó không còn."
+  },
+  {
+   "type": "point",
+   "label": "Nỗi ám ảnh",
+   "heading": "Hội chứng **Thượng Lào**",
+   "body": "Nếu Việt Minh kiểm soát cả miền cực Bắc Đông Dương, nước Pháp sẽ tỏ ra bất lực trong việc bảo vệ các quốc gia liên kết.",
+   "say": [
+    "Với Na-va, có một nỗi ám ảnh: Thượng Lào, nơi có kinh đô Luông Pha-bang.",
+    "Nếu cả miền cực Bắc Đông Dương rơi vào tay Việt Minh, nước Pháp sẽ tỏ ra bất lực trong việc bảo vệ các quốc gia liên kết. Một thất bại chính trị mà Pháp không thể chấp nhận."
+   ]
+  },
+  {
+   "type": "map",
+   "heading": "Vị trí Điện Biên Phủ",
+   "aspect": 1.5,
+   "rim": 0.05,
+   "labels": [
+    {
+     "text": "VIỆT NAM",
+     "x": 0.72,
+     "y": 0.3
+    },
+    {
+     "text": "LÀO",
+     "x": 0.2,
+     "y": 0.62
+    }
+   ],
+   "areas": [
+    {
+     "points": [
+      [
+       0,
+       0.42
+      ],
+      [
+       0.18,
+       0.35
+      ],
+      [
+       0.34,
+       0.5
+      ],
+      [
+       0.36,
+       0.7
+      ],
+      [
+       0.5,
+       0.95
+      ],
+      [
+       0.5,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "color": "muted",
+     "alpha": 35
+    }
+   ],
+   "points": [
+    {
+     "x": 0.34,
+     "y": 0.42,
+     "label": "Điện Biên Phủ",
+     "color": "accent2",
+     "size": 40,
+     "label_size": 36,
+     "slot": 1
+    },
+    {
+     "x": 0.86,
+     "y": 0.55,
+     "label": "Hà Nội",
+     "shape": "square",
+     "color": "accent",
+     "slot": 2,
+     "pos": "left"
+    },
+    {
+     "x": 0.36,
+     "y": 0.12,
+     "label": "Lai Châu",
+     "color": "accent",
+     "slot": 3
+    },
+    {
+     "x": 0.16,
+     "y": 0.84,
+     "label": "Luangprabang",
+     "color": "accent",
+     "slot": 4
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.82,
+      0.53
+     ],
+     "to": [
+      0.4,
+      0.43
+     ],
+     "color": "muted",
+     "width": 5,
+     "slot": 2
+    }
+   ],
+   "say": [
+    "Để chặn đường vào Thượng Lào, người Pháp để mắt tới một thung lũng ở Tây Bắc.",
+    "Điện Biên Phủ cách Hà Nội ba trăm ki lô mét về phía tây,",
+    "cách Lai Châu tám mươi ki lô mét về phía nam,",
+    "và là một điểm chiến lược để bảo vệ tây bắc Lào cùng kinh đô Luông Pha-bang."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Tướng René Cogny",
+   "heading": "**Chiếc chìa khoá** của Thượng Lào",
+   "body": "Một thung lũng dài 15 km, rộng 5 km, sông Nậm Rốm chảy qua, có sẵn một sân bay dã chiến bỏ hoang từ năm 1945.",
+   "say": [
+    "Đó là một thung lũng phì nhiêu, dài mười lăm ki lô mét, rộng năm ki lô mét, có sông Nậm Rốm chảy qua và một sân bay dã chiến bị bỏ hoang từ năm bốn mươi lăm.",
+    "Tướng Cô-nhi, Tư lệnh Bắc Bộ, gọi nơi này là một căn cứ bộ binh, không quân lý tưởng, là chiếc chìa khoá của Thượng Lào."
+   ]
+  },
+  {
+   "type": "timeline",
+   "heading": "Chiến dịch Castor",
+   "items": [
+    {
+     "time": "20/11/1953",
+     "text": "10 giờ 35: quân Pháp bắt đầu **nhảy dù** xuống Điện Biên Phủ"
+    },
+    {
+     "time": "20–22/11",
+     "text": "Thả xuống cánh đồng Mường Thanh **6 tiểu đoàn dù**, khoảng 4.500 quân"
+    },
+    {
+     "time": "24/11",
+     "text": "Đường băng được sửa xong, **máy bay hạ cánh** được"
+    }
+   ],
+   "say": [
+    "Cuộc hành quân mang tên Cát-xtô.",
+    "Mười giờ ba mươi lăm phút sáng ngày hai mươi tháng mười một, lính dù Pháp bắt đầu nhảy xuống thung lũng.",
+    "Chỉ trong ba ngày, Pháp ném xuống cánh đồng Mường Thanh sáu tiểu đoàn dù, khoảng bốn nghìn rưỡi quân.",
+    "Ngày hai mươi tư tháng mười một, đường băng được sửa xong. Máy bay lại có thể hạ cánh."
+   ]
+  },
+  {
+   "type": "number",
+   "value": "185",
+   "label": "người tới được Điện Biên Phủ",
+   "note": "trong số 2.100 quân Pháp rút khỏi Lai Châu",
+   "say": [
+    "Tháng mười hai, trước sức ép của Đại đoàn ba trăm mười sáu, Pháp buộc phải rút quân khỏi Lai Châu về Điện Biên Phủ.",
+    "Trên đường rút, họ gần như bị xóa sổ. Trong số hai nghìn một trăm người rời Lai Châu, chỉ một trăm tám mươi lăm người tới được Điện Biên Phủ."
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "Có cần bảo vệ Lào hay không? Tôi thì chỉ còn một cách **chấp nhận phương án chiến đấu ở Điện Biên Phủ**.",
+   "author": "Tướng Henri Navarre",
+   "say": [
+    "Ngày ba tháng mười hai năm năm mươi ba, Na-va quyết định chấp nhận chiến đấu ở Điện Biên Phủ.",
+    "Ông viết: Có cần bảo vệ Lào hay không? Tôi thì chỉ còn một cách chấp nhận phương án chiến đấu ở Điện Biên Phủ."
+   ]
+  },
+  {
+   "type": "map",
+   "heading": "Tập đoàn cứ điểm Điện Biên Phủ",
+   "aspect": 1.35,
+   "river": [
+    [
+     0.44,
+     0.0
+    ],
+    [
+     0.47,
+     0.16
+    ],
+    [
+     0.44,
+     0.32
+    ],
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.47,
+     0.68
+    ],
+    [
+     0.52,
+     0.84
+    ],
+    [
+     0.5,
+     1.0
+    ]
+   ],
+   "labels": [
+    {
+     "text": "sông Nậm Rốm",
+     "x": 0.6,
+     "y": 0.72
+    },
+    {
+     "text": "sân bay",
+     "x": 0.395,
+     "y": 0.15
+    }
+   ],
+   "areas": [
+    {
+     "points": [
+      [
+       0.37,
+       0.2
+      ],
+      [
+       0.42,
+       0.2
+      ],
+      [
+       0.42,
+       0.36
+      ],
+      [
+       0.37,
+       0.36
+      ]
+     ],
+     "color": "muted",
+     "alpha": 70
+    }
+   ],
+   "points": [
+    {
+     "x": 0.52,
+     "y": 0.07,
+     "label": "Độc Lập (Gabrielle)",
+     "slot": 1
+    },
+    {
+     "x": 0.72,
+     "y": 0.2,
+     "label": "Him Lam (Béatrice)",
+     "slot": 1
+    },
+    {
+     "x": 0.25,
+     "y": 0.15,
+     "label": "Bản Kéo (Anne-Marie)",
+     "slot": 1,
+     "pos": "left"
+    },
+    {
+     "x": 0.48,
+     "y": 0.46,
+     "label": "Sở chỉ huy Mường Thanh",
+     "slot": 2,
+     "shape": "square",
+     "color": "accent2",
+     "size": 36,
+     "pos": "left"
+    },
+    {
+     "x": 0.64,
+     "y": 0.36,
+     "label": "Dominique",
+     "slot": 2
+    },
+    {
+     "x": 0.64,
+     "y": 0.52,
+     "label": "Eliane (đồi A1)",
+     "slot": 2
+    },
+    {
+     "x": 0.3,
+     "y": 0.32,
+     "label": "Huguette",
+     "slot": 2,
+     "pos": "left"
+    },
+    {
+     "x": 0.42,
+     "y": 0.62,
+     "label": "Claudine",
+     "slot": 2,
+     "pos": "left"
+    },
+    {
+     "x": 0.52,
+     "y": 0.9,
+     "label": "Hồng Cúm (Isabelle)",
+     "slot": 3
+    }
+   ],
+   "say": [
+    "Từ tháng mười hai, Đại tá Đờ Cát biến thung lũng thành một pháo đài, chia làm ba phân khu.",
+    "Phân khu Bắc với các cứ điểm đồi Độc Lập, Bản Kéo, cùng Him Lam ở phía đông bắc, chặn những con đường dẫn vào lòng chảo.",
+    "Phân khu Trung tâm, mạnh nhất, tập trung hai phần ba lực lượng, quanh sở chỉ huy và sân bay Mường Thanh, với các cụm cứ điểm trên dãy đồi phía đông.",
+    "Và phân khu Nam, cụm cứ điểm cùng sân bay dự bị Hồng Cúm."
+   ]
+  },
+  {
+   "type": "bullets",
+   "heading": "“Con nhím” Điện Biên Phủ",
+   "items": [
+    "**49 cứ điểm**, chia thành 3 phân khu",
+    "**2 sân bay**: Mường Thanh và Hồng Cúm",
+    "Khoảng **16.200 quân**, 10 xe tăng M24",
+    "Hàng ngàn km **dây kẽm gai**, hàng vạn quả mìn"
+   ],
+   "say": [
+    "Người Pháp gọi nó là con nhím.",
+    "Mười trung tâm đề kháng, chia thành bốn mươi chín cứ điểm, yểm trợ lẫn nhau.",
+    "Hai sân bay, Mường Thanh và Hồng Cúm, để lập cầu hàng không.",
+    "Khoảng mười sáu nghìn hai trăm quân, cùng mười xe tăng M hai mươi bốn được tháo rời, chở bằng máy bay rồi lắp ráp lại.",
+    "Xung quanh là hàng ngàn ki lô mét dây kẽm gai và hàng vạn quả mìn."
+   ]
+  },
+  {
+   "type": "number",
+   "value": "200–300",
+   "count": false,
+   "label": "tấn hàng tiếp tế mỗi ngày bằng máy bay",
+   "note": "gần 100 lượt máy bay vận tải mỗi ngày, nối với Hà Nội, Hải Phòng",
+   "say": [
+    "Sự sống của con nhím phụ thuộc vào bầu trời.",
+    "Trung bình mỗi ngày, gần một trăm lượt máy bay vận tải chở lên Điện Biên Phủ khoảng hai đến ba trăm tấn hàng."
+   ]
+  },
+  {
+   "type": "bullets",
+   "heading": "Người Pháp tin vào điều gì?",
+   "numbered": true,
+   "items": [
+    "Việt Minh **không thể** đưa pháo lớn vào lòng chảo",
+    "Hậu phương của họ ở xa **300–400 km**",
+    "Họ chỉ trụ được **một tuần** rồi cạn tiếp tế"
+   ],
+   "say": [
+    "Bộ chỉ huy Pháp tự tin vì ba lý do.",
+    "Họ cho rằng Việt Minh không thể đưa pháo cỡ lớn vượt núi rừng vào Điện Biên Phủ.",
+    "Hậu cứ của Việt Minh ở xa ba trăm đến bốn trăm ki lô mét, qua rừng rậm, núi cao.",
+    "Na-va lý luận: giỏi lắm chỉ một tuần lễ, Việt Minh sẽ phải rút lui vì cạn tiếp tế."
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "Thưa tướng quân, không có khẩu đại bác nào của Việt Minh bắn được **3 phát** mà không bị pháo binh của chúng ta tiêu diệt!",
+   "author": "Trung tá Charles Piroth, chỉ huy pháo binh Pháp",
+   "say": "Chỉ huy pháo binh Pháp, Trung tá Pi-rốt, còn tuyên bố: Thưa tướng quân, không có khẩu đại bác nào của Việt Minh bắn được ba phát mà không bị pháo binh của chúng ta tiêu diệt."
+  },
+  {
+   "type": "point",
+   "label": "Một cái bẫy",
+   "heading": "Nơi Pháp muốn **nghiền nát** chủ lực Việt Minh",
+   "body": "Tướng lĩnh Pháp và Mỹ tin rằng Điện Biên Phủ là một “pháo đài bất khả chiến bại”.",
+   "say": [
+    "Điện Biên Phủ được dựng lên như một cái bẫy, thách thức chủ lực Việt Minh tấn công, để rồi bị hỏa lực vượt trội của Pháp nghiền nát.",
+    "Các tướng lĩnh Pháp và Mỹ đều tin rằng đây là một pháo đài bất khả chiến bại."
+   ]
+  },
+  {
+   "type": "outro",
+   "heading": "Canh bạc đã được đặt",
+   "items": [
+    "Pháp chọn Điện Biên Phủ để giữ **Thượng Lào**",
+    "Biến lòng chảo thành **“con nhím”** 49 cứ điểm",
+    "Tin rằng đối phương **không thể tiếp tế**, không thể đưa pháo vào"
+   ],
+   "cta": "Tập 02 · Quyết định khó khăn nhất",
+   "say": [
+    "Canh bạc đã được đặt.",
+    "Pháp chọn Điện Biên Phủ để giữ Thượng Lào,",
+    "biến lòng chảo thành một con nhím với bốn mươi chín cứ điểm,",
+    "và tin chắc đối phương không thể tiếp tế, không thể đưa pháo vào.",
+    "Nhưng ở phía bên kia những dãy núi, một đối thủ đang âm thầm chuẩn bị. Và vị Tổng Tư lệnh của họ sắp phải đưa ra quyết định khó khăn nhất trong đời cầm quân. Đón xem tập hai."
+   ]
+  }
+ ]
+}

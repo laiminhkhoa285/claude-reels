@@ -30,6 +30,7 @@ projects/<ten-bai>/
 
 ### Bước 1. Lấy nội dung
 - Link: `python3 $X fetch <url> -o projects/<ten>/source.md`. Nếu bị chặn (403, trang cần JavaScript, đăng nhập, lấy được rất ít chữ), dùng công cụ đọc web của bạn, hoặc nhờ người dùng dán nội dung.
+- Wikipedia: lệnh `fetch` tự gọi API của Wikipedia (UA mô tả rõ), bỏ chú thích, bảng điều hướng và phần "Tham khảo". Gặp 429 thì chờ vài phút rồi thử lại, đừng gọi dồn dập.
 - File PDF / DOCX / HTML / TXT: `python3 $X fetch <file> -o projects/<ten>/source.md`.
 - Người dùng dán văn bản: ghi thẳng vào `source.md`.
 Đọc **toàn bộ** `source.md` trước khi tóm tắt. Bỏ phần rác (quảng cáo, "đọc thêm", bình luận) nếu còn sót.
@@ -66,7 +67,7 @@ Mạch gợi ý: **hook** (câu hỏi/con số gây tò mò) → bối cảnh �
  "scenes": [ { "type": "...", ..., "say": "lời đọc" } ]
 }
 ```
-- `format`: `9:16` | `16:9` | `1:1`. `theme`: `dark` | `light` | `ocean` | `forest`. `accent`, `accent2`: tự chọn màu `#RRGGBB`.
+- `format`: `9:16` | `16:9` | `1:1`. `theme`: `dark` | `light` | `ocean` | `forest` | `sepia` (tông tư liệu, hợp đề tài lịch sử). `accent`, `accent2`: tự chọn màu `#RRGGBB`.
 - `voice`: `nu` (HoaiMy) | `nam` (NamMinh). `rate`: `+0%` chậm rãi, `+5%` mặc định, `+12%` nhanh.
 - `brand`: chữ nhỏ góc trên (tên kênh). `"counter": false` để ẩn số cảnh "02/08".
 
@@ -82,6 +83,7 @@ Mạch gợi ý: **hook** (câu hỏi/con số gây tò mò) → bối cảnh �
 | `compare` | `heading`, `left{title,items[]}`, `right{title,items[]}` | so sánh trước/sau, ưu/nhược |
 | `timeline` | `heading`, `items[{time,text}]` | diễn biến theo thời gian |
 | `image` | `image` (đường dẫn tương đối), `caption`, `credit`, `pan` (-1..1), `zoom`, `zoom_out` | ảnh minh hoạ, có hiệu ứng zoom chậm |
+| `map` | `heading`, `aspect` (rộng/cao), `rim`, `river` ([[x,y],...]), `points[]` ({x,y,label,color,shape: circle/square/diamond, size, pos: right/left/top/bottom, slot}), `arrows[]` ({from:[x,y], to:[x,y], color, width, slot}), `note` | sơ đồ vị trí/hướng tiến công; toạ độ 0..1, phần tử hiện theo `slot` (khớp đoạn `say`). Mặc định ghi "Sơ đồ minh hoạ, không theo tỉ lệ" |
 | `outro` | `heading` (mặc định "Tóm lại"), `items[]`, `cta` | tổng kết + kêu gọi |
 
 Mọi cảnh có thêm: `hold` (giữ thêm giây), `scale` (phóng/thu chữ, vd 0.9), `align: "center"`.
@@ -133,6 +135,8 @@ Nhạc không bản quyền có thể tạo bằng skill edit-reels: `python3 .c
 
 ## Lưu ý
 - Ảnh từ bài báo thường có bản quyền: chỉ dùng ảnh người dùng xác nhận có quyền dùng, hoặc bỏ cảnh `image`.
+- Series nhiều tập: mỗi tập một thư mục `epNN/storyboard.json`, dùng chung `brand`, `theme`, `voice`, `rate`; kicker dạng "Tập 02 · Tháng 1/1954", `cta` ở outro giới thiệu tập sau.
+- Đề tài lịch sử: khi nguồn ghi nhiều con số khác nhau, nêu khoảng ("1.747 – 2.293") hoặc ghi rõ nguồn của con số; tên nước ngoài trong `say` viết theo cách đọc (Na-va, Đờ Cát) còn chữ trên màn hình giữ tên gốc.
 - Video là bản diễn giải; nên giữ dòng nguồn để người xem tìm đọc bài gốc.
 - Lỗi thường gặp:
   - `edge-tts lỗi` / 403: mạng chặn `speech.platform.bing.com`.

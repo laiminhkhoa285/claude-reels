@@ -1,0 +1,515 @@
+{
+ "title": "56 ngày đêm lịch sử",
+ "source": "Nguồn: Wikipedia tiếng Việt, bài “Chiến dịch Điện Biên Phủ”",
+ "brand": "ĐIỆN BIÊN PHỦ · 56 NGÀY ĐÊM",
+ "format": "16:9",
+ "theme": "sepia",
+ "voice": "nam",
+ "rate": "+2%",
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "Tập 04 · 13/3 – 7/5/1954",
+   "title": "56 ngày đêm **lịch sử**",
+   "subtitle": "Điện Biên Phủ – 56 ngày đêm làm thay đổi lịch sử",
+   "say": [
+    "Ngày mười ba tháng ba năm một nghìn chín trăm năm mươi tư.",
+    "Bốn mươi khẩu lựu pháo, súng cối và sơn pháo đồng loạt khai hỏa vào đồi Him Lam.",
+    "Năm mươi sáu ngày đêm khốc liệt bắt đầu. Tập bốn: Năm mươi sáu ngày đêm lịch sử."
+   ]
+  },
+  {
+   "type": "timeline",
+   "heading": "Ba đợt tiến công",
+   "items": [
+    {
+     "time": "Đợt 1",
+     "text": "13/3 – 17/3: tiêu diệt **phân khu Bắc**"
+    },
+    {
+     "time": "Đợt 2",
+     "text": "30/3 – 26/4: đánh **dãy cao điểm phía đông**, vây lấn, bóp nghẹt"
+    },
+    {
+     "time": "Đợt 3",
+     "text": "1/5 – 7/5: đánh dứt điểm, **tổng công kích**"
+    }
+   ],
+   "say": [
+    "Vì khó khăn về hậu cần, chiến dịch không diễn ra liên tục mà chia thành ba đợt tiến công. Sau mỗi đợt lại bổ sung quân số và hậu cần.",
+    "Đợt một, từ mười ba đến mười bảy tháng ba: tiêu diệt phân khu Bắc.",
+    "Đợt hai, từ ba mươi tháng ba đến hai mươi sáu tháng tư: đánh chiếm dãy cao điểm phía đông, vây lấn, bóp nghẹt tập đoàn cứ điểm.",
+    "Đợt ba, từ một đến bảy tháng năm: đánh dứt điểm và tổng công kích."
+   ]
+  },
+  {
+   "type": "map",
+   "heading": "Đợt 1: phân khu Bắc",
+   "aspect": 1.35,
+   "river": [
+    [
+     0.44,
+     0.0
+    ],
+    [
+     0.47,
+     0.16
+    ],
+    [
+     0.44,
+     0.32
+    ],
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.47,
+     0.68
+    ],
+    [
+     0.52,
+     0.84
+    ],
+    [
+     0.5,
+     1.0
+    ]
+   ],
+   "points": [
+    {
+     "x": 0.48,
+     "y": 0.46,
+     "label": "Mường Thanh",
+     "shape": "square",
+     "color": "muted",
+     "size": 32,
+     "pos": "bottom"
+    },
+    {
+     "x": 0.72,
+     "y": 0.2,
+     "label": "Him Lam · 13/3",
+     "color": "accent2",
+     "slot": 1
+    },
+    {
+     "x": 0.52,
+     "y": 0.07,
+     "label": "Độc Lập · 15/3",
+     "color": "accent2",
+     "slot": 2
+    },
+    {
+     "x": 0.25,
+     "y": 0.15,
+     "label": "Bản Kéo · 17/3",
+     "color": "accent2",
+     "pos": "left",
+     "slot": 3
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.95,
+      0.08
+     ],
+     "to": [
+      0.76,
+      0.18
+     ],
+     "slot": 1
+    },
+    {
+     "from": [
+      0.82,
+      0.02
+     ],
+     "to": [
+      0.57,
+      0.07
+     ],
+     "slot": 2
+    },
+    {
+     "from": [
+      0.04,
+      0.05
+     ],
+     "to": [
+      0.21,
+      0.13
+     ],
+     "slot": 3
+    }
+   ],
+   "say": [
+    "Để bảo đảm nguyên tắc trận đầu phải thắng, lực lượng tiến công được bố trí mạnh gấp ba lần quân Pháp, nếu kể cả dự phòng là gấp năm lần.",
+    "Ngày mười ba tháng ba, Đại đoàn ba trăm mười hai tiến công Him Lam.",
+    "Ngày mười lăm, đến lượt đồi Độc Lập.",
+    "Ngày mười bảy, cứ điểm Bản Kéo."
+   ]
+  },
+  {
+   "type": "bullets",
+   "heading": "Trận Him Lam, đêm 13/3",
+   "numbered": false,
+   "items": [
+    "18 giờ 30: sở chỉ huy trúng đạn, **Thiếu tá Pégot tử trận**",
+    "**Trung tá Gaucher**, chỉ huy phân khu Trung tâm, cũng tử trận",
+    "**18 máy bay** trên sân bay bị phá hủy",
+    "Khoảng 23 giờ 30: **cứ điểm thất thủ**"
+   ],
+   "say": [
+    "Đêm mười ba tháng ba, pháo binh mở màn dữ dội.",
+    "Mười tám giờ ba mươi, một quả đạn pháo trúng sở chỉ huy, giết chết tiểu đoàn trưởng, Thiếu tá Pê-gô, cùng hầu hết ban tham mưu.",
+    "Ít phút sau, Trung tá Gô-sê, chỉ huy toàn bộ phân khu Trung tâm, cũng tử trận.",
+    "Mười tám máy bay Pháp đang đậu trên sân bay bị đạn pháo phá hủy.",
+    "Khoảng hai mươi ba giờ ba mươi, các tiểu đoàn của Đại đoàn ba trăm mười hai đột phá vào vị trí cuối cùng. Him Lam thất thủ. Khoảng ba trăm năm mươi lính lê dương bị tiêu diệt, bị thương hoặc bị bắt."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Sáng 15/3",
+   "heading": "Cờ **Quyết chiến Quyết thắng** trên đồi Độc Lập",
+   "body": "Tiểu đoàn lính Algérie giữ đồi bị xóa sổ. Cuộc phản kích của 2 tiểu đoàn dù cùng 5 xe tăng bị pháo binh đẩy lùi.",
+   "say": [
+    "Ba giờ ba mươi phút sáng ngày mười lăm, cuộc tiến công đồi Độc Lập bắt đầu.",
+    "Đến sáu giờ ba mươi, lá cờ Quyết chiến Quyết thắng lỗ chỗ vết đạn đã tung bay trên đỉnh đồi. Quân Pháp phản kích bằng hai tiểu đoàn dù, khoảng một nghìn lính cùng năm xe tăng, nhưng bị pháo binh Việt Nam đẩy lùi."
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "Tôi đã mất hết danh dự. Tôi đã bảo đảm với Castries và Tổng Chỉ huy sẽ không để pháo binh địch giành vai trò quyết định, và bây giờ, **chúng ta sẽ thua trận**.",
+   "author": "Trung tá Charles Piroth, theo lời kể của Trung tá André Trancart",
+   "say": [
+    "Cũng sáng hôm đó, người từng tuyên bố không khẩu pháo nào của Việt Minh bắn được ba phát, Trung tá Pi-rốt, khóc và nói với bạn mình: Tôi đã mất hết danh dự. Bây giờ, chúng ta sẽ thua trận.",
+    "Ông tự sát trong hầm bằng một quả lựu đạn, và được chôn cất bí mật để tránh làm suy sụp tinh thần binh lính."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Ngày 17/3",
+   "heading": "Bản Kéo: thắng **không tốn một viên đạn**",
+   "body": "Binh lính người Thái đòi giải tán đồn, rồi bỏ chạy vào rừng. Trung đoàn 36 chiếm gọn Bản Kéo và các ngọn đồi phía bắc sân bay.",
+   "say": [
+    "Ngày mười bảy, binh lính người Thái ở Bản Kéo đòi phát hết lương thực và giải tán đồn để về quê. Họ không còn nghe lệnh chỉ huy, ào ào chạy vào rừng.",
+    "Trung đoàn ba mươi sáu chiếm gọn Bản Kéo mà không tốn một viên đạn."
+   ]
+  },
+  {
+   "type": "number",
+   "value": "2.000",
+   "label": "lính Pháp bị loại khỏi vòng chiến đấu sau đợt 1",
+   "note": "2 tiểu đoàn tinh nhuệ bị tiêu diệt hoàn toàn, 12 máy bay bị bắn rơi",
+   "say": [
+    "Chỉ sau năm ngày, cánh cửa phía bắc của tập đoàn cứ điểm đã mở toang.",
+    "Hai nghìn lính Pháp bị loại khỏi vòng chiến đấu, hai tiểu đoàn tinh nhuệ bị tiêu diệt hoàn toàn, mười hai máy bay bị bắn rơi."
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "Pháp không thể thắng được **với phương tiện hiện có** trong tay.",
+   "author": "Tướng Paul Ély, Tổng Tham mưu trưởng Pháp, sang Mỹ cầu viện ngày 20/3/1954",
+   "say": [
+    "Ngày hai mươi tháng ba, Tổng Tham mưu trưởng Pháp, tướng Ê-ly, được phái sang Mỹ cầu viện, và phát biểu công khai: Pháp không thể thắng được với phương tiện hiện có trong tay.",
+    "Ba ngày sau, pháo binh Việt Nam khống chế cả hai sân bay Mường Thanh và Hồng Cúm. Từ đó, quân Pháp chỉ còn được tiếp tế bằng thả dù."
+   ]
+  },
+  {
+   "type": "map",
+   "heading": "Đợt 2: dãy cao điểm phía đông",
+   "aspect": 1.35,
+   "river": [
+    [
+     0.44,
+     0.0
+    ],
+    [
+     0.47,
+     0.16
+    ],
+    [
+     0.44,
+     0.32
+    ],
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.47,
+     0.68
+    ],
+    [
+     0.52,
+     0.84
+    ],
+    [
+     0.5,
+     1.0
+    ]
+   ],
+   "points": [
+    {
+     "x": 0.42,
+     "y": 0.5,
+     "label": "Sở chỉ huy",
+     "shape": "square",
+     "color": "muted",
+     "size": 32,
+     "pos": "left"
+    },
+    {
+     "x": 0.72,
+     "y": 0.2,
+     "label": "E",
+     "color": "accent2",
+     "slot": 1
+    },
+    {
+     "x": 0.65,
+     "y": 0.32,
+     "label": "D1",
+     "color": "accent2",
+     "slot": 1
+    },
+    {
+     "x": 0.75,
+     "y": 0.47,
+     "label": "C1",
+     "color": "accent2",
+     "slot": 1
+    },
+    {
+     "x": 0.62,
+     "y": 0.6,
+     "label": "A1 (Eliane 2)",
+     "color": "accent",
+     "size": 40,
+     "pos": "bottom",
+     "slot": 2
+    },
+    {
+     "x": 0.8,
+     "y": 0.64,
+     "label": "C2",
+     "color": "accent",
+     "slot": 2
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.97,
+      0.1
+     ],
+     "to": [
+      0.76,
+      0.19
+     ],
+     "slot": 1
+    },
+    {
+     "from": [
+      0.97,
+      0.3
+     ],
+     "to": [
+      0.7,
+      0.32
+     ],
+     "slot": 1
+    },
+    {
+     "from": [
+      0.97,
+      0.47
+     ],
+     "to": [
+      0.8,
+      0.47
+     ],
+     "slot": 1
+    },
+    {
+     "from": [
+      0.97,
+      0.78
+     ],
+     "to": [
+      0.67,
+      0.63
+     ],
+     "slot": 2
+    }
+   ],
+   "say": [
+    "Mười tám giờ ngày ba mươi tháng ba, đợt hai bắt đầu, nhắm vào dãy đồi phía đông khống chế cánh đồng Mường Thanh.",
+    "Trong đêm, bộ đội chiếm được các cao điểm E, D một và C một.",
+    "Nhưng ở đồi A một, cao điểm then chốt khống chế cả khu vực sở chỉ huy của Đờ Cát, trận đánh giằng co. Quá nửa đêm, mỗi bên giữ được một nửa quả đồi."
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "Thưa Trung tá, chừng nào còn **một người sống sót**, tôi sẽ không bỏ Eliane.",
+   "author": "Thiếu tá Marcel Bigeard, đêm 31/3/1954",
+   "say": [
+    "Những cuộc phản kích của Pháp ngày ba mươi mốt tháng ba đều thất bại.",
+    "Đêm đó, khi được hỏi có giữ được A một không, Thiếu tá Bi-gia trả lời: Thưa Trung tá, chừng nào còn một người sống sót, tôi sẽ không bỏ Eliane. A một trở thành thành lũy cuối cùng của tập đoàn cứ điểm."
+   ]
+  },
+  {
+   "type": "number",
+   "value": "100 km",
+   "label": "chiến hào vây lấn tập đoàn cứ điểm",
+   "note": "sâu 1,7 m; đào vào ban đêm, bộ đội làm việc 14–18 tiếng mỗi ngày",
+   "say": [
+    "Rồi một cuộc chiến khác bắt đầu: cuộc chiến của những chiến hào.",
+    "Hơn một trăm ki lô mét hào được đào, sâu một mét bảy, chủ yếu vào ban đêm. Bộ đội và công binh lao động mười bốn đến mười tám tiếng mỗi ngày, trong mưa dầm, bùn lầy, dưới mưa bom bão đạn."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Sáng tạo nơi chiến hào",
+   "heading": "Những **“con cúi”**",
+   "body": "Rọ tre dài khoảng 2 m, đường kính khoảng 1 m, nhồi gỗ hoặc thân chuối rừng, lăn phía trước để chắn đạn cho người đào hào.",
+   "say": [
+    "Để đào hào dưới làn đạn, bộ đội sáng tạo ra những con cúi.",
+    "Đó là những chiếc rọ tre dài khoảng hai mét, nhồi đặc gỗ hoặc thân chuối rừng, được lăn lên phía trước để chắn đạn súng máy và đạn bắn tỉa cho người nằm đào hào phía sau."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Vòng vây siết chặt",
+   "heading": "Hào đào **cắt ngang sân bay**, tới tận chân lô cốt",
+   "body": "Hàng rào dây kẽm gai và bãi mìn của Pháp giờ lại chắn đường chính lính Pháp mỗi khi họ muốn phá hào. Phong trào “săn Tây” bắn tỉa khiến việc lấy nước, nhặt dù trở thành mạo hiểm.",
+   "say": [
+    "Chiến hào nhích dần từng giờ, cắt ngang cả sân bay, tới tận chân lô cốt. Hàng rào dây kẽm gai và bãi mìn dày đặc của Pháp giờ lại trở thành vật cản chính lính Pháp.",
+    "Phong trào săn Tây bắn tỉa được đẩy mạnh. Chỉ trong mười ngày, các xạ thủ của Đại đoàn ba trăm mười hai diệt một trăm mười lính Pháp, ngang với một trận công kiên."
+   ]
+  },
+  {
+   "type": "number",
+   "value": "7/35",
+   "count": false,
+   "label": "lính tải nước còn sống khi tới đích",
+   "note": "ngày 16/4, theo Jean Pouget: mất 28 người để mỗi lính trong cứ điểm có 1/4 lít nước",
+   "say": [
+    "Bên trong vòng vây, cuộc sống của lính Pháp trở nên cùng cực.",
+    "Ngày mười sáu tháng tư, ba mươi lăm lính được cử đi tải nước tới một cứ điểm. Khi tới nơi, chỉ còn bảy người sống sót, cõng theo năm can nước."
+   ]
+  },
+  {
+   "type": "number",
+   "value": "5.500",
+   "label": "viên đạn pháo 105 mm thu được từ dù tiếp tế của Pháp",
+   "note": "khoảng 1/3 kho đạn pháo của Quân đội Nhân dân Việt Nam",
+   "say": [
+    "Vòng vây càng thu hẹp, máy bay Pháp càng khó thả dù chính xác. Có ngày, quá nửa số hàng rơi ra ngoài vị trí, nhiều kiện rơi sang trận địa Việt Nam.",
+    "Tổng cộng, bộ đội thu được hơn năm nghìn năm trăm viên đạn pháo một trăm linh năm li từ dù của Pháp, bằng khoảng một phần ba kho đạn của mình."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Washington, tháng 4/1954",
+   "heading": "Kế hoạch **“Chim kền kền”**",
+   "body": "Đô đốc Radford đề xuất dùng 60 máy bay B-29 ném bom quanh Điện Biên Phủ. Ngày 9/4, trước sự phản đối quyết liệt của tướng Ridgway, kế hoạch bị đình chỉ.",
+   "say": [
+    "Ở Washington, Đô đốc Rát-pho đề xuất dùng sáu mươi máy bay ném bom B hai mươi chín từ Phi-líp-pin để cứu Điện Biên Phủ. Theo hồi ký của Ních-xơn, kế hoạch mang tên Chim kền kền còn tính tới cả ba quả bom nguyên tử chiến thuật.",
+    "Nhưng ngày chín tháng tư, Tham mưu trưởng Lục quân Mỹ Rít-uây phản đối quyết liệt, cho rằng ném bom sẽ kéo Mỹ vào một cuộc chiến tranh bộ binh tốn kém ở châu Á. Kế hoạch bị đình chỉ."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Đợt 3 · Đồi A1",
+   "heading": "Đường hầm và **1 tấn bộc phá**",
+   "body": "Một đội 25 cán bộ, chiến sĩ do Nguyễn Phú Xuyên Khung chỉ huy đào hầm vào sát hầm ngầm của Pháp, ngay trước mũi súng đối phương.",
+   "say": [
+    "Đợt ba bắt đầu ngày một tháng năm. Để phá hầm ngầm kiên cố trên đồi A một, công binh đào một đường hầm vào sát lòng đồi.",
+    "Một đội hai mươi lăm cán bộ, chiến sĩ do Nguyễn Phú Xuyên Khung chỉ huy làm việc ngay trước mũi súng quân Pháp, trong hầm thiếu không khí, đèn đuốc mang vào đều tắt. Ngày năm tháng năm, đường hầm hoàn thành, một tấn bộc phá được đưa vào."
+   ]
+  },
+  {
+   "type": "timeline",
+   "heading": "Những giờ cuối cùng",
+   "items": [
+    {
+     "time": "1–2/5",
+     "text": "Đồi C1 bị chiếm sau hơn 30 ngày đêm; cụm Dominique bị xóa sổ"
+    },
+    {
+     "time": "6/5 · 20:30",
+     "text": "Khối bộc phá **nổ trên đồi A1**, hiệu lệnh xung phong"
+    },
+    {
+     "time": "7/5 · sáng",
+     "text": "Cờ Quyết chiến Quyết thắng **tung bay trên A1**"
+    },
+    {
+     "time": "7/5 · 15:00",
+     "text": "Lệnh **tổng công kích** vào Mường Thanh"
+    }
+   ],
+   "say": [
+    "Đêm đầu tiên của đợt ba, đồi C một bị chiếm, sau hơn ba mươi ngày đêm giằng co. Rạng sáng ngày hai, trung tâm đề kháng Dominique bị xóa sổ.",
+    "Đúng hai mươi giờ ba mươi ngày sáu tháng năm, một tiếng nổ trầm vang lên. Khối bộc phá thổi bay lô cốt trên đồi A một, mở đường cho bộ đội xung phong.",
+    "Sáng ngày bảy tháng năm, lá cờ Quyết chiến Quyết thắng tung bay trên cao điểm A một.",
+    "Ba giờ chiều, các đại đoàn nhận lệnh: không cần đợi trời tối, lập tức tổng công kích vào Mường Thanh."
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "Các ông hàng đi. **Các ông thua rồi.** Các ông phải ra lệnh cho các ổ đề kháng bỏ súng, đầu hàng.",
+   "author": "Đại đội trưởng Tạ Quốc Luật, khoảng 17 giờ ngày 7/5/1954 (đại ý)",
+   "say": [
+    "Khoảng mười bảy giờ, năm chiến sĩ của Đại đội ba trăm sáu mươi, do Đại đội trưởng Tạ Quốc Luật dẫn đầu, tiến vào hầm chỉ huy, nơi tướng Đờ Cát và các sĩ quan Pháp đang ở.",
+    "Tạ Quốc Luật nói bằng tiếng Pháp, đại ý: Các ông hàng đi. Các ông thua rồi. Các ông phải ra lệnh cho các ổ đề kháng bỏ súng, đầu hàng."
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "Toàn bộ quân địch tại khu trung tâm **đã đầu hàng**. Đã bắt được tướng Đờ Cát.",
+   "author": "Báo cáo của Đại đoàn 312, 17 giờ 30 ngày 7/5/1954",
+   "say": "Năm giờ ba mươi chiều ngày bảy tháng năm năm năm mươi tư, Đại đoàn ba trăm mười hai báo cáo lên: Toàn bộ quân địch tại khu trung tâm đã đầu hàng. Đã bắt được tướng Đờ Cát."
+  },
+  {
+   "type": "number",
+   "value": "4.020",
+   "label": "chiến sĩ Quân đội Nhân dân Việt Nam hy sinh",
+   "note": "cùng 9.691 người bị thương, 792 người mất tích (theo hồ sơ quân y Việt Nam)",
+   "say": [
+    "Chiến thắng phải đổi bằng máu.",
+    "Theo hồ sơ quân y Việt Nam, bốn nghìn không trăm hai mươi chiến sĩ đã hy sinh, chín nghìn sáu trăm chín mươi mốt người bị thương, và bảy trăm chín mươi hai người mất tích."
+   ]
+  },
+  {
+   "type": "point",
+   "label": "Những ngôi mộ không tên",
+   "heading": "**3.976** ngôi mộ, chỉ **4** ngôi còn biết tên",
+   "body": "Một trận lũ năm 1954 cuốn trôi bia mộ. Chỉ còn biết tên các anh hùng Bế Văn Đàn, Phan Đình Giót, Tô Vĩnh Diện, Trần Can.",
+   "say": [
+    "Ba nghĩa trang liệt sĩ ở Điện Biên Phủ, gần đồi Độc Lập, đồi Him Lam và đồi A một, có tổng cộng ba nghìn chín trăm bảy mươi sáu ngôi mộ.",
+    "Một trận lũ lớn năm năm mươi tư đã cuốn trôi các bia mộ. Chỉ bốn ngôi mộ còn biết tên: các anh hùng Bế Văn Đàn, Phan Đình Giót, Tô Vĩnh Diện và Trần Can."
+   ]
+  },
+  {
+   "type": "outro",
+   "heading": "56 ngày đêm",
+   "items": [
+    "**Đợt 1**: phân khu Bắc sụp đổ trong 5 ngày",
+    "**Đợt 2**: vây lấn bằng hơn 100 km chiến hào",
+    "**Đợt 3**: A1 thất thủ, Đờ Cát bị bắt sống"
+   ],
+   "cta": "Tập 05 · Chiến thắng làm chấn động thế giới",
+   "say": [
+    "Năm mươi sáu ngày đêm.",
+    "Phân khu Bắc sụp đổ chỉ trong năm ngày.",
+    "Tập đoàn cứ điểm bị bóp nghẹt bằng hơn một trăm ki lô mét chiến hào.",
+    "Và đồi A một thất thủ, tướng Đờ Cát bị bắt sống ngay trong hầm chỉ huy.",
+    "Chỉ một ngày sau, ở Giơ-ne-vơ, Thụy Sĩ, Hội nghị về Đông Dương bắt đầu. Và tiếng vang của Điện Biên Phủ sẽ lan đi rất xa. Đón xem tập năm: Chiến thắng làm chấn động thế giới."
+   ]
+  }
+ ]
+}

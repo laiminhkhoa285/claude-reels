@@ -53,6 +53,8 @@ THEMES = {
                   accent2="#7CE0C3", card="#FFFFFF", card_a=22, glow=55),
     "forest": dict(bg1="#0F2A1D", bg2="#1E4630", text="#F4F1E8", muted="#B8C7B0", accent="#F2C14E",
                    accent2="#F78154", card="#FFFFFF", card_a=18, glow=50),
+    "sepia": dict(bg1="#120E0A", bg2="#2A2017", text="#F3EBDD", muted="#B3A48C", accent="#E2A93B",
+                  accent2="#D2493A", card="#FFF3DC", card_a=16, glow=42, water="#5B8FA8", land="#3A2E22"),
 }
 
 
@@ -154,7 +156,40 @@ class _Extract(HTMLParser):
         self.cur, self.cur_tag = [], ""
 
 
+def fetch_wikipedia(url: str) -> tuple[str, dict] | None:
+    """Wikipedia chặn User-Agent giả trình duyệt: dùng API chính thức với User-Agent mô tả công cụ."""
+    from urllib.parse import unquote, urlparse, quote
+    u = urlparse(url)
+    m = re.match(r"/wiki/(.+)", u.path)
+    if not (u.hostname or "").endswith("wikipedia.org") or not m:
+        return None
+    title = unquote(m.group(1))
+    api = (f"{u.scheme}://{u.hostname}/w/api.php?action=parse&page={quote(title)}"
+           "&prop=text|revid&format=json&formatversion=2&redirects=1&disabletoc=1")
+    req = urllib.request.Request(api, headers={"User-Agent": "explain-video/1.0 (Claude Code skill; summarizer)"})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        data = json.loads(r.read().decode("utf-8"))
+    if "error" in data:
+        raise RuntimeError(data["error"].get("info", "lỗi API Wikipedia"))
+    return wiki_to_md(data, url)
+
+
+def wiki_to_md(data: dict, url: str) -> tuple[str, dict]:
+    page = data["parse"]["text"]
+    # bỏ chú thích [1], bảng điều hướng, phần tham khảo
+    page = re.sub(r'<sup[^>]*class="[^"]*reference[^"]*".*?</sup>', "", page, flags=re.S)
+    page = re.sub(r'<(div|table)[^>]*class="[^"]*(navbox|reflist|metadata|ambox|sidebar)[^"]*".*?</\1>', "", page,
+                  flags=re.S)
+    page = re.split(r'<h2[^>]*id="(?:Tham_khảo|Chú_thích|Ghi_chú|Liên_kết_ngoài|Đọc_thêm)"', page)[0]
+    text, _ = html_to_md(page)
+    return text, {"url": url, "title": data["parse"]["title"], "site": "Wikipedia",
+                  "revision": str(data["parse"].get("revid", ""))}
+
+
 def fetch_url(url: str) -> tuple[str, dict]:
+    wiki = fetch_wikipedia(url)
+    if wiki:
+        return wiki
     req = urllib.request.Request(url, headers={
         "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36",
         "Accept-Language": "vi,en;q=0.8",
@@ -230,7 +265,8 @@ def cmd_fetch(args) -> None:
         try:
             text, meta = fetch_url(src)
         except Exception as e:  # noqa
-            die(f"không tải được {src}: {e}\nNếu trang chặn bot, hãy dán nội dung bài vào file .txt rồi chạy lại.")
+            hint = "\nWikipedia báo 429: đợi vài phút rồi thử lại." if "429" in str(e) else ""
+            die(f"không tải được {src}: {e}{hint}\nNếu trang chặn bot, hãy dán nội dung bài vào file .txt rồi chạy lại.")
     else:
         p = Path(src)
         if not p.exists():
@@ -296,7 +332,7 @@ def cmd_check(args) -> None:
         words += syl
         est = 0.4 + syl / SYL_PER_SEC + 0.35 * (len(s["_chunks"]) - 1) + 0.55 + float(s.get("hold", 0))
         total += est
-        items = len(s.get("items", []) or [])
+        items = len(s.get("items", []) or []) + (1 if s.get("cta") and s.get("items") else 0)
         warn = ""
         if items and len(s["_chunks"]) not in (1, items, items + 1):
             warn = f"  (!) {items} ý nhưng {len(s['_chunks'])} đoạn lời: ý sẽ hiện đều nhau"
@@ -434,6 +470,7 @@ class El:
     t: float = 0.0
     render: Callable | None = None   # render(p_anim, t_scene) -> ảnh (số đếm, ảnh Ken Burns)
     live: bool = False     # vẽ lại mọi khung hình
+    dy: int | None = None  # vị trí dọc cố định trong hàng (cho phần tử chồng lên nhau, vd sơ đồ)
 
 
 @dataclass
@@ -461,8 +498,8 @@ def make_ctx(board: dict, scale: float = 1.0) -> Ctx:
         box = (90, 300, W - 180, 1030)
         s = 1.0
     elif board["format"] == "16:9":
-        box = (140, 160, W - 280, 780)
-        s = 0.92
+        box = (150, 150, W - 300, 790)
+        s = 1.18
     else:
         box = (90, 170, W - 180, 640)
         s = 0.8
@@ -762,7 +799,139 @@ def b_image(ctx: Ctx, s: dict, board: dict):
     return rows
 
 
-BUILDERS = {"title": b_title, "point": b_point, "bullets": b_bullets, "number": b_number, "quote": b_quote,
+def tcolor(ctx: Ctx, c: str | None, default: str = "accent") -> tuple:
+    c = c or default
+    return rgb(c) if c.startswith("#") else ctx.c(c)
+
+
+def b_map(ctx: Ctx, s: dict, board: dict):
+    """Sơ đồ minh hoạ: nền địa hình, sông, vùng, điểm (cứ điểm), mũi tên; toạ độ x,y trong khoảng 0..1."""
+    from PIL import Image, ImageDraw, ImageFilter
+    bw, bh = ctx.box[2], ctx.box[3]
+    rows = []
+    head = None
+    if s.get("heading"):
+        head = text_img(s["heading"], st(ctx, "black", 64, leading=1.12), bw, max_lines=2)
+        rows.append([El(head)])
+    gap = int(34 * ctx.s)
+    avail_h = bh - (head.height + gap if head else 0) - 4
+    aspect = float(s.get("aspect", 1.0 if not ctx.vertical else 0.85))  # rộng / cao
+    mh = int(min(avail_h, bw / aspect))
+    mw = int(mh * aspect)
+    ox = (bw - mw) // 2
+    th = ctx.th
+    land = rgb(th.get("land", th["bg2"]))
+    water = rgb(th.get("water", "#5B8FA8"))
+    S = 2  # vẽ to rồi thu nhỏ cho mịn
+    base = Image.new("RGBA", (mw * S, mh * S), (0, 0, 0, 0))
+    d = ImageDraw.Draw(base)
+    r = int(30 * ctx.s) * S
+    d.rounded_rectangle([0, 0, mw * S - 1, mh * S - 1], radius=r, fill=(*land, 235))
+    # núi bao quanh: viền tối mờ dần vào trong (lòng chảo)
+    rim = Image.new("L", (mw, mh), 0)
+    ImageDraw.Draw(rim).rounded_rectangle([0, 0, mw - 1, mh - 1], radius=r // S, outline=255,
+                                          width=int(min(mw, mh) * float(s.get("rim", 0.16))))
+    rim = rim.filter(ImageFilter.GaussianBlur(min(mw, mh) * 0.07)).resize((mw * S, mh * S))
+    shade = Image.new("RGBA", (mw * S, mh * S), (0, 0, 0, 150))
+    shade.putalpha(Image.eval(rim, lambda v: int(v * 0.65)))
+    base.alpha_composite(shade)
+    grid = (*ctx.c("muted"), 28)
+    for k in range(1, 8):
+        d.line([(mw * S * k / 8, 0), (mw * S * k / 8, mh * S)], fill=grid, width=S)
+        d.line([(0, mh * S * k / 8), (mw * S, mh * S * k / 8)], fill=grid, width=S)
+    for area in s.get("areas", []):
+        pts = [(x * mw * S, y * mh * S) for x, y in area["points"]]
+        col = tcolor(ctx, area.get("color"), "accent2")
+        d.polygon(pts, fill=(*col, int(area.get("alpha", 50))), outline=(*col, 160))
+    if s.get("river"):
+        pts = [(x * mw * S, y * mh * S) for x, y in s["river"]]
+        d.line(pts, fill=(*water, 255), width=int(9 * ctx.s) * S, joint="curve")
+    for lab in s.get("labels", []):  # chữ địa danh mờ, không có điểm
+        t = text_img(lab["text"], TextStyle("semibold", int(28 * ctx.s), ctx.c("muted")), mw)
+        t = t.resize((t.width * S, t.height * S))
+        base.alpha_composite(t, (int(lab["x"] * mw * S - t.width / 2), int(lab["y"] * mh * S - t.height / 2)))
+    # la bàn
+    nx, ny = mw * S - int(48 * ctx.s) * S, mh * S - int(46 * ctx.s) * S
+    a = int(22 * ctx.s) * S
+    d.polygon([(nx, ny - a), (nx - a * 0.6, ny + a * 0.7), (nx, ny + a * 0.3), (nx + a * 0.6, ny + a * 0.7)],
+              fill=(*ctx.c("text"), 200))
+    base = base.resize((mw, mh), Image.LANCZOS)
+    ImageDraw.Draw(base).text((nx / S, ny / S - a / S - 4), "B", font=font("bold", int(24 * ctx.s)),
+                              fill=(*ctx.c("text"), 200), anchor="md")
+    note = s.get("note", "Sơ đồ minh hoạ, không theo tỉ lệ")
+    if note:
+        t = text_img(note, TextStyle("italic", int(24 * ctx.s), ctx.c("muted")), mw)
+        base.alpha_composite(t, (int(18 * ctx.s), mh - t.height - int(12 * ctx.s)))
+    row = [El(base, x=ox, dy=0, anim="fade", dur=0.6)]
+    # mũi tên
+    for ar in s.get("arrows", []):
+        (x1, y1), (x2, y2) = ar["from"], ar["to"]
+        X1, Y1, X2, Y2 = x1 * mw, y1 * mh, x2 * mw, y2 * mh
+        pad = int(30 * ctx.s)
+        L, T = int(min(X1, X2)) - pad, int(min(Y1, Y2)) - pad
+        img = Image.new("RGBA", (int(abs(X2 - X1)) + 2 * pad, int(abs(Y2 - Y1)) + 2 * pad))
+        dd = ImageDraw.Draw(img)
+        col = (*tcolor(ctx, ar.get("color"), "accent2"), 255)
+        w = int(ar.get("width", 10) * ctx.s)
+        ang = math.atan2(Y2 - Y1, X2 - X1)
+        hl = w * 3.2
+        tip = (X2 - L, Y2 - T)
+        stem_end = (tip[0] - hl * 0.8 * math.cos(ang), tip[1] - hl * 0.8 * math.sin(ang))
+        dd.line([(X1 - L, Y1 - T), stem_end], fill=col, width=w)
+        dd.polygon([tip, (tip[0] - hl * math.cos(ang - 0.45), tip[1] - hl * math.sin(ang - 0.45)),
+                    (tip[0] - hl * math.cos(ang + 0.45), tip[1] - hl * math.sin(ang + 0.45))], fill=col)
+        row.append(El(img, x=ox + L, dy=T, slot=int(ar.get("slot", 0)), anim="fade", dur=0.6))
+    # điểm + nhãn
+    for pt in s.get("points", []):
+        col = tcolor(ctx, pt.get("color"), "accent")
+        dm = int(pt.get("size", 30) * ctx.s)
+        mark = Image.new("RGBA", (dm + 8, dm + 8))
+        dd = ImageDraw.Draw(mark)
+        shape = pt.get("shape", "circle")
+        box = [4, 4, dm + 3, dm + 3]
+        if shape == "square":
+            dd.rectangle(box, fill=(*col, 255), outline=(*rgb(th["bg1"]), 255), width=3)
+        elif shape == "diamond":
+            c0 = (dm + 8) / 2
+            dd.polygon([(c0, 2), (dm + 6, c0), (c0, dm + 6), (2, c0)], fill=(*col, 255),
+                       outline=(*rgb(th["bg1"]), 255))
+        else:
+            dd.ellipse(box, fill=(*col, 255), outline=(*rgb(th["bg1"]), 255), width=3)
+        lab = None
+        if pt.get("label"):
+            lab = text_img(pt["label"], TextStyle("bold", int(pt.get("label_size", 30) * ctx.s), ctx.c("text"),
+                                                   leading=1.1), int(mw * 0.45), max_lines=2)
+            px_, py_ = int(10 * ctx.s), int(4 * ctx.s)
+            plate = rounded(lab.width + 2 * px_, lab.height + 2 * py_, int(10 * ctx.s), (*rgb(th["bg1"]), 190))
+            lab = compose(plate, lab, px_, py_)
+        cx, cy = pt["x"] * mw, pt["y"] * mh
+        pos = pt.get("pos", "right")
+        g = int(8 * ctx.s)
+        if lab is None:
+            img, mx, my = mark, 0, 0
+        elif pos in ("right", "left"):
+            Wd, Hd = mark.width + g + lab.width, max(mark.height, lab.height)
+            img = Image.new("RGBA", (Wd, Hd))
+            mx = 0 if pos == "right" else lab.width + g
+            my = (Hd - mark.height) // 2
+            img.alpha_composite(mark, (mx, my))
+            img.alpha_composite(lab, (mark.width + g if pos == "right" else 0, (Hd - lab.height) // 2))
+        else:
+            Wd, Hd = max(mark.width, lab.width), mark.height + g + lab.height
+            img = Image.new("RGBA", (Wd, Hd))
+            mx = (Wd - mark.width) // 2
+            my = 0 if pos == "bottom" else lab.height + g
+            img.alpha_composite(mark, (mx, my))
+            img.alpha_composite(lab, ((Wd - lab.width) // 2, mark.height + g if pos == "bottom" else 0))
+        ex = int(cx - mx - mark.width / 2)
+        ey = int(cy - my - mark.height / 2)
+        ex = max(-ox, min(ex, bw - ox - img.width))
+        row.append(El(img, x=ox + ex, dy=max(0, ey), slot=int(pt.get("slot", 0)), anim="pop", dur=0.5))
+    rows.append(row)
+    return rows
+
+
+BUILDERS = {"map": b_map, "title": b_title, "point": b_point, "bullets": b_bullets, "number": b_number, "quote": b_quote,
             "compare": b_compare, "timeline": b_timeline, "image": b_image, "outro": b_outro}
 
 
@@ -773,7 +942,7 @@ def layout_scene(board: dict, s: dict) -> tuple[Ctx, list[El]]:
         ctx = make_ctx(board, scale)
         rows = BUILDERS[s["type"]](ctx, s, board)
         gap = int(34 * ctx.s)
-        heights = [max(e.img.height for e in r) for r in rows]
+        heights = [max((e.dy or 0) + e.img.height for e in r) for r in rows]
         total = sum(heights) + gap * (len(rows) - 1)
         if total <= ctx.box[3] or scale < 0.5:
             break
@@ -785,7 +954,10 @@ def layout_scene(board: dict, s: dict) -> tuple[Ctx, list[El]]:
     for r, h in zip(rows, heights):
         for e in r:
             e.x += x0 + ((bw - e.img.width) // 2 if centered and len(r) == 1 else 0)
-            e.y = y + (h - e.img.height) // 2 if len(r) > 1 else y
+            if e.dy is not None:
+                e.y = y + e.dy
+            else:
+                e.y = y + (h - e.img.height) // 2 if len(r) > 1 else y
             els.append(e)
         y += h + gap
     return ctx, els
