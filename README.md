@@ -26,6 +26,20 @@ python3 $R build --voice projects/X/voice.mp3 --words projects/X/voice.words.jso
   --plan projects/X/plan.json --music projects/X/music.mp3 -o projects/X/output/reel.mp4
 ```
 
+## YouTube Shorts
+Repo kèm 5 skill YouTube lấy từ [youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) (MIT) và đã chỉnh cho Shorts tiếng Việt:
+
+| Lệnh | Việc làm |
+|---|---|
+| `/yt-plan` | Kế hoạch tuần: chủ đề, cảnh cần quay |
+| `/yt-script` | 5 hook theo 21 công thức, chấm điểm, kịch bản 20–45 giây ra `script.txt` |
+| `/yt-package` | Tiêu đề + chữ mở đầu/ảnh bìa như một cặp |
+| `/yt-seo` | Mô tả, hashtag, tag (có cả bản không dấu) |
+| `/yt-shorts` | Cắt video dài thành Shorts |
+
+Quy trình: `/yt-script` → `edit-reels` → `/yt-package` → `/yt-seo` → bạn tự upload. Điền giọng văn kênh trong [.claude/youtube/voice.md](.claude/youtube/voice.md).
+Lưu ý: `hookscore.py` chỉ hiểu tiếng Anh, nên với tiếng Việt Claude chấm hook thủ công theo cùng 5 tiêu chí; `title.py` chỉ dùng phần đếm ký tự.
+
 ## Yêu cầu
 ffmpeg và Python 3.10 trở lên, cùng hai thư viện `edge-tts` và `faster-whisper` (script `setup.sh` sẽ cài).
 Mạng cần vào được `speech.platform.bing.com`; với file tự thu thì cần thêm `huggingface.co` và `us.aws.cdn.hf.co`.

@@ -125,6 +125,17 @@ Dùng cho vlog ngắn, cảnh đẹp, khoảnh khắc gia đình…
    Tuỳ chọn: `--xfade 0.35` (chuyển cảnh mềm, 0 = cắt thẳng), `--transition fade|smoothleft|circleopen…`, `--grade warm|cool|vivid|none` (mặc định warm), `--ambient 0.1` (giữ chút tiếng gốc), `--title-font "Baloo 2"` (font tròn có kèm trong `assets/fonts`, hỗ trợ tiếng Việt), `--title-size 132`, `--title-accent "#FFD166"`.
 5. Nên xuất thêm bản **không nhạc** (bỏ `--music`) để người dùng tự gắn nhạc thịnh hành ngay trong TikTok/Instagram.
 
+## 2c. Làm YouTube Shorts: kết hợp các skill `/yt-*`
+
+Repo có thêm 5 skill YouTube (`yt-plan`, `yt-script`, `yt-package`, `yt-seo`, `yt-shorts`), đã chỉnh cho Shorts tiếng Việt. Giọng văn kênh nằm ở `.claude/youtube/voice.md`. Quy trình một Short:
+
+1. `/yt-plan` (tuỳ chọn): chọn chủ đề, danh sách cảnh cần quay.
+2. `/yt-script`: 5 hook theo 21 công thức, tự chấm 5 tiêu chí, ghi `projects/X/script.txt`. Thay cho Bước A ở trên.
+3. Skill này, Bước B–E: giọng, plan, dựng. File 1080×1920 đúng chuẩn Shorts (≤ 3 phút). Nên giữ `--caption-y` khoảng 620 để né nút bên phải và tiêu đề ở đáy của Shorts.
+4. `/yt-package`: tiêu đề + chữ trên khung mở đầu (đưa vào `titles` của `plan.json` nếu muốn có chữ trên video) và chọn khung làm ảnh bìa.
+5. `/yt-seo`: mô tả, hashtag, tag.
+6. Ghi tất cả nội dung cần copy vào `projects/X/youtube.md` (tiêu đề, mô tả, tag, khung ảnh bìa). **Không tự đăng**: người dùng tự upload.
+
 ## 3. Lưu ý
 - Clip iPhone HDR được tự chuyển sang SDR để màu không bị bạc.
 - Clip ngắn hơn shot: tự làm chậm nhẹ (tới 0.72×) hoặc lặp lại.

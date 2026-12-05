@@ -1,0 +1,32 @@
+# voice.md: hồ sơ giọng văn của kênh
+
+Các skill `/yt-*` đều đọc file này trước khi viết. Còn trống thì Claude sẽ hỏi và điền giúp.
+Điền 10 phút ở đây đáng hơn mọi lần sửa kịch bản sau này.
+
+## Kênh nói với ai
+Một người cụ thể, không phải "mọi người". Ví dụ: "dân văn phòng 25–32 tuổi ở Sài Gòn, thích đi cà phê cuối tuần nhưng ngán quán đông".
+
+- (chưa điền)
+
+## Chủ đề kênh
+- (chưa điền)
+
+## Định dạng
+- Loại: YouTube Shorts dọc 9:16, 20–45 giây, không lộ mặt, cảnh quay POV
+- Giọng: AI tiếng Việt, (nữ HoaiMy / nam NamMinh), tốc độ +8%
+- Phụ đề: có, tô màu chữ đang đọc
+- Cách mở đầu: hook ngay câu đầu, không chào hỏi, không giới thiệu kênh
+- Cách kết: một lời kêu gọi duy nhất (chưa chọn: follow / lưu lại / bình luận)
+
+## Cách nói
+Ngôi "mình/bạn", câu ngắn 6–14 chữ, văn nói tự nhiên.
+
+- Từ/cụm hay dùng: (chưa điền)
+
+## Từ không bao giờ dùng
+- "siêu đỉnh", "đỉnh của chóp", "không thể bỏ qua" (sửa theo ý bạn)
+
+## Không bao giờ hứa / khẳng định
+Số liệu không chứng minh được, giá cả không chắc, kết quả không phải của mình, nơi chưa từng đến.
+
+- (chưa điền)
